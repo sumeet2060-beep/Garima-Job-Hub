@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:38:42.600951+00:00",
+  "updatedAt": "2026-12-24T19:52:27.917434+00:00",
   "count": 23,
   "jobs": [
     {
@@ -93,6 +93,21 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Staff%20Software%20Engineer%2C%20Firefox%20Enterprise"
     },
     {
+      "id": "arb-senior-software-engineer-infrastructure-london-106683",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Thought Machine",
+      "role": "Senior Software Engineer (Infrastructure)",
+      "location": "United Kingdom, London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-infrastructure-london-106683",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28Infrastructure%29"
+    },
+    {
       "id": "arb-senior-software-engineer-ii-frontend-search-core-london-381637",
       "type": "Product / GCC",
       "source": "Arbeitnow",
@@ -121,21 +136,6 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-234008",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Principal%20Java%20Engineer%20-%20Distributed%20Systems%2C%20Serverless%20-%20Elasticsearch"
-    },
-    {
-      "id": "arb-full-stack-engineer-london-402507",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Spruce",
-      "role": "Full Stack Engineer",
-      "location": "London",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/spruce/full-stack-engineer-london-402507",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Engineer"
     },
     {
       "id": "arb-ai-software-engineer-b-bordeaux-777",
