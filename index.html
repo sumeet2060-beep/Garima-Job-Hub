@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
   <script>
-    tailwind.config = {
+tailwind.config = {
       darkMode: 'class',
       theme: {
         extend: {
@@ -247,6 +247,9 @@
         <div class="flex items-center gap-2">
           <button onclick="refreshLiveJobsFeed(true)" id="refresh-jobs-btn" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition flex items-center gap-1.5">
             <span>↻ Refresh Feed</span>
+          </button>
+          <button onclick="openEmailAlertModal()" class="px-2.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold transition">
+            + Paste Email Alerts
           </button>
           <button onclick="clearLiveJobsCache()" class="px-2.5 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-700">
             Clear Cache
@@ -941,6 +944,7 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
       renderRolePrepSection();
       loadScratchpad();
       updateKPIs();
+      loadSavedEmailAlerts();
       refreshLiveJobsFeed();
     });
 
@@ -992,6 +996,72 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     }
 
     // ==================== TAB 1: JOB BOARD ====================
+    const EMAIL_ALERTS_KEY = 'garima_u_email_alerts_v1';
+
+    function openEmailAlertModal() {
+      document.getElementById('email-alert-modal').classList.remove('hidden');
+    }
+    function closeEmailAlertModal() {
+      document.getElementById('email-alert-modal').classList.add('hidden');
+    }
+    function loadSavedEmailAlerts() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(EMAIL_ALERTS_KEY) || '[]');
+        if (Array.isArray(saved) && saved.length) {
+          mergeRemoteJobs_(saved);
+          renderJobBoard();
+        }
+      } catch {}
+    }
+    function clearEmailAlertsStore() {
+      localStorage.removeItem(EMAIL_ALERTS_KEY);
+      for (let i = CURATED_JOBS.length - 1; i >= 0; i--) {
+        if (CURATED_JOBS[i].type === 'Email Alert') CURATED_JOBS.splice(i, 1);
+      }
+      renderJobBoard();
+      closeEmailAlertModal();
+      showToast('Cleared saved email alerts');
+    }
+    function importEmailAlertsFromText() {
+      const raw = (document.getElementById('email-alert-raw-input').value || '').trim();
+      if (!raw) { showToast('Paste email text or links first'); return; }
+      const lines = raw.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+      const parsed = [];
+      lines.forEach((line, idx) => {
+        const urlMatch = line.match(/https?:\/\/\S+/i);
+        const url = urlMatch ? urlMatch[0].replace(/[),.;]+$/, '') : 'https://www.linkedin.com/jobs/';
+        const clean = line.replace(/https?:\/\/\S+/gi, '').replace(/[|\-]+/g, ' - ').trim();
+        const parts = clean.split(' - ').map(p => p.trim()).filter(Boolean);
+        const role = parts[0] || 'Email Alert Role';
+        const company = parts[1] || (url.includes('naukri') ? 'Naukri Alert' : url.includes('linkedin') ? 'LinkedIn Alert' : 'Email Alert');
+        const loc = parts[2] || 'Hyderabad / India';
+        parsed.push({
+          id: 'email-' + Date.now() + '-' + idx,
+          type: 'Email Alert',
+          source: 'Email Alert',
+          company,
+          role,
+          location: loc,
+          ctc: 'Alert',
+          stack: ['Java', 'Spring Boot', 'Angular'],
+          preset: 'fullstack-angular',
+          applyUrl: url,
+          linkedinUrl: url
+        });
+      });
+      if (!parsed.length) return;
+      let existing = [];
+      try { existing = JSON.parse(localStorage.getItem(EMAIL_ALERTS_KEY) || '[]'); } catch {}
+      const mergedStore = [...parsed, ...existing];
+      localStorage.setItem(EMAIL_ALERTS_KEY, JSON.stringify(mergedStore));
+      mergeRemoteJobs_(parsed);
+      renderJobBoard();
+      setJobFilter('type', 'Email Alert');
+      document.getElementById('email-alert-raw-input').value = '';
+      closeEmailAlertModal();
+      showToast(`Added ${parsed.length} email alert(s)`);
+    }
+
     const LIVE_JOBS_URL = './jobs.json';
     const LIVE_JOBS_CACHE_KEY = 'garima_u_live_jobs_v1';
 
@@ -1755,5 +1825,24 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     function escapeHtml(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
     function escapeAttr(s) { return escapeHtml(s).replace(/'/g,'&#39;'); }
   </script>
+
+  <!-- ==================== MODAL: PASTE EMAIL ALERTS ==================== -->
+  <div id="email-alert-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-xl w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-bold">Import Job Alert Emails (Gmail / Naukri / LinkedIn)</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Paste email text or links. Each item saves with type "Email Alert" so you can filter or hide it.</p>
+        </div>
+        <button onclick="closeEmailAlertModal()" class="text-slate-400 hover:text-slate-200 text-xl font-bold">&times;</button>
+      </div>
+      <textarea id="email-alert-raw-input" rows="8" placeholder="Example:&#10;Senior Java Full-Stack Engineer - JPMorgan Chase - Hyderabad - https://www.linkedin.com/jobs/view/123&#10;Lead Angular Developer - EPAM - https://www.naukri.com/job-listings-456" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono"></textarea>
+      <div class="flex items-center justify-between gap-2 pt-1">
+        <button type="button" onclick="clearEmailAlertsStore()" class="px-3 py-2 rounded-xl text-xs font-semibold text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40">Clear Saved Alerts</button>
+        <div class="flex gap-2">
+          <button type="button" onclick="closeEmailAlertModal()" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Cancel</button>
+          <button type="button" onclick="importEmailAlertsFromText()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Parse & Add Alerts</button>
+        </div>
+      </div>
 </body>
 </html>
