@@ -1,5 +1,363 @@
 {
-  "updatedAt": "2026-12-24T19:15:41.350212+00:00",
-  "count": 0,
-  "jobs": []
+  "updatedAt": "2026-12-24T19:38:42.600951+00:00",
+  "count": 23,
+  "jobs": [
+    {
+      "id": "arb-full-stack-software-engineer-berlin-82401",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Neotaste",
+      "role": "Full Stack / Software Engineer (m/w/d)",
+      "location": "Berlin",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20/%20Software%20Engineer%20%28m/w/d%29"
+    },
+    {
+      "id": "arb-computer-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196576",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Alpineeagle",
+      "role": "Computer Radar Software Engineer for Drone Systems (m/w/d)",
+      "location": "Karlsruhe, Baden-W\u00fcrttemberg, M\u00fcnchen, Bavaria",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/alpineeagle/computer-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196576",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Computer%20Radar%20Software%20Engineer%20for%20Drone%20Systems%20%28m/w/d%29"
+    },
+    {
+      "id": "arb-senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "isaraerospace",
+      "role": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
+      "location": "Parsdorf, Bavaria",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Application%20Software%20Engineer%2C%20Data%20%26%20Analyitcs%20%28f/m/d%29"
+    },
+    {
+      "id": "arb-data-backend-software-engineer-parsdorf-bavaria-245056",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "isaraerospace",
+      "role": "Data & Backend Software Engineer (f/m/d)",
+      "location": "Parsdorf, Bavaria",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-backend-software-engineer-parsdorf-bavaria-245056",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Data%20%26%20Backend%20Software%20Engineer%20%28f/m/d%29"
+    },
+    {
+      "id": "arb-application-software-engineer-data-analytics-parsdorf-bavaria-70139",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "isaraerospace",
+      "role": "Application Software Engineer, Data & Analytics (f/m/d)",
+      "location": "Parsdorf, Bavaria",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/application-software-engineer-data-analytics-parsdorf-bavaria-70139",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Application%20Software%20Engineer%2C%20Data%20%26%20Analytics%20%28f/m/d%29"
+    },
+    {
+      "id": "arb-staff-software-engineer-firefox-enterprise-13575",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "mozilla",
+      "role": "Staff Software Engineer, Firefox Enterprise",
+      "location": "Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mozilla/staff-software-engineer-firefox-enterprise-13575",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Staff%20Software%20Engineer%2C%20Firefox%20Enterprise"
+    },
+    {
+      "id": "arb-senior-software-engineer-ii-frontend-search-core-london-381637",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Legal Counsel - 12 month FTC at Rightmove Greenhouse",
+      "role": "Senior Software Engineer II (Frontend) - Search Core",
+      "location": "London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/senior-software-engineer-ii-frontend-search-core-london-381637",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20II%20%28Frontend%29%20-%20Search%20Core"
+    },
+    {
+      "id": "arb-principal-java-engineer-distributed-systems-serverless-elasticsearch-234008",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Elastic",
+      "role": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-234008",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Principal%20Java%20Engineer%20-%20Distributed%20Systems%2C%20Serverless%20-%20Elasticsearch"
+    },
+    {
+      "id": "arb-full-stack-engineer-london-402507",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Spruce",
+      "role": "Full Stack Engineer",
+      "location": "London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/spruce/full-stack-engineer-london-402507",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20Engineer"
+    },
+    {
+      "id": "arb-ai-software-engineer-b-bordeaux-777",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "SFEIR",
+      "role": "AI Software Engineer (F/H/NB)",
+      "location": "Bordeaux",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/sfeir/ai-software-engineer-b-bordeaux-777",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=AI%20Software%20Engineer%20%28F/H/NB%29"
+    },
+    {
+      "id": "arb-staff-engineer-platform-paris-3343",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Malt",
+      "role": "Staff Engineer Platform",
+      "location": "Paris",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Staff%20Engineer%20Platform"
+    },
+    {
+      "id": "rem-2091138",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "Lemon.io",
+      "role": "Senior React Full-stack Developer",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20React%20Full-stack%20Developer"
+    },
+    {
+      "id": "rem-2091220",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "YNAB",
+      "role": "Relentlessly Curious Payments Operations Specialist",
+      "location": "USA",
+      "ctc": "$75k - $95k",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Relentlessly%20Curious%20Payments%20Operations%20Specialist"
+    },
+    {
+      "id": "rem-2069746",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "Mitre Media",
+      "role": "Tech Lead Full-Stack Rails Engineer",
+      "location": "USA, Canada, USA timezones",
+      "ctc": "$170k - $200k",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tech%20Lead%20Full-Stack%20Rails%20Engineer"
+    },
+    {
+      "id": "rem-1680495",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "Coalition Technologies ",
+      "role": "Remote Office Assistant",
+      "location": "Worldwide",
+      "ctc": "$35,3k- $52k",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Remote%20Office%20Assistant"
+    },
+    {
+      "id": "rem-2091171",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "ShyftOff",
+      "role": "Customer Service Representative",
+      "location": "USA",
+      "ctc": "$14 - $20/hour",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Customer%20Service%20Representative"
+    },
+    {
+      "id": "rem-2086540",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "Credit Wellness, LLC",
+      "role": "Inside Sales Contractor",
+      "location": "Worldwide",
+      "ctc": "OTE $25k - $35k",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Inside%20Sales%20Contractor"
+    },
+    {
+      "id": "rem-2091045",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "Unio Digital",
+      "role": "Tier III Service Desk Engineer",
+      "location": "Worldwide",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tier%20III%20Service%20Desk%20Engineer"
+    },
+    {
+      "id": "rem-2091168",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "VXI Global Solutions",
+      "role": "US Remote Patient Care Advocate (Customer Service)",
+      "location": "USA",
+      "ctc": "$25k - $35k",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=US%20Remote%20Patient%20Care%20Advocate%20%28Customer%20Service%29"
+    },
+    {
+      "id": "rem-1185979",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "IAPWE",
+      "role": "Freelance Writer",
+      "location": "Worldwide",
+      "ctc": "$50-$75 /hour",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Freelance%20Writer"
+    },
+    {
+      "id": "rem-1749306",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "Coalition Technologies ",
+      "role": "Freelance Copywriter",
+      "location": "Worldwide",
+      "ctc": "$20k -$35k",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Freelance%20Copywriter"
+    },
+    {
+      "id": "rem-2091165",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "Fluence International, Inc.",
+      "role": "Full-Stack Developer",
+      "location": "Worldwide",
+      "ctc": "$3.5k\u2013$5k/month",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Full-Stack%20Developer"
+    },
+    {
+      "id": "rem-2091179",
+      "type": "Product / GCC",
+      "source": "Remotive",
+      "company": "Steward Web Development",
+      "role": "WordPress Theme & Plugin Developer",
+      "location": "Americas, LATAM, Canada, USA timezones",
+      "ctc": "$57K - $67K",
+      "stack": [
+        "Java",
+        "Spring Boot"
+      ],
+      "preset": "backend-java",
+      "applyUrl": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=WordPress%20Theme%20%26%20Plugin%20Developer"
+    }
+  ]
 }
