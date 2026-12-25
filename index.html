@@ -90,16 +90,23 @@ tailwind.config = {
       }
       section, li { break-inside: avoid; }
     }
+    @media (max-width: 640px) {
+      .a4-page { min-height: auto; padding: 12mm 12mm; }
+      #email-alert-modal > div, #jd-modal > div, #app-modal > div, #snapshot-modal > div, #buyout-modal > div {
+        max-height: 88dvh;
+        overflow-y: auto;
+      }
+    }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen overflow-x-hidden transition-colors duration-200">
 
   <!-- Toast Container -->
   <div id="toast-container" class="no-print fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
 
   <!-- Top Notice & Bench Countdown Header -->
-  <header class="no-print bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-30 shadow-sm">
-    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+  <header class="no-print bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 lg:sticky lg:top-0 z-30 shadow-sm">
+    <div class="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3.5">
       <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
         <!-- Brand & Candidate -->
         <div class="flex items-center justify-between">
@@ -127,7 +134,7 @@ tailwind.config = {
 
         <!-- Countdown Pills + Release Calculator + Theme -->
         <div class="flex flex-wrap items-center gap-2.5">
-          <div class="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 rounded-xl px-3 py-1.5">
+          <div class="bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 rounded-xl px-2.5 py-1 sm:px-3 sm:py-1.5">
             <div class="text-[10px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">Roll-Off (Jan 14, 2027)</div>
             <div class="flex items-baseline gap-1">
               <span id="days-to-jan14" class="text-base font-extrabold text-amber-900 dark:text-amber-200">--</span>
@@ -135,7 +142,7 @@ tailwind.config = {
             </div>
           </div>
 
-          <div class="bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/60 rounded-xl px-3 py-1.5">
+          <div class="bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/60 rounded-xl px-2.5 py-1 sm:px-3 sm:py-1.5">
             <div class="text-[10px] font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-400">90d Notice (Apr 14, 2027)</div>
             <div class="flex items-baseline gap-1">
               <span id="days-to-apr14" class="text-base font-extrabold text-indigo-900 dark:text-indigo-200">--</span>
@@ -154,34 +161,34 @@ tailwind.config = {
       </div>
 
       <!-- Compact KPI Strip -->
-      <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 mt-3 pt-3 border-t border-slate-100 dark:border-slate-800/80">
-        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-3 py-2 border border-slate-200/70 dark:border-slate-800">
+      <div class="grid grid-cols-3 sm:grid-cols-5 gap-1.5 sm:gap-2.5 mt-2 sm:mt-3 pt-2 sm:pt-3 border-t border-slate-100 dark:border-slate-800/80">
+        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
           <p class="text-[11px] text-slate-500 dark:text-slate-400">Wishlist</p>
           <p id="kpi-shortlisted" class="text-lg font-bold">0</p>
         </div>
-        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-3 py-2 border border-slate-200/70 dark:border-slate-800">
+        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
           <p class="text-[11px] text-slate-500 dark:text-slate-400">Active Apps</p>
           <p id="kpi-applied" class="text-lg font-bold text-indigo-600 dark:text-indigo-400">0</p>
         </div>
-        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-3 py-2 border border-slate-200/70 dark:border-slate-800">
+        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
           <p class="text-[11px] text-slate-500 dark:text-slate-400">Interviews</p>
           <p id="kpi-interviews" class="text-lg font-bold text-emerald-600 dark:text-emerald-400">0</p>
         </div>
-        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-3 py-2 border border-slate-200/70 dark:border-slate-800">
+        <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
           <p class="text-[11px] text-slate-500 dark:text-slate-400">Snapshots Saved</p>
           <p id="kpi-snapshots" class="text-lg font-bold text-violet-600 dark:text-violet-400">0</p>
         </div>
-        <div class="col-span-2 sm:col-span-1 bg-slate-50 dark:bg-slate-800/50 rounded-xl px-3 py-2 border border-slate-200/70 dark:border-slate-800">
+        <div class="col-span-2 sm:col-span-1 bg-slate-50 dark:bg-slate-800/50 rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 border border-slate-200/70 dark:border-slate-800">
           <p class="text-[11px] text-slate-500 dark:text-slate-400">Target FTE CTC</p>
           <p class="text-lg font-bold text-amber-600 dark:text-amber-400">₹20L – ₹34L</p>
         </div>
       </div>
 
       <!-- 6 Unified Navigation Tabs -->
-      <nav class="flex gap-1.5 overflow-x-auto mt-3 pt-1 pb-0.5" role="tablist">
+      <nav class="flex gap-1.5 overflow-x-auto mt-2.5 sm:mt-3 pt-1 pb-1 snap-x" style="-webkit-overflow-scrolling: touch;" role="tablist">
         <button onclick="switchTab('jobs')" id="tab-btn-jobs" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 bg-indigo-600 text-white shadow-sm">
           <span>1. Hyderabad Job Board</span>
-          <span id="badge-jobs-count" class="px-1.5 py-0.5 text-[11px] rounded-full bg-white/20">13</span>
+          <span id="badge-jobs-count" class="px-1.5 py-0.5 text-[11px] rounded-full bg-white/20">25</span>
         </button>
         <button onclick="switchTab('tracker')" id="tab-btn-tracker" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
           <span>2. Application Tracker</span>
@@ -210,7 +217,7 @@ tailwind.config = {
 
     <!-- ==================== TAB 1: HYDERABAD JOB BOARD ==================== -->
     <section id="tab-jobs" class="tab-panel space-y-5">
-      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-2.5 sm:gap-4">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 mr-1">Type:</span>
           <button onclick="setJobFilter('type', 'ALL')" data-filter-type="ALL" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">All Targets</button>
@@ -218,6 +225,11 @@ tailwind.config = {
           <button onclick="setJobFilter('type', 'Consulting / Eng')" data-filter-type="Consulting / Eng" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Tier-1 Digital Eng</button>
           <button onclick="setJobFilter('type', 'Email Alert')" data-filter-type="Email Alert" class="filter-type-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Email Alerts</button>
           <button onclick="toggleExcludeEmailAlerts()" id="exclude-email-alerts-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60">Hide Email Alerts: OFF</button>
+          <select id="notice-filter-select" onchange="jobFilters.notice = this.value; renderJobBoard();" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+            <option value="ALL">Notice: All</option>
+            <option value="bench">Bench / Early Release OK</option>
+            <option value="90d">90-Day Notice OK</option>
+          </select>
         </div>
 
         <div class="flex flex-wrap items-center gap-2">
@@ -225,6 +237,8 @@ tailwind.config = {
           <button onclick="setJobFilter('stack', 'ALL')" data-filter-stack="ALL" class="filter-stack-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">All</button>
           <button onclick="setJobFilter('stack', 'Angular')" data-filter-stack="Angular" class="filter-stack-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Angular</button>
           <button onclick="setJobFilter('stack', 'React')" data-filter-stack="React" class="filter-stack-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">React</button>
+          <button onclick="toggleHyderabadFirst()" id="hyd-first-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white">Hyderabad First: ON</button>
+          <button onclick="resetHiddenJobs()" id="hidden-jobs-btn" class="hidden px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Show Hidden (0)</button>
         </div>
 
         <div class="relative w-full md:w-64">
@@ -262,6 +276,10 @@ tailwind.config = {
 
     <!-- ==================== TAB 2: APPLICATION TRACKER ==================== -->
     <section id="tab-tracker" class="tab-panel hidden space-y-5">
+      <div class="rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 px-4 py-2.5 text-xs text-amber-900 dark:text-amber-200 flex items-center justify-between gap-2">
+        <span>Tip: Browser storage stays local to this device. Export <strong>Backup JSON</strong> once a week.</span>
+        <button onclick="exportJSON()" class="px-2.5 py-1 rounded-lg bg-amber-600 text-white font-bold">Backup Now</button>
+      </div>
       <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-3">
         <div class="flex flex-wrap items-center gap-2">
           <button onclick="openAppModal()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold transition">+ Add Application</button>
@@ -275,6 +293,7 @@ tailwind.config = {
             <option value="Managerial / HR">Managerial / HR</option>
             <option value="Offer">Offer Received 🎉</option>
             <option value="Rejected">Closed / Rejected</option>
+            <option value="OVERDUE">Overdue Follow-ups</option>
           </select>
         </div>
         <div class="flex flex-wrap items-center gap-2">
@@ -596,6 +615,14 @@ tailwind.config = {
             <input type="text" id="app-notes" placeholder="Recruiter, referral, round info" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
           </div>
         </div>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Saved Job Description (JD) & Next Follow-Up</label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-2">
+            <input type="date" id="app-followup" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs" />
+            <input type="text" id="app-release-tag" placeholder="Notice / Release note (e.g., 30d early release)" class="sm:col-span-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs" />
+          </div>
+          <textarea id="app-jd" rows="3" placeholder="Paste JD text here so Garima can reopen it before interviews..." class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono"></textarea>
+        </div>
         <div class="flex justify-end gap-2 pt-2">
           <button type="button" onclick="closeAppModal()" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold">Cancel</button>
           <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Save</button>
@@ -908,7 +935,9 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     ];
 
     // ==================== STATE ====================
-    let jobFilters = { type: 'ALL', stack: 'ALL', excludeEmailAlerts: false };
+    let jobFilters = { type: 'ALL', stack: 'ALL', excludeEmailAlerts: false, hyderabadFirst: true, notice: 'ALL' };
+    let hiddenJobIds = [];
+    let activeJdModalPacket = '';
     let applications = [];
     let snapshots = [];
     let completedPrepIds = [];
@@ -953,6 +982,7 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
       try { snapshots = JSON.parse(localStorage.getItem('garima_u_snaps_v1') || '[]'); } catch { snapshots = []; }
       try { completedPrepIds = JSON.parse(localStorage.getItem('garima_u_prep_v1') || '[]'); } catch { completedPrepIds = []; }
       try { masteredRoleQAs = JSON.parse(localStorage.getItem('garima_u_qa_v1') || '[]'); } catch { masteredRoleQAs = []; }
+      try { hiddenJobIds = JSON.parse(localStorage.getItem('garima_u_hidden_jobs_v1') || '[]'); } catch { hiddenJobIds = []; }
     }
 
     function saveApps() {
@@ -1124,9 +1154,12 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     }
 
     function mergeRemoteJobs_(remoteJobs) {
-      const seen = new Set(CURATED_JOBS.map(j => j.id));
+      const seenIds = new Set(CURATED_JOBS.map(j => j.id));
+      const seenPairs = new Set(CURATED_JOBS.map(j => `${String(j.company||'').toLowerCase().trim()}|${String(j.role||'').toLowerCase().trim()}`));
       for (const rj of remoteJobs) {
-        if (!rj || !rj.id || seen.has(rj.id)) continue;
+        if (!rj || !rj.id || seenIds.has(rj.id)) continue;
+        const pairKey = `${String(rj.company||'').toLowerCase().trim()}|${String(rj.role||'').toLowerCase().trim()}`;
+        if (seenPairs.has(pairKey)) continue;
         CURATED_JOBS.push({
           id: String(rj.id),
           type: rj.type || 'Product / GCC',
@@ -1140,7 +1173,8 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
           applyUrl: rj.applyUrl || 'https://www.linkedin.com/jobs/',
           linkedinUrl: rj.linkedinUrl || 'https://www.linkedin.com/jobs/'
         });
-        seen.add(rj.id);
+        seenIds.add(rj.id);
+        seenPairs.add(pairKey);
       }
     }
 
@@ -1177,15 +1211,33 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
         const src = String(j.source || '').toLowerCase();
         return t.includes('email') || t.includes('alert') || src.includes('email') || src.includes('alert');
       };
+      const hiddenBtn = document.getElementById('hidden-jobs-btn');
+      if (hiddenBtn) {
+        if (hiddenJobIds.length) {
+          hiddenBtn.classList.remove('hidden');
+          hiddenBtn.textContent = `Show Hidden (${hiddenJobIds.length})`;
+        } else {
+          hiddenBtn.classList.add('hidden');
+        }
+      }
       const filtered = CURATED_JOBS.filter(j => {
+        if (hiddenJobIds.includes(j.id)) return false;
         const emailFlag = isEmailAlertJob(j);
         if (jobFilters.excludeEmailAlerts && emailFlag) return false;
         const tOk = jobFilters.type === 'ALL'
           || (jobFilters.type === 'Email Alert' ? emailFlag : j.type === jobFilters.type);
+        const nOk = jobFilters.notice === 'ALL' || (jobFilters.notice === 'bench' ? j.type === 'Consulting / Eng' : j.type !== 'Consulting / Eng');
         const sOk = jobFilters.stack === 'ALL' || j.stack.some(s => s.toLowerCase().includes(jobFilters.stack.toLowerCase()));
         const qOk = !q || j.company.toLowerCase().includes(q) || j.role.toLowerCase().includes(q) || j.location.toLowerCase().includes(q);
-        return tOk && sOk && qOk;
+        return tOk && nOk && sOk && qOk;
       });
+      if (jobFilters.hyderabadFirst) {
+        filtered.sort((a, b) => {
+          const ah = String(a.location || '').toLowerCase().includes('hyderabad') ? 0 : 1;
+          const bh = String(b.location || '').toLowerCase().includes('hyderabad') ? 0 : 1;
+          return ah - bh;
+        });
+      }
       document.getElementById('badge-jobs-count').textContent = filtered.length;
       document.getElementById('job-board-grid').innerHTML = filtered.map(j => `
         <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col justify-between gap-4">
@@ -1198,7 +1250,10 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
               </div>
               <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-bold whitespace-nowrap">${j.ctc}</span>
             </div>
-            <p class="text-xs text-slate-500 dark:text-slate-400">📍 ${j.location}</p>
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <p class="text-xs text-slate-500 dark:text-slate-400">📍 ${j.location}</p>
+              <span class="px-2 py-0.5 text-[10px] font-semibold rounded bg-amber-50 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300">${j.type === 'Consulting / Eng' ? '30–45d Early OK' : '90d Notice OK'}</span>
+            </div>
             <div class="flex flex-wrap gap-1.5">
               ${j.stack.map(t => `<span class="px-2 py-0.5 text-[11px] rounded-md bg-slate-100 dark:bg-slate-800">${t}</span>`).join('')}
             </div>
@@ -1209,8 +1264,10 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
               <a href="${j.linkedinUrl}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-1.5 px-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-semibold">LinkedIn ↗</a>
             </div>
             <div class="flex gap-2">
-              <button onclick="quickAddJob('${j.id}')" class="flex-1 py-2 px-3 rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white text-xs font-semibold">+ Tracker</button>
-              <button onclick="tailorForJob('${j.id}')" class="flex-1 py-2 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">✨ Tailor Resume</button>
+              <button onclick="quickAddJob('${j.id}')" class="flex-1 py-2 px-2 rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white text-xs font-semibold">+ Tracker</button>
+              <button onclick="tailorForJob('${j.id}')" class="flex-1 py-2 px-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">✨ Tailor</button>
+              <button onclick="atsAuditJob('${j.id}')" class="py-2 px-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold">ATS</button>
+              <button onclick="hideJobCard('${j.id}')" title="Hide card" class="py-2 px-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-rose-50 text-slate-500 hover:text-rose-600 text-xs font-semibold">Hide</button>
             </div>
           </div>
         </div>
@@ -1226,6 +1283,17 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
       showToast(`Added ${j.company} to Tracker`);
     }
 
+
+    function atsAuditJob(id) {
+      const j = CURATED_JOBS.find(x => x.id === id);
+      if (!j) return;
+      const jdText = `${j.company} - ${j.role} (${j.location}). Stack: ${(j.stack || []).join(', ')}. Java 17, Spring Boot 3, Microservices, Angular 17+, SQL.`;
+      document.getElementById('cv-input-text').value = `${getResumePlainText(currentResume || BASE_RESUME)}\n\nTARGET JD:\n${jdText}`;
+      analyzeCV();
+      switchTab('cv');
+      showToast(`Ran ATS audit for ${j.company}`);
+    }
+
     function tailorForJob(id) {
       const j = CURATED_JOBS.find(x => x.id === id);
       if (!j) return;
@@ -1237,10 +1305,58 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
       showToast(`Loaded ${j.company} preset in Resume Tailor`);
     }
 
+
+    function toggleHyderabadFirst() {
+      jobFilters.hyderabadFirst = !jobFilters.hyderabadFirst;
+      const btn = document.getElementById('hyd-first-btn');
+      if (btn) {
+        btn.textContent = jobFilters.hyderabadFirst ? 'Hyderabad First: ON' : 'Hyderabad First: OFF';
+        btn.className = jobFilters.hyderabadFirst
+          ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white'
+          : 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+      }
+      renderJobBoard();
+    }
+    function hideJobCard(id) {
+      if (!hiddenJobIds.includes(id)) {
+        hiddenJobIds.push(id);
+        localStorage.setItem('garima_u_hidden_jobs_v1', JSON.stringify(hiddenJobIds));
+        renderJobBoard();
+        showToast('Hid job card');
+      }
+    }
+    function resetHiddenJobs() {
+      hiddenJobIds = [];
+      localStorage.removeItem('garima_u_hidden_jobs_v1');
+      renderJobBoard();
+      showToast('Restored hidden cards');
+    }
+    function openJdModal(id) {
+      const a = applications.find(x => x.id === id);
+      if (!a) return;
+      document.getElementById('jd-modal-title').textContent = `${a.company} — ${a.role}`;
+      document.getElementById('jd-modal-meta').textContent = `Status: ${a.status} • Follow-up: ${a.followup || 'Not set'} • Notice: ${a.releaseTag || 'Jan 14 roll-off / 30–45d early release'}`;
+      document.getElementById('jd-modal-body').textContent = a.jd || 'No JD saved yet. Click Edit on this row to paste the JD.';
+      activeJdModalPacket = `Hi Recruiter, sharing Garima Singh (Senior Java Full-Stack Developer, Hyderabad — Java 17, Spring Boot 3, Angular 17+, SSO; GitHub Copilot & OCI GenAI certified). Target: ${a.ctc || '₹22–34 LPA'}. Rolling off TriNet engagement on Jan 14, 2027 (${a.releaseTag || 'early-release flexible'}). Role: ${a.company} — ${a.role}.`;
+      document.getElementById('jd-modal').classList.remove('hidden');
+    }
+    function closeJdModal() { document.getElementById('jd-modal').classList.add('hidden'); }
+    function copyRecruiterPacketFromModal() {
+      const ta = document.createElement('textarea');
+      ta.value = activeJdModalPacket;
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+      showToast('Copied recruiter packet');
+    }
+
     // ==================== TAB 2: TRACKER ====================
     function renderTracker() {
       const filter = document.getElementById('tracker-status-filter').value;
-      const rows = applications.filter(a => filter === 'ALL' || a.status === filter);
+      const todayIso = new Date().toISOString().slice(0, 10);
+      const rows = applications.filter(a => {
+        if (filter === 'ALL') return true;
+        if (filter === 'OVERDUE') return Boolean(a.followup && a.followup < todayIso && a.status !== 'Offer' && a.status !== 'Rejected');
+        return a.status === filter;
+      });
       const tbody = document.getElementById('tracker-table-body');
       const empty = document.getElementById('tracker-empty-state');
       if (!rows.length) { tbody.innerHTML = ''; empty.classList.remove('hidden'); return; }
@@ -1260,7 +1376,13 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
             </select>
           </td>
           <td class="py-3 px-4 text-xs font-semibold text-emerald-600 dark:text-emerald-400 whitespace-nowrap">${escapeHtml(a.ctc || '-')}</td>
-          <td class="py-3 px-4 text-xs max-w-xs">${escapeHtml(a.notes || '-')}</td>
+          <td class="py-3 px-4 text-xs max-w-xs space-y-1">
+            <div>${escapeHtml(a.notes || '-')}</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${a.followup ? `<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 text-[10px] font-semibold">Follow-up: ${escapeHtml(a.followup)}</span>` : ''}
+              <button onclick="openJdModal('${a.id}')" class="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300 text-[10px] font-semibold hover:underline">JD & Packet</button>
+            </div>
+          </td>
           <td class="py-3 px-4 text-right whitespace-nowrap space-x-1">
             <button onclick="openAppModal('${a.id}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800">Edit</button>
             <button onclick="deleteApp('${a.id}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold text-rose-600">Del</button>
@@ -1289,6 +1411,9 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
           document.getElementById('app-status').value = a.status;
           document.getElementById('app-ctc').value = a.ctc || '';
           document.getElementById('app-notes').value = a.notes || '';
+          document.getElementById('app-followup').value = a.followup || '';
+          document.getElementById('app-release-tag').value = a.releaseTag || '';
+          document.getElementById('app-jd').value = a.jd || '';
           document.getElementById('app-snapshot-id').value = a.snapshotId || '';
           document.getElementById('app-snapshot-label').value = a.snapshotLabel || '';
         }
@@ -1312,6 +1437,9 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
         status: document.getElementById('app-status').value,
         ctc: document.getElementById('app-ctc').value.trim(),
         notes: document.getElementById('app-notes').value.trim(),
+        followup: document.getElementById('app-followup').value,
+        releaseTag: document.getElementById('app-release-tag').value.trim(),
+        jd: document.getElementById('app-jd').value.trim(),
         snapshotId: document.getElementById('app-snapshot-id').value,
         snapshotLabel: document.getElementById('app-snapshot-label').value
       };
@@ -1577,8 +1705,12 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     }
 
     function downloadHTMLCopy() {
-      const html = `<!DOCTYPE html><html><head><meta charset="UTF-8"><script src="https://cdn.tailwindcss.com"><\/script><style>body{background:#fff;padding:24px;font-family:${resumeFont==='serif'?'Georgia,serif':'Inter,sans-serif'}}.tailor-highlight{background:none!important;border:none!important;padding:0!important;margin:0!important}</style></head><body><article style="max-width:210mm;margin:0 auto">${document.getElementById('resume-preview').innerHTML}</article></body></html>`;
-      downloadFile(html, `Garima_Singh_Resume_${(document.getElementById('tailor-company-input').value||'Tailored').replace(/\s+/g,'_')}.html`, 'text/html');
+      const docType = '<' + '!DOCTYPE html>';
+      const headOpen = '<' + 'html><' + 'head><meta charset="UTF-8"><script src="https://cdn.tailwindcss.com"><\/script><style>body{background:#fff;padding:24px;font-family:' + (resumeFont === 'serif' ? 'Georgia,serif' : 'Inter,sans-serif') + '}.tailor-highlight{background:none!important;border:none!important;padding:0!important;margin:0!important}</style></head><' + 'body><article style="max-width:210mm;margin:0 auto">';
+      const tailClose = '</article></' + 'body></' + 'html>';
+      const cleanHtml = docType + headOpen + document.getElementById('resume-preview').innerHTML + tailClose;
+      const company = (document.getElementById('tailor-company-input').value || 'Tailored').replace(/\s+/g, '_');
+      downloadFile(cleanHtml, `Garima_Singh_Resume_${company}.html`, 'text/html');
     }
 
     function openSnapshotModal(andLogApp) {
