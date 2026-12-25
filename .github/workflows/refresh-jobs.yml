@@ -40,7 +40,7 @@ jobs:
                       title = item.get("title", "")
                       loc = item.get("location", "")
                       blob = f"{title} {loc} {' '.join(item.get('tags', []))}".lower()
-                      if any(k in blob for k in ["java", "angular", "spring", "full stack", "fullstack", "software engineer"]):
+                      if any(k in blob for k in ["java", "angular", "spring", "full stack", "fullstack", "software engineer", "india", "hyderabad"]):
                           add_job({
                               "id": f"arb-{item.get('slug', len(jobs))}",
                               "type": "Product / GCC",
