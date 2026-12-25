@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-24T19:52:27.917434+00:00",
-  "count": 23,
+  "updatedAt": "2026-12-25T03:37:17.654919+00:00",
+  "count": 18,
   "jobs": [
+    {
+      "id": "arb-fullstack-engineer-with-frontend-focus-leipzig-485390",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Spread Group",
+      "role": "Fullstack Engineer with Frontend Focus (f/m/d)",
+      "location": "Leipzig, Sachsen, Germany",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Fullstack%20Engineer%20with%20Frontend%20Focus%20%28f/m/d%29"
+    },
     {
       "id": "arb-full-stack-software-engineer-berlin-82401",
       "type": "Product / GCC",
@@ -33,64 +48,19 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Computer%20Radar%20Software%20Engineer%20for%20Drone%20Systems%20%28m/w/d%29"
     },
     {
-      "id": "arb-senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
+      "id": "arb-software-engineer-106173",
       "type": "Product / GCC",
       "source": "Arbeitnow",
-      "company": "isaraerospace",
-      "role": "Senior Application Software Engineer, Data & Analyitcs (f/m/d)",
-      "location": "Parsdorf, Bavaria",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/senior-application-software-engineer-data-analyitcs-parsdorf-bavaria-211326",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Application%20Software%20Engineer%2C%20Data%20%26%20Analyitcs%20%28f/m/d%29"
-    },
-    {
-      "id": "arb-data-backend-software-engineer-parsdorf-bavaria-245056",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "isaraerospace",
-      "role": "Data & Backend Software Engineer (f/m/d)",
-      "location": "Parsdorf, Bavaria",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-backend-software-engineer-parsdorf-bavaria-245056",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Data%20%26%20Backend%20Software%20Engineer%20%28f/m/d%29"
-    },
-    {
-      "id": "arb-application-software-engineer-data-analytics-parsdorf-bavaria-70139",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "isaraerospace",
-      "role": "Application Software Engineer, Data & Analytics (f/m/d)",
-      "location": "Parsdorf, Bavaria",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/isaraerospace/application-software-engineer-data-analytics-parsdorf-bavaria-70139",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Application%20Software%20Engineer%2C%20Data%20%26%20Analytics%20%28f/m/d%29"
-    },
-    {
-      "id": "arb-staff-software-engineer-firefox-enterprise-13575",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "mozilla",
-      "role": "Staff Software Engineer, Firefox Enterprise",
+      "company": "nCino, Inc.",
+      "role": "Software Engineer",
       "location": "Remote",
       "ctc": "Market",
       "stack": [
         "Java"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mozilla/staff-software-engineer-firefox-enterprise-13575",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Staff%20Software%20Engineer%2C%20Firefox%20Enterprise"
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/ncino-inc/software-engineer-106173",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer"
     },
     {
       "id": "arb-senior-software-engineer-infrastructure-london-106683",
@@ -108,36 +78,6 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28Infrastructure%29"
     },
     {
-      "id": "arb-senior-software-engineer-ii-frontend-search-core-london-381637",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Legal Counsel - 12 month FTC at Rightmove Greenhouse",
-      "role": "Senior Software Engineer II (Frontend) - Search Core",
-      "location": "London",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/senior-software-engineer-ii-frontend-search-core-london-381637",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20II%20%28Frontend%29%20-%20Search%20Core"
-    },
-    {
-      "id": "arb-principal-java-engineer-distributed-systems-serverless-elasticsearch-234008",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Elastic",
-      "role": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
-      "location": "Remote",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-234008",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Principal%20Java%20Engineer%20-%20Distributed%20Systems%2C%20Serverless%20-%20Elasticsearch"
-    },
-    {
       "id": "arb-ai-software-engineer-b-bordeaux-777",
       "type": "Product / GCC",
       "source": "Arbeitnow",
@@ -151,21 +91,6 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://www.arbeitnow.fr/jobs/companies/sfeir/ai-software-engineer-b-bordeaux-777",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=AI%20Software%20Engineer%20%28F/H/NB%29"
-    },
-    {
-      "id": "arb-staff-engineer-platform-paris-3343",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Malt",
-      "role": "Staff Engineer Platform",
-      "location": "Paris",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/malt/staff-engineer-platform-paris-3343",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Staff%20Engineer%20Platform"
     },
     {
       "id": "rem-2091138",
