@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:37:17.654919+00:00",
+  "updatedAt": "2026-12-25T07:39:17.751996+00:00",
   "count": 18,
   "jobs": [
     {
@@ -33,21 +33,6 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20/%20Software%20Engineer%20%28m/w/d%29"
     },
     {
-      "id": "arb-computer-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196576",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Alpineeagle",
-      "role": "Computer Radar Software Engineer for Drone Systems (m/w/d)",
-      "location": "Karlsruhe, Baden-W\u00fcrttemberg, M\u00fcnchen, Bavaria",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/alpineeagle/computer-radar-software-engineer-for-drone-systems-karlsruhe-baden-wurttemberg-munchen-bavaria-196576",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Computer%20Radar%20Software%20Engineer%20for%20Drone%20Systems%20%28m/w/d%29"
-    },
-    {
       "id": "arb-software-engineer-106173",
       "type": "Product / GCC",
       "source": "Arbeitnow",
@@ -63,34 +48,49 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer"
     },
     {
-      "id": "arb-senior-software-engineer-infrastructure-london-106683",
+      "id": "arb-senior-fullstack-typescript-developer-product-engineer-paris-337948",
       "type": "Product / GCC",
       "source": "Arbeitnow",
-      "company": "Thought Machine",
-      "role": "Senior Software Engineer (Infrastructure)",
-      "location": "United Kingdom, London",
+      "company": "Lemlist",
+      "role": "Senior Fullstack TypeScript Developer (Product Engineer)",
+      "location": "Paris",
       "ctc": "Market",
       "stack": [
         "Java"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-infrastructure-london-106683",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28Infrastructure%29"
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Fullstack%20TypeScript%20Developer%20%28Product%20Engineer%29"
     },
     {
-      "id": "arb-ai-software-engineer-b-bordeaux-777",
+      "id": "arb-senior-fullstack-ts-developer-backend-oriented-paris-20824",
       "type": "Product / GCC",
       "source": "Arbeitnow",
-      "company": "SFEIR",
-      "role": "AI Software Engineer (F/H/NB)",
-      "location": "Bordeaux",
+      "company": "Lemlist",
+      "role": "Senior Fullstack TS Developer (backend-oriented)",
+      "location": "Paris",
       "ctc": "Market",
       "stack": [
         "Java"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/sfeir/ai-software-engineer-b-bordeaux-777",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=AI%20Software%20Engineer%20%28F/H/NB%29"
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-ts-developer-backend-oriented-paris-20824",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Fullstack%20TS%20Developer%20%28backend-oriented%29"
+    },
+    {
+      "id": "arb-senior-fullstack-engineer-paris-159075",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Orasio",
+      "role": "Senior Fullstack Engineer",
+      "location": "Paris",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/orasio/senior-fullstack-engineer-paris-159075",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Fullstack%20Engineer"
     },
     {
       "id": "rem-2091138",
