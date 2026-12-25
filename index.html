@@ -238,6 +238,7 @@ tailwind.config = {
           <button onclick="setJobFilter('stack', 'Angular')" data-filter-stack="Angular" class="filter-stack-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Angular</button>
           <button onclick="setJobFilter('stack', 'React')" data-filter-stack="React" class="filter-stack-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">React</button>
           <button onclick="toggleHyderabadFirst()" id="hyd-first-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white">Hyderabad First: ON</button>
+          <button onclick="toggleHyderabadOnly()" id="hyd-only-btn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Hyderabad Only: OFF</button>
           <button onclick="resetHiddenJobs()" id="hidden-jobs-btn" class="hidden px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">Show Hidden (0)</button>
         </div>
 
@@ -935,7 +936,7 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     ];
 
     // ==================== STATE ====================
-    let jobFilters = { type: 'ALL', stack: 'ALL', excludeEmailAlerts: false, hyderabadFirst: true, notice: 'ALL' };
+    let jobFilters = { type: 'ALL', stack: 'ALL', excludeEmailAlerts: false, hyderabadFirst: true, hyderabadOnly: false, notice: 'ALL' };
     let hiddenJobIds = [];
     let activeJdModalPacket = '';
     let applications = [];
@@ -1229,7 +1230,9 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
         const nOk = jobFilters.notice === 'ALL' || (jobFilters.notice === 'bench' ? j.type === 'Consulting / Eng' : j.type !== 'Consulting / Eng');
         const sOk = jobFilters.stack === 'ALL' || j.stack.some(s => s.toLowerCase().includes(jobFilters.stack.toLowerCase()));
         const qOk = !q || j.company.toLowerCase().includes(q) || j.role.toLowerCase().includes(q) || j.location.toLowerCase().includes(q);
-        return tOk && nOk && sOk && qOk;
+        const isHyd = String(j.location || '').toLowerCase().includes('hyderabad');
+        const hOk = !jobFilters.hyderabadOnly || isHyd;
+        return tOk && nOk && sOk && qOk && hOk;
       });
       if (jobFilters.hyderabadFirst) {
         filtered.sort((a, b) => {
@@ -1248,7 +1251,10 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
                 <h3 class="text-base font-bold mt-1">${j.company}</h3>
                 <p class="text-xs font-medium text-indigo-600 dark:text-indigo-400">${j.role}</p>
               </div>
-              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-bold whitespace-nowrap">${j.ctc}</span>
+              <div class="flex flex-col items-end gap-1">
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-bold whitespace-nowrap">${j.ctc}</span>
+                <span class="px-1.5 py-0.5 text-[10px] font-bold rounded ${String(j.location||'').toLowerCase().includes('hyderabad') ? 'bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300' : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300'}">${String(j.location||'').toLowerCase().includes('hyderabad') ? 'HYD' : 'REMOTE'}</span>
+              </div>
             </div>
             <div class="flex items-center justify-between gap-2 flex-wrap">
               <p class="text-xs text-slate-500 dark:text-slate-400">📍 ${j.location}</p>
@@ -1305,6 +1311,18 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
       showToast(`Loaded ${j.company} preset in Resume Tailor`);
     }
 
+
+    function toggleHyderabadOnly() {
+      jobFilters.hyderabadOnly = !jobFilters.hyderabadOnly;
+      const btn = document.getElementById('hyd-only-btn');
+      if (btn) {
+        btn.textContent = jobFilters.hyderabadOnly ? 'Hyderabad Only: ON' : 'Hyderabad Only: OFF';
+        btn.className = jobFilters.hyderabadOnly
+          ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-600 text-white'
+          : 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+      }
+      renderJobBoard();
+    }
 
     function toggleHyderabadFirst() {
       jobFilters.hyderabadFirst = !jobFilters.hyderabadFirst;
@@ -1706,7 +1724,7 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
 
     function downloadHTMLCopy() {
       const docType = '<' + '!DOCTYPE html>';
-      const headOpen = '<' + 'html><' + 'head><meta charset="UTF-8"><script src="https://cdn.tailwindcss.com"><\/script><style>body{background:#fff;padding:24px;font-family:' + (resumeFont === 'serif' ? 'Georgia,serif' : 'Inter,sans-serif') + '}.tailor-highlight{background:none!important;border:none!important;padding:0!important;margin:0!important}</style></head><' + 'body><article style="max-width:210mm;margin:0 auto">';
+      const headOpen = '<' + 'html><' + 'head><meta charset="UTF-8">' + '<' + 'script src="https://cdn.tailwindcss.com"></' + 'script>' + '<style>body{background:#fff;padding:24px;font-family:' + (resumeFont === 'serif' ? 'Georgia,serif' : 'Inter,sans-serif') + '}.tailor-highlight{background:none!important;border:none!important;padding:0!important;margin:0!important}</style></head><' + 'body><article style="max-width:210mm;margin:0 auto">';
       const tailClose = '</article></' + 'body></' + 'html>';
       const cleanHtml = docType + headOpen + document.getElementById('resume-preview').innerHTML + tailClose;
       const company = (document.getElementById('tailor-company-input').value || 'Tailored').replace(/\s+/g, '_');
@@ -1976,5 +1994,23 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
           <button type="button" onclick="importEmailAlertsFromText()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold">Parse & Add Alerts</button>
         </div>
       </div>
+
+  <div id="jd-modal" class="no-print fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-2xl w-full p-6 border border-slate-200 dark:border-slate-800 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 id="jd-modal-title" class="text-base font-bold">Saved JD & Recruiter Packet</h3>
+          <p id="jd-modal-meta" class="text-xs text-slate-500 dark:text-slate-400"></p>
+        </div>
+        <button onclick="closeJdModal()" class="text-slate-400 hover:text-slate-200 text-xl font-bold">&times;</button>
+      </div>
+      <pre id="jd-modal-body" class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-xs whitespace-pre-wrap max-h-72 overflow-y-auto font-mono"></pre>
+      <div class="flex justify-end gap-2">
+        <button onclick="copyRecruiterPacketFromModal()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold">Copy Recruiter Packet</button>
+        <button onclick="closeJdModal()" class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-xs font-semibold">Close</button>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
