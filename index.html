@@ -20,6 +20,22 @@ tailwind.config = {
         }
       }
     }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['app-modal', 'snapshot-modal', 'original-cv-modal', 'buyout-modal', 'email-alert-modal', 'jd-modal'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el && !el.classList.contains('hidden')) el.classList.add('hidden');
+        });
+      }
+    });
+    ['app-modal', 'snapshot-modal', 'original-cv-modal', 'buyout-modal', 'email-alert-modal', 'jd-modal'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('click', (e) => { if (e.target === el) el.classList.add('hidden'); });
+      }
+    });
+
   </script>
   <style>
     body { font-family: 'Inter', system-ui, sans-serif; }
@@ -188,7 +204,7 @@ tailwind.config = {
       <nav class="flex gap-1.5 overflow-x-auto mt-2.5 sm:mt-3 pt-1 pb-1 snap-x" style="-webkit-overflow-scrolling: touch;" role="tablist">
         <button onclick="switchTab('jobs')" id="tab-btn-jobs" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 bg-indigo-600 text-white shadow-sm">
           <span>1. Hyderabad Job Board</span>
-          <span id="badge-jobs-count" class="px-1.5 py-0.5 text-[11px] rounded-full bg-white/20">25</span>
+          <span id="badge-jobs-count" class="px-1.5 py-0.5 text-[11px] rounded-full bg-white/20">0</span>
         </button>
         <button onclick="switchTab('tracker')" id="tab-btn-tracker" class="tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition flex items-center gap-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
           <span>2. Application Tracker</span>
@@ -1155,13 +1171,12 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     }
 
     function mergeRemoteJobs_(remoteJobs) {
-      const seenIds = new Set(CURATED_JOBS.map(j => j.id));
-      const seenPairs = new Set(CURATED_JOBS.map(j => `${String(j.company||'').toLowerCase().trim()}|${String(j.role||'').toLowerCase().trim()}`));
+      const seenPairs = new Set(
+        CURATED_JOBS.map(j => `${String(j.company||'').toLowerCase().trim()}|${String(j.role||'').toLowerCase().trim()}`)
+      );
       for (const rj of remoteJobs) {
-        if (!rj || !rj.id || seenIds.has(rj.id)) continue;
-        const pairKey = `${String(rj.company||'').toLowerCase().trim()}|${String(rj.role||'').toLowerCase().trim()}`;
-        if (seenPairs.has(pairKey)) continue;
-        CURATED_JOBS.push({
+        if (!rj || !rj.id) continue;
+        const normalized = {
           id: String(rj.id),
           type: rj.type || 'Product / GCC',
           source: rj.source || '',
@@ -1173,8 +1188,15 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
           preset: rj.preset || 'fullstack-angular',
           applyUrl: rj.applyUrl || 'https://www.linkedin.com/jobs/',
           linkedinUrl: rj.linkedinUrl || 'https://www.linkedin.com/jobs/'
-        });
-        seenIds.add(rj.id);
+        };
+        const existingIdx = CURATED_JOBS.findIndex(x => x.id === normalized.id);
+        if (existingIdx !== -1) {
+          CURATED_JOBS[existingIdx] = normalized;
+          continue;
+        }
+        const pairKey = `${normalized.company.toLowerCase().trim()}|${normalized.role.toLowerCase().trim()}`;
+        if (seenPairs.has(pairKey)) continue;
+        CURATED_JOBS.push(normalized);
         seenPairs.add(pairKey);
       }
     }
@@ -1205,6 +1227,19 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
       renderJobBoard();
     }
 
+    function renderLocationBadge_(location) {
+      const locStr = String(location || '').trim();
+      const locLow = locStr.toLowerCase();
+      const isRemote = locLow.includes('remote');
+      const badgeLabel = isRemote ? 'Remote' : (locStr.split(',')[0].trim() || 'India');
+      const badgeCls = isRemote
+        ? 'bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-300'
+        : (locLow.includes('hyderabad')
+            ? 'bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300'
+            : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300');
+      return `<span class="px-1.5 py-0.5 text-[10px] font-bold rounded ${badgeCls}">${escapeHtml(badgeLabel)}</span>`;
+    }
+
     function renderJobBoard() {
       const q = (document.getElementById('job-search-input').value || '').toLowerCase().trim();
       const isEmailAlertJob = j => {
@@ -1227,7 +1262,10 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
         if (jobFilters.excludeEmailAlerts && emailFlag) return false;
         const tOk = jobFilters.type === 'ALL'
           || (jobFilters.type === 'Email Alert' ? emailFlag : j.type === jobFilters.type);
-        const nOk = jobFilters.notice === 'ALL' || (jobFilters.notice === 'bench' ? j.type === 'Consulting / Eng' : j.type !== 'Consulting / Eng');
+        const nOk = jobFilters.notice === 'ALL'
+          || (jobFilters.notice === 'bench'
+              ? (j.type === 'Consulting / Eng' || /remote/i.test(String(j.location || '')))
+              : (j.type !== 'Consulting / Eng'));
         const sOk = jobFilters.stack === 'ALL' || j.stack.some(s => s.toLowerCase().includes(jobFilters.stack.toLowerCase()));
         const qOk = !q || j.company.toLowerCase().includes(q) || j.role.toLowerCase().includes(q) || j.location.toLowerCase().includes(q);
         const isHyd = String(j.location || '').toLowerCase().includes('hyderabad');
@@ -1253,18 +1291,7 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
               </div>
               <div class="flex flex-col items-end gap-1">
                 <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-bold whitespace-nowrap">${j.ctc}</span>
-                ${(() => {
-                  const locStr = String(j.location || '').trim();
-                  const locLow = locStr.toLowerCase();
-                  const isRemote = locLow.includes('remote');
-                  const badgeLabel = isRemote ? 'Remote' : (locStr.split(',')[0].trim() || 'India');
-                  const badgeCls = isRemote
-                    ? 'bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-300'
-                    : (locLow.includes('hyderabad')
-                        ? 'bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300'
-                        : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300');
-                  return `<span class="px-1.5 py-0.5 text-[10px] font-bold rounded ${badgeCls}">${escapeHtml(badgeLabel)}</span>`;
-                })()}
+                ${renderLocationBadge_(j.location)}
               </div>
             </div>
             <div class="flex items-center justify-between gap-2 flex-wrap">
@@ -1370,11 +1397,32 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
       document.getElementById('jd-modal').classList.remove('hidden');
     }
     function closeJdModal() { document.getElementById('jd-modal').classList.add('hidden'); }
+    async function copyTextSafe_(text, toastMsg) {
+      const val = String(text || '');
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(val);
+          showToast(toastMsg);
+          return;
+        }
+      } catch {}
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = val;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(ok ? toastMsg : 'Copy failed — select text manually');
+      } catch {
+        showToast('Copy failed — select text manually');
+      }
+    }
+
     function copyRecruiterPacketFromModal() {
-      const ta = document.createElement('textarea');
-      ta.value = activeJdModalPacket;
-      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
-      showToast('Copied recruiter packet');
+      copyTextSafe_(activeJdModalPacket, 'Copied recruiter packet');
     }
 
     // ==================== TAB 2: TRACKER ====================
@@ -1727,10 +1775,7 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
 
 
     function copyPlainTextATS() {
-      const ta = document.createElement('textarea');
-      ta.value = getResumePlainText(currentResume);
-      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
-      showToast('Copied plain text resume');
+      copyTextSafe_(getResumePlainText(currentResume), 'Copied plain text resume');
     }
 
     function downloadHTMLCopy() {
@@ -1852,7 +1897,7 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     }
 
     function copyPitchScript() {
-      const b = document.getElementById('pitch-script-box'); b.select(); document.execCommand('copy'); showToast('Copied script');
+      copyTextSafe_(document.getElementById('pitch-script-box').value, 'Copied script');
     }
 
     // ==================== TAB 5: 90-DAY CHECKLIST ====================
@@ -1916,20 +1961,37 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     function expandAllRoleQAs() { allQAsExpanded = !allQAsExpanded; renderRolePrepSection(); }
 
     // Mock Timer
+    function setTimerBadge_(state) {
+      const badge = document.getElementById('timer-status-badge');
+      if (!badge) return;
+      const styles = {
+        Ready: 'px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300',
+        Running: 'px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300',
+        Paused: 'px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300',
+        Done: 'px-2 py-0.5 text-[10px] font-bold uppercase rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300'
+      };
+      badge.textContent = state;
+      badge.className = styles[state] || styles.Ready;
+    }
+
     function setMockTimer(mins) {
       clearInterval(mockTimerInterval); mockTimerRunning = false; mockTimerPresetMins = mins; mockTimerRemainingSecs = mins * 60;
       document.querySelectorAll('.timer-preset-btn').forEach(b => b.className = `timer-preset-btn py-1.5 rounded-lg text-xs font-semibold ${parseInt(b.dataset.preset,10)===mins?'bg-indigo-600 text-white':'bg-slate-100 dark:bg-slate-800'}`);
       document.getElementById('timer-start-btn').textContent = 'Start Timer';
+      setTimerBadge_('Ready');
       updateTimerDisplay();
     }
     function toggleMockTimer() {
       const btn = document.getElementById('timer-start-btn');
-      if (mockTimerRunning) { clearInterval(mockTimerInterval); mockTimerRunning = false; btn.textContent = 'Resume Timer'; }
-      else {
-        mockTimerRunning = true; btn.textContent = 'Pause Timer';
+      if (mockTimerRunning) {
+        clearInterval(mockTimerInterval); mockTimerRunning = false; btn.textContent = 'Resume Timer'; setTimerBadge_('Paused');
+      } else {
+        mockTimerRunning = true; btn.textContent = 'Pause Timer'; setTimerBadge_('Running');
         mockTimerInterval = setInterval(() => {
           mockTimerRemainingSecs--; updateTimerDisplay();
-          if (mockTimerRemainingSecs <= 0) { clearInterval(mockTimerInterval); mockTimerRunning = false; btn.textContent = 'Start Timer'; playChime(); showToast("Time's up!"); }
+          if (mockTimerRemainingSecs <= 0) {
+            clearInterval(mockTimerInterval); mockTimerRunning = false; btn.textContent = 'Start Timer'; setTimerBadge_('Done'); playChime(); showToast("Time's up!");
+          }
         }, 1000);
       }
     }
@@ -1943,8 +2005,17 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
     }
 
     function loadScratchpad() { const v = localStorage.getItem('garima_u_pad_v1'); if (v !== null) document.getElementById('practice-scratchpad').value = v; }
-    function saveScratchpad() { localStorage.setItem('garima_u_pad_v1', document.getElementById('practice-scratchpad').value); }
-    function copyScratchpad() { const el = document.getElementById('practice-scratchpad'); el.select(); document.execCommand('copy'); showToast('Copied notes'); }
+    let scratchpadTimer_ = null;
+    function saveScratchpad() {
+      localStorage.setItem('garima_u_pad_v1', document.getElementById('practice-scratchpad').value);
+      const lbl = document.getElementById('scratchpad-saved-label');
+      if (lbl) {
+        lbl.textContent = 'Saved';
+        clearTimeout(scratchpadTimer_);
+        scratchpadTimer_ = setTimeout(() => { lbl.textContent = 'Auto-saved'; }, 1500);
+      }
+    }
+    function copyScratchpad() { copyTextSafe_(document.getElementById('practice-scratchpad').value, 'Copied notes'); }
     function clearScratchpad() { localStorage.removeItem('garima_u_pad_v1'); document.getElementById('practice-scratchpad').value = ''; }
 
     function openBuyoutModal() { updateReleaseCalc(); document.getElementById('buyout-modal').classList.remove('hidden'); }
@@ -1985,6 +2056,22 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
 
     function escapeHtml(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
     function escapeAttr(s) { return escapeHtml(s).replace(/'/g,'&#39;'); }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ['app-modal', 'snapshot-modal', 'original-cv-modal', 'buyout-modal', 'email-alert-modal', 'jd-modal'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el && !el.classList.contains('hidden')) el.classList.add('hidden');
+        });
+      }
+    });
+    ['app-modal', 'snapshot-modal', 'original-cv-modal', 'buyout-modal', 'email-alert-modal', 'jd-modal'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.addEventListener('click', (e) => { if (e.target === el) el.classList.add('hidden'); });
+      }
+    });
+
   </script>
 
   <!-- ==================== MODAL: PASTE EMAIL ALERTS ==================== -->
