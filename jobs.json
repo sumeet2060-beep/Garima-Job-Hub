@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-26T07:21:46.589117+00:00",
+  "version": "5.00",
+  "updatedAt": "2026-12-26T07:42:46.728678+00:00",
   "count": 5,
+  "totalMatchedBeforeCap": 5,
+  "feedStatus": {
+    "Arbeitnow": {
+      "status": "ok",
+      "ms": 85,
+      "attempts": 1,
+      "matched": 2
+    },
+    "Remotive-java": {
+      "status": "ok",
+      "ms": 31,
+      "attempts": 1
+    },
+    "Remotive-full%20stack": {
+      "status": "ok",
+      "ms": 30,
+      "attempts": 1
+    },
+    "Greenhouse-Zscaler": {
+      "status": "ok",
+      "ms": 53,
+      "attempts": 1,
+      "matched": 2
+    },
+    "Greenhouse-Razorpay": {
+      "status": "ok",
+      "ms": 30,
+      "attempts": 1
+    },
+    "Greenhouse-InMobi": {
+      "status": "ok",
+      "ms": 36,
+      "attempts": 1
+    },
+    "Greenhouse-Zenoti": {
+      "status": "ok",
+      "ms": 55,
+      "attempts": 1,
+      "matched": 1
+    },
+    "Greenhouse-Tide": {
+      "status": "ok",
+      "ms": 36,
+      "attempts": 1
+    },
+    "EmailAlerts": {
+      "status": "ok",
+      "matched": 0
+    }
+  },
   "jobs": [
     {
       "id": "gh-9204540e60",
