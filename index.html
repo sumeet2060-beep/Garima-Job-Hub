@@ -54,7 +54,7 @@ tailwind.config = {
 
     /* Clean Print Output for A4 Resume */
     @media print {
-      @page { size: A4; margin: 10mm 12mm; }
+      @page { size: A4; margin: 0; }
       html, body {
         background: #ffffff !important;
         margin: 0 !important;
@@ -79,7 +79,7 @@ tailwind.config = {
         width: 100% !important;
         min-height: auto !important;
         box-shadow: none !important;
-        padding: 0 !important;
+        padding: 12mm 14mm !important;
         margin: 0 !important;
       }
       .tailor-highlight {
