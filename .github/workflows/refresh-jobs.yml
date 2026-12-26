@@ -26,21 +26,30 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch and merge feeds (v5.05)
+      - name: Fetch and merge feeds (v5.06)
+        id: fetch_feeds
         run: |
           python - <<'EOF'
           import datetime, hashlib, json, os, re, time, urllib.parse, urllib.request
 
-          VERSION = "5.05"
+          VERSION = "5.06"
           MAX_JOBS = 100
-          NOW = datetime.datetime.now(datetime.timezone.utc).isoformat()
+          MAX_EMAIL_AGE_DAYS = 30
+          NOW_DT = datetime.datetime.now(datetime.timezone.utc)
+          NOW = NOW_DT.isoformat()
 
-          ROLE_RE = re.compile(r"\b(java|spring|full[\s-]?stack|backend|software engineer|developer|sde|lead engineer|staff engineer|principal engineer)\b", re.I)
+          ROLE_RE = re.compile(
+              r"\b(java|spring|full[\s-]?stack|backend|software engineer|developer|sde|lead engineer|staff engineer|principal engineer)\b",
+              re.I,
+          )
           SKIP_SUBJECT_RE = re.compile(
               r"your application was sent|thanks for applying|thank you for applying|application received|follow-up on your application|i want to connect|top companies are hiring|ai skills are reshaping|explore roles that elevate",
               re.I,
           )
-          INDIA_RE = re.compile(r"\b(india|hyderabad|bangalore|bengaluru|pune|gurugram|gurgaon|noida|chennai|mumbai|ncr)\b", re.I)
+          INDIA_RE = re.compile(
+              r"\b(india|hyderabad|bangalore|bengaluru|pune|gurugram|gurgaon|noida|chennai|mumbai|ncr)\b",
+              re.I,
+          )
           REMOTE_RE = re.compile(r"\bremote\b", re.I)
           NON_INDIA_LOCK_RE = re.compile(
               r"\b(united states|usa|us-remote|california|new york|chicago|seattle|san francisco|canada|united kingdom|uk|poland|israel|germany|berlin|zurich|zürich|france|australia|emea|latam)\b",
@@ -49,11 +58,12 @@ jobs:
 
           def is_allowed_location(loc: str, is_remote_flag: bool = False) -> bool:
               text = (loc or "").strip()
+              # India-eligible locations always pass first (even on multi-city listings).
               if INDIA_RE.search(text):
                   return True
               if REMOTE_RE.search(text) or is_remote_flag:
-                  # Keep remote roles unless explicitly locked to a non-India region
-                  if NON_INDIA_LOCK_RE.search(text) and not INDIA_RE.search(text):
+                  # Drop roles locked strictly to non-India regions.
+                  if NON_INDIA_LOCK_RE.search(text):
                       return False
                   return True
               return False
@@ -61,12 +71,20 @@ jobs:
           def clean_role(title: str) -> str:
               return re.sub(r"\s+", " ", (title or "")).strip()
 
-          def http_json(url, timeout=15):
-              req = urllib.request.Request(url, headers={"User-Agent": "Garima-Job-Hub/5.05"})
-              t0 = time.time()
-              with urllib.request.urlopen(req, timeout=timeout) as resp:
-                  data = json.loads(resp.read().decode("utf-8", "ignore"))
-              return data, int((time.time() - t0) * 1000)
+          def http_json(url, timeout=20, retries=2):
+              req = urllib.request.Request(url, headers={"User-Agent": "Garima-Job-Hub/5.06"})
+              last_err = None
+              for attempt in range(1, retries + 1):
+                  t0 = time.time()
+                  try:
+                      with urllib.request.urlopen(req, timeout=timeout) as resp:
+                          data = json.loads(resp.read().decode("utf-8", "ignore"))
+                      return data, int((time.time() - t0) * 1000), attempt
+                  except Exception as exc:
+                      last_err = exc
+                      if attempt < retries:
+                          time.sleep(1.5 * attempt)
+              raise last_err
 
           def make_id(prefix, key):
               return f"{prefix}-{hashlib.sha256(key.encode('utf-8')).hexdigest()[:10]}"
@@ -86,6 +104,17 @@ jobs:
               if "microservice" in t: stack.append("Microservices")
               return stack or ["Full Stack"]
 
+          def is_fresh_email(fetched_at: str) -> bool:
+              if not fetched_at:
+                  return True
+              try:
+                  dt = datetime.datetime.fromisoformat(fetched_at.replace("Z", "+00:00"))
+                  if dt.tzinfo is None:
+                      dt = dt.replace(tzinfo=datetime.timezone.utc)
+                  return (NOW_DT - dt).days <= MAX_EMAIL_AGE_DAYS
+              except Exception:
+                  return True
+
           feed_status = {}
           jobs = []
 
@@ -99,6 +128,8 @@ jobs:
                   for j in ea_jobs:
                       role = clean_role(str(j.get("role", "")))
                       if not role or SKIP_SUBJECT_RE.search(role):
+                          continue
+                      if not is_fresh_email(str(j.get("fetchedAt", ""))):
                           continue
                       j["role"] = role
                       if not j.get("linkedinUrl"):
@@ -131,7 +162,7 @@ jobs:
           for name, slug in greenhouse_boards:
               url = f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"
               try:
-                  data, ms = http_json(url)
+                  data, ms, attempts = http_json(url)
                   matched = 0
                   for item in data.get("jobs", []):
                       title = clean_role(item.get("title", ""))
@@ -156,7 +187,7 @@ jobs:
                           "fetchedAt": NOW,
                       })
                       matched += 1
-                  feed_status[f"Greenhouse-{name}"] = {"status": "ok", "ms": ms, "attempts": 1, "matched": matched}
+                  feed_status[f"Greenhouse-{name}"] = {"status": "ok", "ms": ms, "attempts": attempts, "matched": matched}
               except Exception as e:
                   print(f"Greenhouse-{name} skipped: {e}")
                   feed_status[f"Greenhouse-{name}"] = {"status": "error", "matched": 0}
@@ -167,7 +198,7 @@ jobs:
           ]
           for name, url in lever_boards:
               try:
-                  data, ms = http_json(url)
+                  data, ms, attempts = http_json(url, timeout=25)
                   matched = 0
                   for item in data if isinstance(data, list) else []:
                       title = clean_role(item.get("text", ""))
@@ -192,14 +223,14 @@ jobs:
                           "fetchedAt": NOW,
                       })
                       matched += 1
-                  feed_status[f"Lever-{name}"] = {"status": "ok", "ms": ms, "attempts": 1, "matched": matched}
+                  feed_status[f"Lever-{name}"] = {"status": "ok", "ms": ms, "attempts": attempts, "matched": matched}
               except Exception as e:
                   print(f"Lever-{name} skipped: {e}")
                   feed_status[f"Lever-{name}"] = {"status": "error", "matched": 0}
 
           # 4. Arbeitnow Remote Feed
           try:
-              data, ms = http_json("https://www.arbeitnow.com/api/job-board-api")
+              data, ms, attempts = http_json("https://www.arbeitnow.com/api/job-board-api")
               matched = 0
               for item in data.get("data", []):
                   title = clean_role(item.get("title", ""))
@@ -225,12 +256,12 @@ jobs:
                       "fetchedAt": NOW,
                   })
                   matched += 1
-              feed_status["Arbeitnow"] = {"status": "ok", "ms": ms, "attempts": 1, "matched": matched}
+              feed_status["Arbeitnow"] = {"status": "ok", "ms": ms, "attempts": attempts, "matched": matched}
           except Exception as e:
               print(f"Arbeitnow skipped: {e}")
               feed_status["Arbeitnow"] = {"status": "error", "matched": 0}
 
-          # Deduplicate & sort (Hyderabad + Email Alerts prioritized)
+          # Deduplicate & sort (Hyderabad + Email Alerts + stack priority)
           seen = set()
           unique = []
           for j in jobs:
@@ -240,10 +271,19 @@ jobs:
               seen.add(key)
               unique.append(j)
 
+          def stack_rank(j):
+              st = " ".join(j.get("stack") or []).lower()
+              role = str(j.get("role", "")).lower()
+              if "java" in st or "spring" in st or "java" in role:
+                  return 0
+              if "angular" in st or "full stack" in st or "full-stack" in role:
+                  return 1
+              return 2
+
           def sort_key(j):
               is_hyd = 0 if "hyderabad" in str(j.get("location", "")).lower() else 1
               is_mail = 0 if j.get("type") == "Email Alert" else 1
-              return (is_hyd, is_mail, str(j.get("company", "")).lower())
+              return (is_hyd, is_mail, stack_rank(j), str(j.get("company", "")).lower())
 
           unique.sort(key=sort_key)
           total_before_cap = len(unique)
@@ -262,7 +302,12 @@ jobs:
               json.dump(out, f, indent=2, ensure_ascii=False)
               f.write("\n")
 
+          errors = [k for k, v in feed_status.items() if str(v.get("status", "")).startswith("error")]
           print(f"Wrote jobs.json v{VERSION} with {len(capped)} items (matched: {total_before_cap})")
+          if errors:
+              print("WARNING - Failed feeds:", ", ".join(errors))
+          else:
+              print("All feeds healthy.")
           EOF
 
       - name: Commit updated jobs.json
@@ -273,7 +318,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to jobs.json"
           else
-            git commit -m "chore: refresh jobs.json (v5.05)"
-            git pull --rebase origin main || git rebase --abort
+            git commit -m "chore: refresh jobs.json (v5.06)"
+            git pull --rebase --autostash origin main
             git push origin main
           fi
