@@ -1,99 +1,209 @@
 {
-  "version": "5.01",
-  "updatedAt": "2026-12-26T07:57:52.997586+00:00",
-  "count": 4,
-  "totalMatchedBeforeCap": 4,
+  "version": "5.03",
+  "updatedAt": "2026-12-26T08:09:00.462996+00:00",
+  "count": 47,
+  "totalMatchedBeforeCap": 47,
   "feedStatus": {
+    "RollingCache": {
+      "status": "ok",
+      "matched": 0
+    },
+    "EmailAlerts": {
+      "status": "ok",
+      "matched": 0
+    },
     "Arbeitnow": {
       "status": "ok",
-      "ms": 133,
+      "ms": 145,
       "attempts": 1,
-      "matched": 1
+      "matched": 4
     },
     "Remotive-java": {
       "status": "ok",
-      "ms": 88,
-      "attempts": 1
+      "ms": 101,
+      "attempts": 1,
+      "matched": 0
     },
-    "Remotive-full%20stack": {
+    "Remotive-full-stack": {
+      "status": "ok",
+      "ms": 46,
+      "attempts": 1,
+      "matched": 0
+    },
+    "Remotive-spring": {
+      "status": "ok",
+      "ms": 53,
+      "attempts": 1,
+      "matched": 0
+    },
+    "Remotive-angular": {
+      "status": "ok",
+      "ms": 47,
+      "attempts": 1,
+      "matched": 0
+    },
+    "Remotive-react": {
       "status": "ok",
       "ms": 40,
-      "attempts": 1
+      "attempts": 1,
+      "matched": 0
+    },
+    "RemoteOK": {
+      "status": "ok",
+      "ms": 913,
+      "attempts": 1,
+      "matched": 0
     },
     "Greenhouse-Zscaler": {
       "status": "ok",
-      "ms": 100,
+      "ms": 266,
       "attempts": 1,
-      "matched": 1
+      "matched": 9
     },
     "Greenhouse-Razorpay": {
       "status": "ok",
-      "ms": 76,
-      "attempts": 1
+      "ms": 156,
+      "attempts": 1,
+      "matched": 0
     },
     "Greenhouse-InMobi": {
       "status": "ok",
-      "ms": 55,
-      "attempts": 1
+      "ms": 71,
+      "attempts": 1,
+      "matched": 0
     },
     "Greenhouse-Zenoti": {
       "status": "ok",
-      "ms": 51,
+      "ms": 84,
       "attempts": 1,
       "matched": 1
     },
     "Greenhouse-Tide": {
       "status": "ok",
-      "ms": 57,
-      "attempts": 1
-    },
-    "Greenhouse-Atlassian": {
-      "status": "http_404",
-      "ms": 57,
-      "attempts": 1
+      "ms": 123,
+      "attempts": 1,
+      "matched": 0
     },
     "Greenhouse-Cloudflare": {
       "status": "ok",
-      "ms": 93,
-      "attempts": 1
+      "ms": 121,
+      "attempts": 1,
+      "matched": 0
     },
     "Greenhouse-GitLab": {
       "status": "ok",
-      "ms": 64,
+      "ms": 108,
       "attempts": 1,
-      "matched": 1
+      "matched": 24
     },
     "Greenhouse-Stripe": {
       "status": "ok",
-      "ms": 69,
-      "attempts": 1
+      "ms": 128,
+      "attempts": 1,
+      "matched": 2
     },
     "Greenhouse-Databricks": {
       "status": "ok",
-      "ms": 75,
-      "attempts": 1
+      "ms": 133,
+      "attempts": 1,
+      "matched": 4
+    },
+    "Greenhouse-Arcesium": {
+      "status": "ok",
+      "ms": 62,
+      "attempts": 1,
+      "matched": 0
+    },
+    "Greenhouse-Payoneer": {
+      "status": "ok",
+      "ms": 71,
+      "attempts": 1,
+      "matched": 1
+    },
+    "Greenhouse-Cognite": {
+      "status": "ok",
+      "ms": 155,
+      "attempts": 1,
+      "matched": 1
+    },
+    "Greenhouse-Couchbase": {
+      "status": "ok",
+      "ms": 109,
+      "attempts": 1,
+      "matched": 1
+    },
+    "Greenhouse-Jumio": {
+      "status": "ok",
+      "ms": 72,
+      "attempts": 1,
+      "matched": 0
     },
     "Ashby-Linear": {
       "status": "ok",
-      "ms": 46,
-      "attempts": 1
+      "ms": 58,
+      "attempts": 1,
+      "matched": 0
     },
     "Ashby-Ramp": {
       "status": "ok",
-      "ms": 63,
-      "attempts": 1
+      "ms": 82,
+      "attempts": 1,
+      "matched": 0
     },
     "Ashby-Supabase": {
       "status": "ok",
-      "ms": 58,
-      "attempts": 1
+      "ms": 63,
+      "attempts": 1,
+      "matched": 0
     },
-    "EmailAlerts": {
+    "Ashby-Notion": {
       "status": "ok",
+      "ms": 69,
+      "attempts": 1,
+      "matched": 0
+    },
+    "Ashby-Modal": {
+      "status": "ok",
+      "ms": 55,
+      "attempts": 1,
+      "matched": 0
+    },
+    "Lever-Netflix": {
+      "status": "http_404",
+      "ms": 509,
+      "attempts": 1,
+      "matched": 0
+    },
+    "Lever-Palantir": {
+      "status": "ok",
+      "ms": 294,
+      "attempts": 1,
+      "matched": 0
+    },
+    "Lever-Coinbase": {
+      "status": "http_404",
+      "ms": 98,
+      "attempts": 1,
       "matched": 0
     }
   },
   "jobs": [
+    {
+      "id": "gh-416c3d6588",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Staff Software Development Engineer - Java/Go + Distributed Systems",
+      "location": "Bangalore, IND; Hyderabad, IND",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20-%20Java/Go%20%2B%20Distributed%20Systems",
+      "fetchedAt": "2026-12-26T08:08:57.807634+00:00"
+    },
     {
       "id": "gh-9204540e60",
       "type": "Product / GCC",
@@ -103,12 +213,28 @@
       "location": "Hyderabad, Telangana, India",
       "ctc": "Market",
       "stack": [
-        "Java",
         "Full Stack"
       ],
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Engineer%20-%20Full%20Stack%20%28AI%29"
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Engineer%20-%20Full%20Stack%20%28AI%29",
+      "fetchedAt": "2026-12-26T08:08:58.120924+00:00"
+    },
+    {
+      "id": "gh-7c46a88292",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer (Backend Dev - C/Linux)",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271579007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
+      "fetchedAt": "2026-12-26T08:08:57.806461+00:00"
     },
     {
       "id": "gh-44dc3e66c7",
@@ -123,7 +249,216 @@
       ],
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5189381007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering%20%28Backend%20-%20Java%29"
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering%20%28Backend%20-%20Java%29",
+      "fetchedAt": "2026-12-26T08:08:57.806769+00:00"
+    },
+    {
+      "id": "gh-4e500b2018",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Sr. Software Development Engineer (Backend Dev - C)",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C%29",
+      "fetchedAt": "2026-12-26T08:08:57.807166+00:00"
+    },
+    {
+      "id": "gh-fcf1677d42",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Sr. Software Development Engineer - Java/ Agentic AI/ Big Data",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20-%20Java/%20Agentic%20AI/%20Big%20Data",
+      "fetchedAt": "2026-12-26T08:08:57.807199+00:00"
+    },
+    {
+      "id": "gh-b1be67ad79",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Sr. Staff Software Development Engineer (Backend Dev - C/Linux)",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5287177007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Staff%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
+      "fetchedAt": "2026-12-26T08:08:57.807345+00:00"
+    },
+    {
+      "id": "gh-af6024642e",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Sr. Staff Software Development Engineer - Go + Microservices",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Microservices"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5312770007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Staff%20Software%20Development%20Engineer%20-%20Go%20%2B%20Microservices",
+      "fetchedAt": "2026-12-26T08:08:57.807391+00:00"
+    },
+    {
+      "id": "gh-da802d8b14",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Staff Software Development Engineer (Backend Dev - C/Linux)",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5287171007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
+      "fetchedAt": "2026-12-26T08:08:57.807586+00:00"
+    },
+    {
+      "id": "gh-d6d087e916",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Senior Engineering Manager - Backend",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Engineering%20Manager%20-%20Backend",
+      "fetchedAt": "2026-12-26T08:08:58.746991+00:00"
+    },
+    {
+      "id": "gh-6386b381c4",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Senior Staff Software Engineer - Backend",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20-%20Backend",
+      "fetchedAt": "2026-12-26T08:08:58.747346+00:00"
+    },
+    {
+      "id": "gh-ad1ba14afd",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Senior Staff Software Engineer (Backend)",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20%28Backend%29",
+      "fetchedAt": "2026-12-26T08:08:58.747379+00:00"
+    },
+    {
+      "id": "gh-a4923edcc6",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Sr Software Engineer - Agentic Applications (Full Stack)",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr%20Software%20Engineer%20-%20Agentic%20Applications%20%28Full%20Stack%29",
+      "fetchedAt": "2026-12-26T08:08:58.748382+00:00"
+    },
+    {
+      "id": "gh-0ee9c94c06",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Payoneer)",
+      "company": "Payoneer",
+      "role": "Senior Backend Engineer",
+      "location": "Gurugram, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.payoneer.com/careers/position/7431091/?gh_jid=7431091",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Backend%20Engineer",
+      "fetchedAt": "2026-12-26T08:08:58.884737+00:00"
+    },
+    {
+      "id": "gh-dcd1d7fb5c",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Cognite)",
+      "company": "Cognite",
+      "role": "Principal Engineer - Fullstack",
+      "location": "India (Bengaluru)",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5049010101",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Engineer%20-%20Fullstack",
+      "fetchedAt": "2026-12-26T08:08:59.040434+00:00"
+    },
+    {
+      "id": "gh-6034f95703",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Couchbase)",
+      "company": "Couchbase",
+      "role": "Full Stack Web Developer",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4738379006",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Full%20Stack%20Web%20Developer",
+      "fetchedAt": "2026-12-26T08:08:59.150598+00:00"
+    },
+    {
+      "id": "arb-6218cfe275",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Makersite GmbH",
+      "role": "Senior Python Backend Engineer (m/f/x)",
+      "location": "Remote job",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Makersite%20GmbH%20Senior%20Python%20Backend%20Engineer%20%28m/f/x%29",
+      "fetchedAt": "2026-12-26T08:08:56.333697+00:00"
     },
     {
       "id": "arb-8d16cdd115",
@@ -134,12 +469,124 @@
       "location": "Remote job",
       "ctc": "Market",
       "stack": [
-        "Java",
         "Full Stack"
       ],
       "preset": "fullstack-angular",
       "applyUrl": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=epilot%20GmbH%20Senior/Staff%20Product%20Engineer%20%28Full%20Stack%29%20%28m/f/d%29"
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=epilot%20GmbH%20Senior/Staff%20Product%20Engineer%20%28Full%20Stack%29%20%28m/f/d%29",
+      "fetchedAt": "2026-12-26T08:08:56.333805+00:00"
+    },
+    {
+      "id": "arb-6f3d923809",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Scalera",
+      "role": "Senior Backend & AI Engineer (Remote)",
+      "location": "Zürich",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/scalera/senior-backend-ai-engineer-remote-zurich-252480",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Scalera%20Senior%20Backend%20%26%20AI%20Engineer%20%28Remote%29",
+      "fetchedAt": "2026-12-26T08:08:56.334881+00:00"
+    },
+    {
+      "id": "arb-8f2c2b06a5",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Elastic",
+      "role": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/elastic/principal-java-engineer-distributed-systems-serverless-elasticsearch-147626",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Elastic%20Principal%20Java%20Engineer%20-%20Distributed%20Systems%2C%20Serverless%20-%20Elasticsearch",
+      "fetchedAt": "2026-12-26T08:08:56.335037+00:00"
+    },
+    {
+      "id": "gh-e6f9a8816a",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Staff Backend Developer - Threat Intelligence",
+      "location": "Remote - UK",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5270247007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Backend%20Developer%20-%20Threat%20Intelligence",
+      "fetchedAt": "2026-12-26T08:08:57.807461+00:00"
+    },
+    {
+      "id": "gh-fa03735ebe",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Associate Backend Engineer",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Associate%20Backend%20Engineer",
+      "fetchedAt": "2026-12-26T08:08:58.478526+00:00"
+    },
+    {
+      "id": "gh-4922c4649a",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Backend Engineer (Go), Primitives: Workflow Engine",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Backend%20Engineer%20%28Go%29%2C%20Primitives%3A%20Workflow%20Engine",
+      "fetchedAt": "2026-12-26T08:08:58.478581+00:00"
+    },
+    {
+      "id": "gh-a4e8121ebc",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Backend Engineer, Source Code: Repository Services (Ruby)",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Backend%20Engineer%2C%20Source%20Code%3A%20Repository%20Services%20%28Ruby%29",
+      "fetchedAt": "2026-12-26T08:08:58.478615+00:00"
+    },
+    {
+      "id": "gh-32eb4dee46",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Backend Engineer, Trusted Agentic Development",
+      "location": "Remote, Poland",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Backend%20Engineer%2C%20Trusted%20Agentic%20Development",
+      "fetchedAt": "2026-12-26T08:08:58.478665+00:00"
     },
     {
       "id": "gh-19c79d370e",
@@ -150,12 +597,348 @@
       "location": "Remote, Canada",
       "ctc": "Market",
       "stack": [
-        "Java",
-        "Full Stack"
+        "TypeScript"
       ],
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Fullstack%20Engineer%20%28Typescript%29%2C%20AI%20Engineering%3A%20Duo%20Client%20SDK"
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Fullstack%20Engineer%20%28Typescript%29%2C%20AI%20Engineering%3A%20Duo%20Client%20SDK",
+      "fetchedAt": "2026-12-26T08:08:58.478873+00:00"
+    },
+    {
+      "id": "gh-8b29579b6a",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Intermediate Backend Engineer",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Intermediate%20Backend%20Engineer",
+      "fetchedAt": "2026-12-26T08:08:58.478906+00:00"
+    },
+    {
+      "id": "gh-0d12e0a242",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Intermediate Backend Engineer, Abuse Engineering",
+      "location": "Remote, Canada",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8950620002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Intermediate%20Backend%20Engineer%2C%20Abuse%20Engineering",
+      "fetchedAt": "2026-12-26T08:08:58.478980+00:00"
+    },
+    {
+      "id": "gh-b2bda08216",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Intermediate Backend Engineer, Pipeline Authoring",
+      "location": "Remote, Poland",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8773028002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Intermediate%20Backend%20Engineer%2C%20Pipeline%20Authoring",
+      "fetchedAt": "2026-12-26T08:08:58.479007+00:00"
+    },
+    {
+      "id": "gh-ba27115edb",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+      "location": "Remote, Canada; Remote, United States",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Intermediate%20Backend%20Engineer%20%28Python%29%2C%20AI%20Platform%3A%20Evaluations",
+      "fetchedAt": "2026-12-26T08:08:58.479036+00:00"
+    },
+    {
+      "id": "gh-7909c12e00",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Senior Backend Engineer",
+      "location": "Remote, United States",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Senior%20Backend%20Engineer",
+      "fetchedAt": "2026-12-26T08:08:58.479284+00:00"
+    },
+    {
+      "id": "gh-99c5ae1859",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Senior Backend Engineer, Core DevOps",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Senior%20Backend%20Engineer%2C%20Core%20DevOps",
+      "fetchedAt": "2026-12-26T08:08:58.479373+00:00"
+    },
+    {
+      "id": "gh-cabf72e7c5",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Senior Backend Engineer, Core DevOps: Artifact Central",
+      "location": "Remote, United States",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Senior%20Backend%20Engineer%2C%20Core%20DevOps%3A%20Artifact%20Central",
+      "fetchedAt": "2026-12-26T08:08:58.479402+00:00"
+    },
+    {
+      "id": "gh-bf9321c118",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Senior Backend Engineer, GitLab Orbit",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8974592002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Senior%20Backend%20Engineer%2C%20GitLab%20Orbit",
+      "fetchedAt": "2026-12-26T08:08:58.479428+00:00"
+    },
+    {
+      "id": "gh-efdb6b30bf",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "location": "Remote, Poland; Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Senior%20Backend%20Engineer%20%28Python%29%2C%20AI%20Platform%3A%20AI%20Model%20Services",
+      "fetchedAt": "2026-12-26T08:08:58.479457+00:00"
+    },
+    {
+      "id": "gh-19e9faddf1",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, Architecture Engineering: Nonlinear Productivity",
+      "location": "Remote, Canada; Remote, United States",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8646544002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%2C%20Architecture%20Engineering%3A%20Nonlinear%20Productivity",
+      "fetchedAt": "2026-12-26T08:08:58.479754+00:00"
+    },
+    {
+      "id": "gh-5f1927e074",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)",
+      "location": "Remote, United States",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8689236002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%2C%20Core%20DevOps%3A%20CI/CD%20Artifact%20Management%20%28PST%29",
+      "fetchedAt": "2026-12-26T08:08:58.479785+00:00"
+    },
+    {
+      "id": "gh-5d81a7b696",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, Database Automation (Go)",
+      "location": "Remote, Canada; Remote, United States",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8770702002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%2C%20Database%20Automation%20%28Go%29",
+      "fetchedAt": "2026-12-26T08:08:58.479812+00:00"
+    },
+    {
+      "id": "gh-cafa185fe7",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer (Go), Application Lifecycle",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8982684002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%20%28Go%29%2C%20Application%20Lifecycle",
+      "fetchedAt": "2026-12-26T08:08:58.479838+00:00"
+    },
+    {
+      "id": "gh-bc3191531a",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer (Go), Async",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8978037002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%20%28Go%29%2C%20Async",
+      "fetchedAt": "2026-12-26T08:08:58.479862+00:00"
+    },
+    {
+      "id": "gh-f54a1b7242",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, Performance Enablement",
+      "location": "Remote, Poland",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8926105002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%2C%20Performance%20Enablement",
+      "fetchedAt": "2026-12-26T08:08:58.479887+00:00"
+    },
+    {
+      "id": "gh-851991324c",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "location": "Remote, Canada; Remote, United States",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%20%28Python%29%2C%20AI%20Platform%3A%20Evaluations",
+      "fetchedAt": "2026-12-26T08:08:58.479914+00:00"
+    },
+    {
+      "id": "gh-f936dbafcf",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+      "location": "Remote, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8965472002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%2C%20SF%20Extensibility%20and%20Ecosystem",
+      "fetchedAt": "2026-12-26T08:08:58.479941+00:00"
+    },
+    {
+      "id": "gh-e6b1db1d2b",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, Trusted Agentic Development",
+      "location": "Remote, Poland",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8978340002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%2C%20Trusted%20Agentic%20Development",
+      "fetchedAt": "2026-12-26T08:08:58.479966+00:00"
+    },
+    {
+      "id": "gh-2d6d09e370",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Backend Engineer, Unified Search and Query API",
+      "location": "Remote, United States",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Backend%20Engineer%2C%20Unified%20Search%20and%20Query%20API",
+      "fetchedAt": "2026-12-26T08:08:58.479993+00:00"
+    },
+    {
+      "id": "gh-687bf8038e",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Stripe)",
+      "company": "Stripe",
+      "role": "Backend Engineer, Core Technology",
+      "location": "US-Remote, Chicago, Seattle, San Francisco",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=6042172",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Backend%20Engineer%2C%20Core%20Technology",
+      "fetchedAt": "2026-12-26T08:08:58.609882+00:00"
+    },
+    {
+      "id": "gh-7ea109bbec",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Stripe)",
+      "company": "Stripe",
+      "role": "Backend Engineer, Developer & End-user Experience Platform",
+      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7292520",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Backend%20Engineer%2C%20Developer%20%26%20End-user%20Experience%20Platform",
+      "fetchedAt": "2026-12-26T08:08:58.609949+00:00"
     }
   ]
 }
