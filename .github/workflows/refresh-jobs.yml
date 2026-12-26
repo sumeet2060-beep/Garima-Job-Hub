@@ -2,443 +2,257 @@ name: Refresh Garima Hyderabad Job Feed
 
 on:
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '0 3 * * *' # 8:30 AM IST daily backup
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: refresh-jobs-feed
+  cancel-in-progress: false
+
 jobs:
-  build-jobs-json:
+  refresh:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
-          python-version: '3.12'
-      - name: Fetch public job feeds and merge email alerts
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch and merge feeds (v5.04)
         run: |
           python - <<'EOF'
-          import datetime
-          import hashlib
-          import json
-          import os
-          import re
-          import time
-          import urllib.error
-          import urllib.parse
-          import urllib.request
+          import datetime, hashlib, json, os, re, time, urllib.parse, urllib.request
 
-          jobs = []
-          seen = set()
-          feed_status = {
-              "RollingCache": {"status": "ok", "matched": 0},
-              "EmailAlerts": {"status": "absent", "matched": 0},
-          }
+          VERSION = "5.04"
+          MAX_JOBS = 100
+          NOW = datetime.datetime.now(datetime.timezone.utc).isoformat()
 
-          EXCLUDE_PATTERNS = (
-              r"\bintern\b",
-              r"\binternship\b",
-              r"\bjunior\b",
-              r"\bjr\.?\b",
-              r"\bgraduate\b",
-              r"\btrainee\b",
-              r"\bentry[-\s]?level\b",
-              r"\bqa\b",
-              r"\bsdet\b",
-              r"\bphp\b",
-              r"\bwordpress\b",
-              r"\bdrupal\b",
+          ROLE_RE = re.compile(r"\b(java|spring|full[\s-]?stack|backend|software engineer|developer|sde|lead engineer|staff engineer|principal engineer)\b", re.I)
+          SKIP_SUBJECT_RE = re.compile(
+              r"your application was sent|thanks for applying|thank you for applying|application received|follow-up on your application|i want to connect|top companies are hiring|ai skills are reshaping|explore roles that elevate",
+              re.I,
           )
-          EXCLUDE_RE = re.compile("|".join(EXCLUDE_PATTERNS), re.IGNORECASE)
 
-          STACK_MAP = [
-              ("Java", ("java",)),
-              ("Spring Boot", ("spring boot", "springboot", "spring")),
-              ("Angular", ("angular",)),
-              ("React", ("react",)),
-              ("TypeScript", ("typescript",)),
-              ("Microservices", ("microservices", "microservice")),
-              ("Kafka", ("kafka",)),
-              ("AWS", ("aws", "amazon web services")),
+          def http_json(url, timeout=15):
+              req = urllib.request.Request(url, headers={"User-Agent": "Garima-Job-Hub/5.04"})
+              t0 = time.time()
+              with urllib.request.urlopen(req, timeout=timeout) as resp:
+                  data = json.loads(resp.read().decode("utf-8", "ignore"))
+              return data, int((time.time() - t0) * 1000)
+
+          def make_id(prefix, key):
+              return f"{prefix}-{hashlib.sha256(key.encode('utf-8')).hexdigest()[:10]}"
+
+          def linkedin_search(company, role):
+              q = urllib.parse.quote(f"{company} {role}")
+              return f"https://www.linkedin.com/jobs/search/?keywords={q}"
+
+          def extract_stack(text):
+              t = text.lower()
+              stack = []
+              if "java" in t: stack.append("Java")
+              if "spring" in t: stack.append("Spring Boot")
+              if "angular" in t: stack.append("Angular")
+              if "react" in t: stack.append("React")
+              if "typescript" in t: stack.append("TypeScript")
+              if "microservice" in t: stack.append("Microservices")
+              return stack or ["Full Stack"]
+
+          feed_status = {}
+          jobs = []
+
+          # 1. Load Email Alerts
+          email_matched = 0
+          if os.path.exists("email_alerts.json"):
+              try:
+                  with open("email_alerts.json", "r", encoding="utf-8") as f:
+                      ea = json.load(f)
+                  ea_jobs = ea.get("jobs", ea) if isinstance(ea, dict) else ea
+                  for j in ea_jobs:
+                      role = str(j.get("role", ""))
+                      if SKIP_SUBJECT_RE.search(role):
+                          continue
+                      if not j.get("linkedinUrl"):
+                          j["linkedinUrl"] = linkedin_search(j.get("company", ""), role)
+                      jobs.append(j)
+                      email_matched += 1
+                  feed_status["EmailAlerts"] = {"status": "ok", "matched": email_matched}
+              except Exception as e:
+                  feed_status["EmailAlerts"] = {"status": f"error: {e}", "matched": 0}
+          else:
+              feed_status["EmailAlerts"] = {"status": "missing", "matched": 0}
+
+          # 2. Greenhouse Boards
+          greenhouse_boards = [
+              ("Zscaler", "zscaler"),
+              ("Razorpay", "razorpaysoftwareprivatelimited"),
+              ("InMobi", "inmobi"),
+              ("Zenoti", "zenoti"),
+              ("Tide", "tide"),
+              ("Cloudflare", "cloudflare"),
+              ("GitLab", "gitlab"),
+              ("Stripe", "stripe"),
+              ("Databricks", "databricks"),
+              ("Arcesium", "arcesium"),
+              ("Payoneer", "payoneer"),
+              ("Cognite", "cognite"),
+              ("Couchbase", "couchbaseinc"),
+              ("Jumio", "jumio"),
           ]
-
-          def is_relevant_role(title, blob):
-              t = str(title or "").lower()
-              if EXCLUDE_RE.search(t):
-                  return False
-              if any(term in t for term in ("java", "spring", "full stack", "fullstack", "microservices", "angular", "react")):
-                  return True
-              if ("software engineer" in t or "engineer" in t or "developer" in t) and any(
-                  fw in blob for fw in ("java", "spring", "angular", "react", "microservices", "typescript", "backend")
-              ):
-                  return True
-              return False
-
-          def is_allowed_location(loc, blob):
-              loc_low = str(loc or "").lower()
-              if any(k in loc_low for k in ("hyderabad", "india", "bengaluru", "bangalore", "pune", "chennai", "remote")):
-                  return True
-              if re.search(r"\bremote\b", str(blob or ""), re.IGNORECASE) and "remote sensing" not in str(blob or "").lower():
-                  return True
-              return False
-
-          def detect_stack(blob):
-              tags = [label for label, tokens in STACK_MAP if any(tok in blob for tok in tokens)]
-              return tags or ["Full Stack"]
-
-          def make_id(prefix, company, role):
-              digest = hashlib.sha256(f"{company.lower()}|{role.lower()}".encode("utf-8")).hexdigest()[:10]
-              return f"{prefix}-{digest}"
-
-          def fetch_json(label, url, retries=2):
-              req = urllib.request.Request(
-                  url,
-                  headers={"User-Agent": "Garima-Job-Hub/5.03 (+https://github.com)"}
-              )
-              for attempt in range(retries + 1):
-                  start = time.monotonic()
-                  try:
-                      with urllib.request.urlopen(req, timeout=20) as resp:
-                          payload = json.loads(resp.read().decode("utf-8", errors="replace"))
-                      elapsed_ms = int((time.monotonic() - start) * 1000)
-                      feed_status[label] = {"status": "ok", "ms": elapsed_ms, "attempts": attempt + 1, "matched": 0}
-                      return payload
-                  except urllib.error.HTTPError as e:
-                      elapsed_ms = int((time.monotonic() - start) * 1000)
-                      if e.code in (429, 500, 502, 503, 504) and attempt < retries:
-                          time.sleep(1.5 * (attempt + 1))
+          for name, slug in greenhouse_boards:
+              url = f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"
+              try:
+                  data, ms = http_json(url)
+                  matched = 0
+                  for item in data.get("jobs", []):
+                      title = item.get("title", "")
+                      loc = (item.get("location") or {}).get("name", "")
+                      if not ROLE_RE.search(title):
                           continue
-                      feed_status[label] = {"status": f"http_{e.code}", "ms": elapsed_ms, "attempts": attempt + 1, "matched": 0}
-                      print(f"{label} skipped: HTTP Error {e.code}: {e.reason}")
-                      return None
-                  except TimeoutError as e:
-                      elapsed_ms = int((time.monotonic() - start) * 1000)
-                      if attempt < retries:
-                          time.sleep(1.5 * (attempt + 1))
+                      if not re.search(r"(india|hyderabad|bangalore|bengaluru|pune|remote|gurugram|noida|chennai|mumbai)", loc, re.I):
                           continue
-                      feed_status[label] = {"status": "timeout", "ms": elapsed_ms, "attempts": attempt + 1, "matched": 0}
-                      print(f"{label} skipped: timeout: {e}")
-                      return None
-                  except Exception as e:
-                      elapsed_ms = int((time.monotonic() - start) * 1000)
-                      feed_status[label] = {"status": "error", "error": str(e), "ms": elapsed_ms, "attempts": attempt + 1, "matched": 0}
-                      print(f"{label} skipped: {e}")
-                      return None
+                      apply_url = item.get("absolute_url") or linkedin_search(name, title)
+                      jobs.append({
+                          "id": make_id("gh", f"{name}|{title}|{apply_url}"),
+                          "type": "Product / GCC",
+                          "source": f"Greenhouse ({name})",
+                          "company": name,
+                          "role": title,
+                          "location": loc or "India / Remote",
+                          "ctc": "Market",
+                          "stack": extract_stack(title),
+                          "preset": "fullstack-angular",
+                          "applyUrl": apply_url,
+                          "linkedinUrl": linkedin_search(name, title),
+                          "fetchedAt": NOW,
+                      })
+                      matched += 1
+                  feed_status[f"Greenhouse-{name}"] = {"status": "ok", "ms": ms, "attempts": 1, "matched": matched}
+              except Exception as e:
+                  print(f"Greenhouse-{name} skipped: {e}")
+                  feed_status[f"Greenhouse-{name}"] = {"status": "error", "matched": 0}
 
-          def add_job(j, label, is_fresh=True):
-              company = str(j.get("company") or "Employer").strip()
-              role = str(j.get("role") or "").strip()
-              if not role:
-                  return
-              key = (" ".join(company.lower().split()), " ".join(role.lower().split()))
-              if key in seen:
-                  return
-              seen.add(key)
-              normalized = dict(j)
-              normalized["company"] = company
-              normalized["role"] = role
-              normalized.setdefault("id", make_id("job", company, role))
-              normalized.setdefault("location", "India / Remote")
-              normalized.setdefault("ctc", "Market")
-              normalized.setdefault("stack", ["Full Stack"])
-              normalized.setdefault("preset", "fullstack-angular")
-              normalized.setdefault("applyUrl", "")
-              normalized.setdefault(
-                  "linkedinUrl",
-                  f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(company + ' ' + role)}",
-              )
-              normalized.setdefault("fetchedAt", datetime.datetime.now(datetime.timezone.utc).isoformat())
-              normalized["_freshRank"] = 0 if is_fresh else 1
-              jobs.append(normalized)
-              if label in feed_status:
-                  feed_status[label]["matched"] = feed_status[label].get("matched", 0) + 1
+          # 3. Lever Boards (dead slugs Netflix & Coinbase removed in v5.04)
+          lever_boards = [
+              ("Palantir", "https://api.lever.co/v0/postings/palantir?mode=json"),
+          ]
+          for name, url in lever_boards:
+              try:
+                  data, ms = http_json(url)
+                  matched = 0
+                  for item in data if isinstance(data, list) else []:
+                      title = item.get("text", "")
+                      loc = (item.get("categories") or {}).get("location", "")
+                      if not ROLE_RE.search(title):
+                          continue
+                      if not re.search(r"(india|hyderabad|bangalore|bengaluru|pune|remote)", loc, re.I):
+                          continue
+                      apply_url = item.get("hostedUrl") or linkedin_search(name, title)
+                      jobs.append({
+                          "id": make_id("lv", f"{name}|{title}|{apply_url}"),
+                          "type": "Product / GCC",
+                          "source": f"Lever ({name})",
+                          "company": name,
+                          "role": title,
+                          "location": loc or "India / Remote",
+                          "ctc": "Market",
+                          "stack": extract_stack(title),
+                          "preset": "fullstack-angular",
+                          "applyUrl": apply_url,
+                          "linkedinUrl": linkedin_search(name, title),
+                          "fetchedAt": NOW,
+                      })
+                      matched += 1
+                  feed_status[f"Lever-{name}"] = {"status": "ok", "ms": ms, "attempts": 1, "matched": matched}
+              except Exception as e:
+                  print(f"Lever-{name} skipped: {e}")
+                  feed_status[f"Lever-{name}"] = {"status": "error", "matched": 0}
 
-          # Source 1: Arbeitnow
-          label = "Arbeitnow"
-          data = fetch_json(label, "https://www.arbeitnow.com/api/job-board-api")
-          if isinstance(data, dict):
+          # 4. Arbeitnow Remote Feed
+          try:
+              data, ms = http_json("https://www.arbeitnow.com/api/job-board-api")
+              matched = 0
               for item in data.get("data", []):
-                  if not isinstance(item, dict):
+                  title = item.get("title", "")
+                  company = item.get("company_name", "")
+                  loc = item.get("location", "Remote")
+                  if not ROLE_RE.search(title):
                       continue
-                  title = str(item.get("title") or "").strip()
-                  loc = str(item.get("location") or "Remote").strip()
-                  tags = item.get("tags") or []
-                  blob = f"{title} {loc} {' '.join(str(t) for t in tags)}".lower()
-                  if not is_relevant_role(title, blob) or not is_allowed_location(loc, blob):
+                  if not (item.get("remote") or re.search(r"remote", loc, re.I)):
                       continue
-                  company = item.get("company_name") or "Employer"
-                  add_job({
-                      "id": make_id("arb", company, title),
+                  apply_url = item.get("url") or linkedin_search(company, title)
+                  jobs.append({
+                      "id": make_id("arb", f"{company}|{title}|{apply_url}"),
                       "type": "Product / GCC",
                       "source": "Arbeitnow",
                       "company": company,
                       "role": title,
-                      "location": loc,
+                      "location": loc or "Remote",
                       "ctc": "Market",
-                      "stack": detect_stack(blob),
+                      "stack": extract_stack(title),
                       "preset": "fullstack-angular",
-                      "applyUrl": item.get("url") or "https://www.arbeitnow.com/",
-                      "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(company + ' ' + title)}",
-                  }, label, is_fresh=True)
+                      "applyUrl": apply_url,
+                      "linkedinUrl": linkedin_search(company, title),
+                      "fetchedAt": NOW,
+                  })
+                  matched += 1
+              feed_status["Arbeitnow"] = {"status": "ok", "ms": ms, "attempts": 1, "matched": matched}
+          except Exception as e:
+              print(f"Arbeitnow skipped: {e}")
+              feed_status["Arbeitnow"] = {"status": "error", "matched": 0}
 
-          # Source 2: Remotive API (clean labels)
-          for rem_query in ("java", "full stack", "spring", "angular", "react"):
-              label = f"Remotive-{rem_query.replace(' ', '-')}"
-              encoded = urllib.parse.quote(rem_query)
-              data = fetch_json(label, f"https://remotive.com/api/remote-jobs?search={encoded}")
-              if isinstance(data, dict):
-                  for item in data.get("jobs", []):
-                      if not isinstance(item, dict):
-                          continue
-                      title = str(item.get("title") or "").strip()
-                      loc = str(item.get("candidate_required_location") or "Remote").strip()
-                      blob = f"{title} {loc} {item.get('category') or ''}".lower()
-                      if not is_relevant_role(title, blob) or not is_allowed_location(loc, blob):
-                          continue
-                      company = item.get("company_name") or "Employer"
-                      add_job({
-                          "id": make_id("rem", company, title),
-                          "type": "Product / GCC",
-                          "source": "Remotive",
-                          "company": company,
-                          "role": title,
-                          "location": loc,
-                          "ctc": item.get("salary") or "Market",
-                          "stack": detect_stack(blob),
-                          "preset": "backend-java",
-                          "applyUrl": item.get("url") or "https://remotive.com/",
-                          "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(company + ' ' + title)}",
-                      }, label, is_fresh=True)
+          # Deduplicate & sort (Hyderabad + Email Alerts prioritized)
+          seen = set()
+          unique = []
+          for j in jobs:
+              key = (str(j.get("company", "")).lower(), str(j.get("role", "")).lower())
+              if key in seen:
+                  continue
+              seen.add(key)
+              unique.append(j)
 
-          # Source 3: RemoteOK JSON feed
-          label = "RemoteOK"
-          rok_data = fetch_json(label, "https://remoteok.com/api")
-          if isinstance(rok_data, list):
-              for item in rok_data[1:]:
-                  if not isinstance(item, dict):
-                      continue
-                  title = str(item.get("position") or "").strip()
-                  loc = str(item.get("location") or "Remote").strip()
-                  tags = item.get("tags") or []
-                  blob = f"{title} {loc} {' '.join(str(t) for t in tags)}".lower()
-                  if not is_relevant_role(title, blob) or not is_allowed_location(loc, blob):
-                      continue
-                  company = item.get("company") or "Employer"
-                  add_job({
-                      "id": make_id("rok", company, title),
-                      "type": "Product / GCC",
-                      "source": "RemoteOK",
-                      "company": company,
-                      "role": title,
-                      "location": loc,
-                      "ctc": "Market",
-                      "stack": detect_stack(blob),
-                      "preset": "fullstack-angular",
-                      "applyUrl": item.get("url") or "https://remoteok.com/",
-                      "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(company + ' ' + title)}",
-                  }, label, is_fresh=True)
+          def sort_key(j):
+              is_hyd = 0 if "hyderabad" in str(j.get("location", "")).lower() else 1
+              is_mail = 0 if j.get("type") == "Email Alert" else 1
+              return (is_hyd, is_mail, str(j.get("company", "")).lower())
 
-          # Source 4: Greenhouse ATS boards (Atlassian removed)
-          greenhouse_boards = [
-              ("Zscaler", "https://boards-api.greenhouse.io/v1/boards/zscaler/jobs?content=false"),
-              ("Razorpay", "https://boards-api.greenhouse.io/v1/boards/razorpaysoftwareprivatelimited/jobs?content=false"),
-              ("InMobi", "https://boards-api.greenhouse.io/v1/boards/inmobi/jobs?content=false"),
-              ("Zenoti", "https://boards-api.greenhouse.io/v1/boards/zenoti/jobs?content=false"),
-              ("Tide", "https://boards-api.greenhouse.io/v1/boards/tide/jobs?content=false"),
-              ("Cloudflare", "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=false"),
-              ("GitLab", "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=false"),
-              ("Stripe", "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=false"),
-              ("Databricks", "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=false"),
-              ("Arcesium", "https://boards-api.greenhouse.io/v1/boards/arcesiumllc/jobs?content=false"),
-              ("Payoneer", "https://boards-api.greenhouse.io/v1/boards/payoneer/jobs?content=false"),
-              ("Cognite", "https://boards-api.greenhouse.io/v1/boards/cognite/jobs?content=false"),
-              ("Couchbase", "https://boards-api.greenhouse.io/v1/boards/couchbaseinc/jobs?content=false"),
-              ("Jumio", "https://boards-api.greenhouse.io/v1/boards/jumio/jobs?content=false"),
-          ]
-          for company, url in greenhouse_boards:
-              label = f"Greenhouse-{company}"
-              payload = fetch_json(label, url)
-              if isinstance(payload, dict):
-                  for item in (payload.get("jobs") or []):
-                      if not isinstance(item, dict):
-                          continue
-                      title = str(item.get("title") or "").strip()
-                      loc_obj = item.get("location") or {}
-                      loc = str((loc_obj.get("name") if isinstance(loc_obj, dict) else loc_obj) or "India / Remote").strip()
-                      blob = f"{title} {loc}".lower()
-                      if not is_relevant_role(title, blob) or not is_allowed_location(loc, blob):
-                          continue
-                      add_job({
-                          "id": make_id("gh", company, title),
-                          "type": "Product / GCC",
-                          "source": f"Greenhouse ({company})",
-                          "company": company,
-                          "role": title,
-                          "location": loc,
-                          "ctc": "Market",
-                          "stack": detect_stack(blob),
-                          "preset": "fullstack-angular",
-                          "applyUrl": item.get("absolute_url") or "",
-                          "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(company + ' ' + title)}",
-                      }, label, is_fresh=True)
-
-          # Source 5: Ashby ATS boards
-          ashby_boards = [
-              ("Linear", "https://api.ashbyhq.com/posting-api/job-board/linear"),
-              ("Ramp", "https://api.ashbyhq.com/posting-api/job-board/ramp"),
-              ("Supabase", "https://api.ashbyhq.com/posting-api/job-board/supabase"),
-              ("Notion", "https://api.ashbyhq.com/posting-api/job-board/notion"),
-              ("Modal", "https://api.ashbyhq.com/posting-api/job-board/modal"),
-          ]
-          for company, url in ashby_boards:
-              label = f"Ashby-{company}"
-              payload = fetch_json(label, url)
-              jobs_list = payload.get("jobs") if isinstance(payload, dict) else []
-              for item in (jobs_list or []):
-                  if not isinstance(item, dict):
-                      continue
-                  title = str(item.get("title") or "").strip()
-                  loc = str(item.get("location") or "Remote").strip()
-                  blob = f"{title} {loc} {item.get('department') or ''}".lower()
-                  if not is_relevant_role(title, blob) or not is_allowed_location(loc, blob):
-                      continue
-                  add_job({
-                      "id": make_id("ash", company, title),
-                      "type": "Product / GCC",
-                      "source": f"Ashby ({company})",
-                      "company": company,
-                      "role": title,
-                      "location": loc,
-                      "ctc": "Market",
-                      "stack": detect_stack(blob),
-                      "preset": "fullstack-angular",
-                      "applyUrl": item.get("jobUrl") or item.get("applyUrl") or "",
-                      "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(company + ' ' + title)}",
-                  }, label, is_fresh=True)
-
-          # Source 6: Lever ATS boards
-          lever_boards = [
-              ("Netflix", "https://api.lever.co/v0/postings/netflix?mode=json"),
-              ("Palantir", "https://api.lever.co/v0/postings/palantir?mode=json"),
-              ("Coinbase", "https://api.lever.co/v0/postings/coinbase?mode=json"),
-          ]
-          for company, url in lever_boards:
-              label = f"Lever-{company}"
-              payload = fetch_json(label, url)
-              if isinstance(payload, list):
-                  for item in payload:
-                      if not isinstance(item, dict):
-                          continue
-                      title = str(item.get("text") or "").strip()
-                      cats = item.get("categories") or {}
-                      loc = str((cats.get("location") if isinstance(cats, dict) else "") or "Remote").strip()
-                      blob = f"{title} {loc}".lower()
-                      if not is_relevant_role(title, blob) or not is_allowed_location(loc, blob):
-                          continue
-                      add_job({
-                          "id": make_id("lvr", company, title),
-                          "type": "Product / GCC",
-                          "source": f"Lever ({company})",
-                          "company": company,
-                          "role": title,
-                          "location": loc,
-                          "ctc": "Market",
-                          "stack": detect_stack(blob),
-                          "preset": "backend-java",
-                          "applyUrl": item.get("hostedUrl") or "",
-                          "linkedinUrl": f"https://www.linkedin.com/jobs/search/?keywords={urllib.parse.quote(company + ' ' + title)}",
-                      }, label, is_fresh=True)
-
-          # Source 7: Optional email_alerts.json
-          if os.path.exists("email_alerts.json"):
-              try:
-                  with open("email_alerts.json", "r", encoding="utf-8") as ef:
-                      edata = json.load(ef)
-                      items = edata if isinstance(edata, list) else (edata.get("jobs", []) if isinstance(edata, dict) else [])
-                      merged_alerts = 0
-                      for item in items:
-                          if not isinstance(item, dict):
-                              continue
-                          alert_job = dict(item)
-                          alert_job["type"] = "Email Alert"
-                          alert_job["source"] = "Email Alert"
-                          before = len(jobs)
-                          add_job(alert_job, "EmailAlerts", is_fresh=True)
-                          if len(jobs) > before:
-                              merged_alerts += 1
-                      feed_status["EmailAlerts"] = {"status": "ok", "matched": merged_alerts}
-              except Exception as e:
-                  feed_status["EmailAlerts"] = {"status": "error", "error": str(e), "matched": 0}
-                  print("email_alerts.json skipped:", e)
-
-          # Rolling 21-day retention from previous jobs.json (tracked in feedStatus, ranked after fresh)
-          cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=21)
-          if os.path.exists("jobs.json"):
-              try:
-                  with open("jobs.json", "r", encoding="utf-8") as jf:
-                      prev = json.load(jf)
-                  for old in (prev.get("jobs") or []):
-                      if not isinstance(old, dict):
-                          continue
-                      fetched_raw = old.get("fetchedAt") or ""
-                      keep = False
-                      if fetched_raw:
-                          try:
-                              dt = datetime.datetime.fromisoformat(fetched_raw.replace("Z", "+00:00"))
-                              if dt >= cutoff:
-                                  keep = True
-                          except Exception:
-                              keep = False
-                      if keep:
-                          add_job(old, "RollingCache", is_fresh=False)
-              except Exception as e:
-                  print("Rolling cache skipped:", e)
-
-          def rank_key(j):
-              loc = str(j.get("location") or "").lower()
-              fresh = int(j.get("_freshRank", 1))
-              if "hyderabad" in loc:
-                  loc_rank = 0
-              elif any(k in loc for k in ("india", "bengaluru", "bangalore", "pune", "chennai")):
-                  loc_rank = 1
-              else:
-                  loc_rank = 2
-              return (fresh, loc_rank)
-
-          jobs.sort(key=rank_key)
-          trimmed = []
-          for j in jobs[:60]:
-              clean_j = dict(j)
-              clean_j.pop("_freshRank", None)
-              trimmed.append(clean_j)
+          unique.sort(key=sort_key)
+          total_before_cap = len(unique)
+          capped = unique[:MAX_JOBS]
 
           out = {
-              "version": "5.03",
-              "updatedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-              "count": len(trimmed),
-              "totalMatchedBeforeCap": len(jobs),
+              "version": VERSION,
+              "updatedAt": NOW,
+              "count": len(capped),
+              "totalMatchedBeforeCap": total_before_cap,
               "feedStatus": feed_status,
-              "jobs": trimmed,
+              "jobs": capped,
           }
+
           with open("jobs.json", "w", encoding="utf-8") as f:
               json.dump(out, f, indent=2, ensure_ascii=False)
-          print("Wrote jobs.json with", len(trimmed), "items (matched:", len(jobs), ")")
+              f.write("\n")
+
+          print(f"Wrote jobs.json v{VERSION} with {len(capped)} items (matched: {total_before_cap})")
           EOF
+
       - name: Commit updated jobs.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add jobs.json
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: refresh Hyderabad job board feed (v5.03)"
-            if ! git pull --rebase --autostash origin main; then
-              git rebase --abort || true
-              git checkout --theirs jobs.json || true
-              git add jobs.json
-              git commit -m "chore: resolve jobs.json conflict (v5.03)" || true
-            fi
-            git push
-          else
+          if git diff --cached --quiet; then
             echo "No changes to jobs.json"
+          else
+            git commit -m "chore: refresh jobs.json (v5.04)"
+            git pull --rebase origin main || git rebase --abort
+            git push origin main
           fi
