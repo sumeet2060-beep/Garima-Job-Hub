@@ -1,96 +1,186 @@
 {
-  "updatedAt": "2026-12-25T07:49:05.976184+00:00",
-  "count": 18,
+  "updatedAt": "2026-12-26T03:29:52.794538+00:00",
+  "count": 24,
   "jobs": [
     {
-      "id": "arb-fullstack-engineer-with-frontend-focus-leipzig-485390",
+      "id": "arb-senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
       "type": "Product / GCC",
       "source": "Arbeitnow",
-      "company": "Spread Group",
-      "role": "Fullstack Engineer with Frontend Focus (f/m/d)",
-      "location": "Leipzig, Sachsen, Germany",
+      "company": "workato",
+      "role": "Senior Software Engineer (GOlang, Engine)",
+      "location": "Berlin; Frankfurt; Munich",
       "ctc": "Market",
       "stack": [
         "Java"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/spread-group/fullstack-engineer-with-frontend-focus-leipzig-485390",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Fullstack%20Engineer%20with%20Frontend%20Focus%20%28f/m/d%29"
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28GOlang%2C%20Engine%29"
     },
     {
-      "id": "arb-full-stack-software-engineer-berlin-82401",
+      "id": "arb-senior-software-engineer-north-foundation-berlin-345171",
       "type": "Product / GCC",
       "source": "Arbeitnow",
-      "company": "Neotaste",
-      "role": "Full Stack / Software Engineer (m/w/d)",
+      "company": "Cohere",
+      "role": "Senior Software Engineer, North Foundation",
       "location": "Berlin",
       "ctc": "Market",
       "stack": [
         "Java"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/neotaste/full-stack-software-engineer-berlin-82401",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Full%20Stack%20/%20Software%20Engineer%20%28m/w/d%29"
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/cohere/senior-software-engineer-north-foundation-berlin-345171",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%2C%20North%20Foundation"
     },
     {
-      "id": "arb-software-engineer-106173",
+      "id": "arb-senior-fullstack-engineer-scale-london-125077",
       "type": "Product / GCC",
       "source": "Arbeitnow",
-      "company": "nCino, Inc.",
-      "role": "Software Engineer",
+      "company": "Airwallex",
+      "role": "Senior Fullstack Engineer, Scale",
+      "location": "UK - London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-fullstack-engineer-scale-london-125077",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Fullstack%20Engineer%2C%20Scale"
+    },
+    {
+      "id": "arb-embedded-automotive-platforms-staff-software-engineer-london-91086",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Wayve",
+      "role": "Embedded Automotive Platforms, Staff Software Engineer",
+      "location": "London, United Kingdom",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/wayve/embedded-automotive-platforms-staff-software-engineer-london-91086",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Embedded%20Automotive%20Platforms%2C%20Staff%20Software%20Engineer"
+    },
+    {
+      "id": "arb-staff-software-engineer-agentic-search-index-london-54645",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Nebius",
+      "role": "Staff Software Engineer (Agentic Search) - Index",
+      "location": "London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nebius/staff-software-engineer-agentic-search-index-london-54645",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Staff%20Software%20Engineer%20%28Agentic%20Search%29%20-%20Index"
+    },
+    {
+      "id": "arb-senior-software-engineer-serverless-london-409733",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Nebius",
+      "role": "Senior Software Engineer (Serverless)",
+      "location": "London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-serverless-london-409733",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28Serverless%29"
+    },
+    {
+      "id": "arb-senior-software-engineer-data-platform-c-london-314824",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Nebius",
+      "role": "Senior Software Engineer (Data Platform, C++)",
+      "location": "London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-data-platform-c-london-314824",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28Data%20Platform%2C%20C%2B%2B%29"
+    },
+    {
+      "id": "arb-2027-software-engineer-digital-transformation-london-207459",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Capstoneinvestmentadvisors",
+      "role": "2027 - Software Engineer, Digital Transformation",
+      "location": "London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/capstoneinvestmentadvisors/2027-software-engineer-digital-transformation-london-207459",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=2027%20-%20Software%20Engineer%2C%20Digital%20Transformation"
+    },
+    {
+      "id": "arb-software-engineer-ii-code-context-london-415287",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Deliveroo",
+      "role": "Software Engineer II - Code Context",
+      "location": "London",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-ii-code-context-london-415287",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer%20II%20-%20Code%20Context"
+    },
+    {
+      "id": "arb-senior-backend-engineer-java-488609",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "capco",
+      "role": "Senior Backend Engineer - Java",
       "location": "Remote",
       "ctc": "Market",
       "stack": [
         "Java"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/ncino-inc/software-engineer-106173",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer"
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-backend-engineer-java-488609",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Backend%20Engineer%20-%20Java"
     },
     {
-      "id": "arb-senior-fullstack-typescript-developer-product-engineer-paris-337948",
+      "id": "arb-senior-full-stack-engineer-paris-387739",
       "type": "Product / GCC",
       "source": "Arbeitnow",
-      "company": "Lemlist",
-      "role": "Senior Fullstack TypeScript Developer (Product Engineer)",
+      "company": "Nabla",
+      "role": "Senior full stack engineer",
+      "location": "Paris office",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-full-stack-engineer-paris-387739",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20full%20stack%20engineer"
+    },
+    {
+      "id": "arb-embedded-software-engineer-cybersecurity-paris-115832",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "role": "Embedded Software Engineer - Cybersecurity",
       "location": "Paris",
       "ctc": "Market",
       "stack": [
         "Java"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-typescript-developer-product-engineer-paris-337948",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Fullstack%20TypeScript%20Developer%20%28Product%20Engineer%29"
-    },
-    {
-      "id": "arb-senior-fullstack-ts-developer-backend-oriented-paris-20824",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Lemlist",
-      "role": "Senior Fullstack TS Developer (backend-oriented)",
-      "location": "Paris",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/lemlist/senior-fullstack-ts-developer-backend-oriented-paris-20824",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Fullstack%20TS%20Developer%20%28backend-oriented%29"
-    },
-    {
-      "id": "arb-senior-fullstack-engineer-paris-159075",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Orasio",
-      "role": "Senior Fullstack Engineer",
-      "location": "Paris",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/orasio/senior-fullstack-engineer-paris-159075",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Fullstack%20Engineer"
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Embedded%20Software%20Engineer%20-%20Cybersecurity"
     },
     {
       "id": "rem-2091138",
