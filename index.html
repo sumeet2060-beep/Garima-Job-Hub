@@ -1253,7 +1253,18 @@ SKILLS: Java (Core, Java 8), JavaScript, TypeScript, SQL | Angular (17+) | Sprin
               </div>
               <div class="flex flex-col items-end gap-1">
                 <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 text-xs font-bold whitespace-nowrap">${j.ctc}</span>
-                <span class="px-1.5 py-0.5 text-[10px] font-bold rounded ${String(j.location||'').toLowerCase().includes('hyderabad') ? 'bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300' : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300'}">${String(j.location||'').toLowerCase().includes('hyderabad') ? 'HYD' : 'REMOTE'}</span>
+                ${(() => {
+                  const locStr = String(j.location || '').trim();
+                  const locLow = locStr.toLowerCase();
+                  const isRemote = locLow.includes('remote');
+                  const badgeLabel = isRemote ? 'Remote' : (locStr.split(',')[0].trim() || 'India');
+                  const badgeCls = isRemote
+                    ? 'bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-300'
+                    : (locLow.includes('hyderabad')
+                        ? 'bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300'
+                        : 'bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300');
+                  return `<span class="px-1.5 py-0.5 text-[10px] font-bold rounded ${badgeCls}">${escapeHtml(badgeLabel)}</span>`;
+                })()}
               </div>
             </div>
             <div class="flex items-center justify-between gap-2 flex-wrap">
