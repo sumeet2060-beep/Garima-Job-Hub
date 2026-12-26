@@ -1,4 +1,246 @@
 {
-  "updatedAt": "2026-12-25T00:55:00Z",
-  "jobs": []
+  "version": "5.03",
+  "updatedAt": "2026-12-26T08:37:08.380Z",
+  "jobs": [
+    {
+      "id": "mail-klON5hClwu",
+      "type": "Email Alert",
+      "source": "LinkedIn Alert",
+      "company": "LinkedIn",
+      "role": "Garima, your application was sent to Apexon",
+      "location": "Bengaluru",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/jobs/view/4505142853/?trackingId=QoctQPikTgWqn00FULH9mw%3D%3D&refId=fCa94z4UQYCVylZyp%2BSXVA%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_application_confirmation_with_nba_01%3B6srvTT3bSUi1NlM5UInYlw%3D%3D&midToken=AQG67raFAo3mZg&midSig=2QBewSa4LakIA1&trk=eml-email_application_confirmation_with_nba_01-application~confirmation-0-view_job&trkEmail=eml-email_application_confirmation_with_nba_01-application~confirmation-0-view_job-null-dnv486~my42svmf~wr-null-null&eid=dnv486-my42svmf-wr&otpToken=MTdmNjQ5YzkzNjBkOTBiNzIzZWI2MTkwNDJmM2NlYjI4NDhmZGU2MDdhMzdhZjE2YmUxOTM3MjRlYTgyMDY0OTRhMGZlODQxMjhkMjZkZDExMjk1M2Y0MTIxNzUwNDIyOTY4ZjBhYzJkZTk4NzMyOTBlZDhmOWViZmRlYmQ1YmJmZWFkZjRlMTgxMDFiMCwyLDE%3D",
+      "fetchedAt": "2026-12-26T07:06:21.000Z"
+    },
+    {
+      "id": "mail-et5Jh98QL4",
+      "type": "Email Alert",
+      "source": "LinkedIn Alert",
+      "company": "LinkedIn",
+      "role": "Garima, your application was sent to JioHotstar",
+      "location": "Bengaluru",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/jobs/view/4494861357/?trackingId=SCRI%2FKLxTsy6w%2Bw2r%2FEipg%3D%3D&refId=8w7gVXgdTXOJeje%2B%2FovU%2Fw%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_application_confirmation_with_nba_01%3BNavrEmNjSu2Gm9uVXgVnKg%3D%3D&midToken=AQG67raFAo3mZg&midSig=3MdnUdLyz9kIA1&trk=eml-email_application_confirmation_with_nba_01-application~confirmation-0-view_job&trkEmail=eml-email_application_confirmation_with_nba_01-application~confirmation-0-view_job-null-dnv486~my42rih4~4f-null-null&eid=dnv486-my42rih4-4f&otpToken=YjkxZDQ0MWViY2Q1ZTcyYTNmNmI5ZThhNjYyZDM5ZTdkMjM4NjkwZTE3ZmRlOWJkNDAxZmNmYjg0YjRjYTc0NDM0NDU3OTlkNWMxYmM2ZWM1MWM2ODFkMjAxODY4ZTIyYzA5NzNlMzM1OGM0YjAwOWM4OGE3YjJlOTMxMzdjNDI2MWRkNTA0OTY3MzVmZCwyLDE%3D",
+      "fetchedAt": "2026-12-26T07:05:17.000Z"
+    },
+    {
+      "id": "mail-3kGgq6yZro",
+      "type": "Email Alert",
+      "source": "Grid Dynamics Alert",
+      "company": "Grid Dynamics",
+      "role": "Your application for Java Developer at Grid Dynamics",
+      "location": "India / Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "fetchedAt": "2026-12-26T07:02:03.000Z"
+    },
+    {
+      "id": "mail-212CNlI1US",
+      "type": "Email Alert",
+      "source": "Workable Alert",
+      "company": "Workable",
+      "role": "Thanks for applying to Dodge Construction Network",
+      "location": "Hyderabad",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://dodge-construction-network.workable.com/jobs/6184319/candidates/p0cs0VSxFLHQ9GJtmVVPFl38a8IEJJKjRsGS_WqLhyU",
+      "fetchedAt": "2026-12-26T06:52:57.000Z"
+    },
+    {
+      "id": "mail-uLfvYy8uue",
+      "type": "Email Alert",
+      "source": "LinkedIn Alert",
+      "company": "LinkedIn",
+      "role": "Garima, your application was sent to Dodge Construction Network",
+      "location": "Hyderabad",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/jobs/view/4488768813/?trackingId=rQqLXs32R0S2jtd%2F%2FWlYag%3D%3D&refId=l%2BHZnXRhSiml0QRohdAbRg%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_application_confirmation_with_nba_01%3BJ%2BRuNYMASOSJsRFG8XO%2B%2Fg%3D%3D&midToken=AQG67raFAo3mZg&midSig=3o-qujfEqYkIA1&trk=eml-email_application_confirmation_with_nba_01-application~confirmation-0-view_job&trkEmail=eml-email_application_confirmation_with_nba_01-application~confirmation-0-view_job-null-dnv486~my42b7y8~le-null-null&eid=dnv486-my42b7y8-le&otpToken=YjIzMTA2MTZiODEwZWY4NzFkMThhNDg2ODg1NDEyMDk4MGQzNzgxOWNlOGIzMzc3MTZiM2YwYzJhYzQyMGUxY2ExYjgzMGI2NjVmM2NmOGQwMjJjMTFhZTlkNGQ5MGFkMmQyNmI3MGMwNGY0ZjM1ZTM5OTIxZjdiYjNkYzc5YjhkZjk1OTIxMDQxMjQ4OCwyLDE%3D",
+      "fetchedAt": "2026-12-26T06:52:37.000Z"
+    },
+    {
+      "id": "mail-JnFDUcWWUT",
+      "type": "Email Alert",
+      "source": "Jobgether Alert",
+      "company": "Jobgether",
+      "role": "Follow-up on your application to Senior Software Engineer - Backend (India)",
+      "location": "India",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "fetchedAt": "2026-12-25T13:20:39.000Z"
+    },
+    {
+      "id": "mail-ItW8g6T6ef",
+      "type": "Email Alert",
+      "source": "LinkedIn Alert",
+      "company": "LinkedIn",
+      "role": "I want to connect",
+      "location": "India",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "fetchedAt": "2026-12-25T06:29:55.000Z"
+    },
+    {
+      "id": "mail-wR_KcKrTct",
+      "type": "Email Alert",
+      "source": "LinkedIn Alert",
+      "company": "LinkedIn",
+      "role": "Garima, your application was sent to Luxoft",
+      "location": "Hyderabad",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/jobs/view/4498118565/?trackingId=7XXbXshdTOSJnXuM%2BBhvmQ%3D%3D&refId=%2BvdiIJt6TKeRwgIwP0MAxQ%3D%3D&lipi=urn%3Ali%3Apage%3Aemail_email_application_confirmation_with_nba_01%3BRl55uXFMSsWme3f1yaZwxA%3D%3D&midToken=AQG67raFAo3mZg&midSig=1EznOcabWkisA1&trk=eml-email_application_confirmation_with_nba_01-application~confirmation-0-view_job&trkEmail=eml-email_application_confirmation_with_nba_01-application~confirmation-0-view_job-null-dnv486~my1qkcgi~dx-null-null&eid=dnv486-my1qkcgi-dx&otpToken=NmFmOGU1ODk4Njg4YzY3NzNhOGEwN2ZkYmZiOGY4YTQxYTM1MzgyZWU1MmI0Mzk4OGEwYTg1MGE5ODFmMzUxOWE2M2I3YjEzYjNjZDVhMzNhMDIzNjUwOTJjNDc5NWE4NGEwZGQwZjAyMzk0MmQ5NWY2ZmE2YTM1ZGMzOGI0NjhlMTNiNjgzMGVjZWNjYywyLDE%3D",
+      "fetchedAt": "2026-12-24T15:48:15.000Z"
+    },
+    {
+      "id": "mail-q-Y7hLMK45",
+      "type": "Email Alert",
+      "source": "Jobgether Alert",
+      "company": "Jobgether",
+      "role": "Next Steps for Your Job Application: Senior Software Engineer - Backend (India) at Jobgether",
+      "location": "India",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "fetchedAt": "2026-12-24T13:20:39.000Z"
+    },
+    {
+      "id": "mail-01IUKYGu3W",
+      "type": "Email Alert",
+      "source": "Infosys Alert",
+      "company": "Infosys",
+      "role": "Infosys Limited | Request for Details",
+      "location": "India / Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://forms.infosys.com/CL0/https:%2F%2Fintapidm.infosysapps.com%2Fauth%2Frealms%2Fcareersite%2Fprotocol%2Fopenid-connect%2Fauth%3Fclient_id=careersite%26redirect_uri=https%253A%252F%252Fcareer.infosys.com%252Fjobs%252Fprivacy-consent%26state=9506f418-3ed6-43b4-8c21-951d10d42bd9%26response_mode=fragment%26response_type=code%26scope=openid%26nonce=5d127593-a5ab-421c-83be-38496902c0ee/1/010901a29d348e05-a9d7228e-0a07-40c4-b6cb-8b7de1bf101a-000000/xuHPga0jzCbdHOiq6f3xOHyA5Ll5QcbaFuNUUM4ObmY=258",
+      "fetchedAt": "2026-12-22T10:03:16.000Z"
+    },
+    {
+      "id": "mail-MEr0F6tjE2",
+      "type": "Email Alert",
+      "source": "Naukri Alert",
+      "company": "Naukri",
+      "role": "Garima Singh, Top companies are hiring on Naukri right now!",
+      "location": "India / Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "fetchedAt": "2026-12-21T00:40:49.000Z"
+    },
+    {
+      "id": "mail--idPDT0v1Q",
+      "type": "Email Alert",
+      "source": "IBM Alert",
+      "company": "IBM",
+      "role": "Explore roles that elevate your career!",
+      "location": "India",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "fetchedAt": "2026-12-18T17:28:18.000Z"
+    },
+    {
+      "id": "mail-xIdNUHPOrh",
+      "type": "Email Alert",
+      "source": "LinkedIn Alert",
+      "company": "LinkedIn",
+      "role": "Details Required - Fircosoft - Mphasis",
+      "location": "India / Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "fetchedAt": "2026-12-15T08:29:54.000Z"
+    },
+    {
+      "id": "mail-WyqQpN-VrL",
+      "type": "Email Alert",
+      "source": "Cognizant Alert",
+      "company": "Cognizant",
+      "role": "Pratik invites you to complete: Cognizant - Java Full Stack Developer and Angular - Interview for Pune & Chennai Location",
+      "location": "Pune",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "fetchedAt": "2026-12-15T06:56:03.000Z"
+    },
+    {
+      "id": "mail-ITnf9FcB0E",
+      "type": "Email Alert",
+      "source": "Naukri Alert",
+      "company": "Naukri",
+      "role": "AI skills are reshaping hiring on Naukri.",
+      "location": "India / Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://tr.naukri.com?data=%7B%22deviceType%22%3A%22WEB%22%2C%22additionalParams%22%3A%7B%7D%2C%22campaignId%22%3A%227431%22%2C%22communicationId%22%3A%226b1f83b3ccc129094720b4a0%22%2C%22clickPosition%22%3A1%2C%22communicationType%22%3A%22mail%22%2C%22templateId%22%3A%22ni-10dec-90-360-inactive-mail-tmpl_v0%22%2C%22journeyId%22%3A%2211675_20261214%22%2C%22encRecipientId%22%3A%221789%3Ac44ApqL94sHZn17fhKkKhVIVn5%5C%2FCVW0WgaxTTmQzqU6NJgVhjFp9Qg%3D%3D%22%2C%22userId%22%3A%22206087528%22%2C%22eventCode%22%3A%22ni-360_fastforward_11675_inactive_tech_90_360_10dec_node_1_ir5__v0%22%2C%22encEmail%22%3A%223d1e098c4373bcedab66005fbfdded2608b5c51f37024ad4c560c8bf71c977b5b8197ded423be680%22%2C%22mailType%22%3A%22mmm_promotional%22%2C%22recipientType%22%3A%22jobseeker%22%2C%22provider%22%3A%22EmailSmtpProvider%22%2C%22mailerId%22%3A%221420079%22%2C%22segmentId%22%3A%22281563%22%2C%22appId%22%3A456%2C%22tenantId%22%3A%221%22%2C%22parentActivityId%22%3A%221395431%22%2C%22eventName%22%3A%22communicationClick%22%2C%22initTime%22%3A1797217719351%2C%22parentJourneyId%22%3A%2211675%22%7D&redirect=https%3A%2F%2Fwww.naukri.com%2Fcampaigns%2Fjobseeker%2Fai-bootcamp-fullstack-one%3FutmSource%3Dnaukrigtm%26utmMedium%3Demail%26utmCampaign%3Dai_bootcamp_fullstack%26utmContent%3Dmailer_active%26utm_term%3D1420079",
+      "fetchedAt": "2026-12-14T05:50:44.000Z"
+    }
+  ]
 }
