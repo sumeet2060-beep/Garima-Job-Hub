@@ -1,39 +1,25 @@
 {
-  "updatedAt": "2026-12-26T03:29:52.794538+00:00",
-  "count": 24,
+  "updatedAt": "2026-12-26T07:21:46.589117+00:00",
+  "count": 5,
   "jobs": [
     {
-      "id": "arb-senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
+      "id": "gh-9204540e60",
       "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "workato",
-      "role": "Senior Software Engineer (GOlang, Engine)",
-      "location": "Berlin; Frankfurt; Munich",
+      "source": "Greenhouse (Zenoti)",
+      "company": "Zenoti",
+      "role": "Lead Engineer - Full Stack (AI)",
+      "location": "Hyderabad, Telangana, India",
       "ctc": "Market",
       "stack": [
-        "Java"
+        "Java",
+        "Full Stack"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/workato/senior-software-engineer-golang-engine-berlin-frankfurt-munich-319492",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28GOlang%2C%20Engine%29"
+      "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Engineer%20-%20Full%20Stack%20%28AI%29"
     },
     {
-      "id": "arb-senior-software-engineer-north-foundation-berlin-345171",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Cohere",
-      "role": "Senior Software Engineer, North Foundation",
-      "location": "Berlin",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/cohere/senior-software-engineer-north-foundation-berlin-345171",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%2C%20North%20Foundation"
-    },
-    {
-      "id": "arb-senior-fullstack-engineer-scale-london-125077",
+      "id": "arb-a72089a48f",
       "type": "Product / GCC",
       "source": "Arbeitnow",
       "company": "Airwallex",
@@ -41,119 +27,15 @@
       "location": "UK - London",
       "ctc": "Market",
       "stack": [
-        "Java"
+        "Java",
+        "Full Stack"
       ],
       "preset": "fullstack-angular",
       "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-fullstack-engineer-scale-london-125077",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Fullstack%20Engineer%2C%20Scale"
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Airwallex%20Senior%20Fullstack%20Engineer%2C%20Scale"
     },
     {
-      "id": "arb-embedded-automotive-platforms-staff-software-engineer-london-91086",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Wayve",
-      "role": "Embedded Automotive Platforms, Staff Software Engineer",
-      "location": "London, United Kingdom",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/wayve/embedded-automotive-platforms-staff-software-engineer-london-91086",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Embedded%20Automotive%20Platforms%2C%20Staff%20Software%20Engineer"
-    },
-    {
-      "id": "arb-staff-software-engineer-agentic-search-index-london-54645",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Nebius",
-      "role": "Staff Software Engineer (Agentic Search) - Index",
-      "location": "London",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nebius/staff-software-engineer-agentic-search-index-london-54645",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Staff%20Software%20Engineer%20%28Agentic%20Search%29%20-%20Index"
-    },
-    {
-      "id": "arb-senior-software-engineer-serverless-london-409733",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Nebius",
-      "role": "Senior Software Engineer (Serverless)",
-      "location": "London",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-serverless-london-409733",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28Serverless%29"
-    },
-    {
-      "id": "arb-senior-software-engineer-data-platform-c-london-314824",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Nebius",
-      "role": "Senior Software Engineer (Data Platform, C++)",
-      "location": "London",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-software-engineer-data-platform-c-london-314824",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Software%20Engineer%20%28Data%20Platform%2C%20C%2B%2B%29"
-    },
-    {
-      "id": "arb-2027-software-engineer-digital-transformation-london-207459",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Capstoneinvestmentadvisors",
-      "role": "2027 - Software Engineer, Digital Transformation",
-      "location": "London",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/capstoneinvestmentadvisors/2027-software-engineer-digital-transformation-london-207459",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=2027%20-%20Software%20Engineer%2C%20Digital%20Transformation"
-    },
-    {
-      "id": "arb-software-engineer-ii-code-context-london-415287",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Deliveroo",
-      "role": "Software Engineer II - Code Context",
-      "location": "London",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-ii-code-context-london-415287",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Software%20Engineer%20II%20-%20Code%20Context"
-    },
-    {
-      "id": "arb-senior-backend-engineer-java-488609",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "capco",
-      "role": "Senior Backend Engineer - Java",
-      "location": "Remote",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-backend-engineer-java-488609",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20Backend%20Engineer%20-%20Java"
-    },
-    {
-      "id": "arb-senior-full-stack-engineer-paris-387739",
+      "id": "arb-5e75b6bb61",
       "type": "Product / GCC",
       "source": "Arbeitnow",
       "company": "Nabla",
@@ -161,218 +43,42 @@
       "location": "Paris office",
       "ctc": "Market",
       "stack": [
-        "Java"
+        "Java",
+        "Full Stack"
       ],
       "preset": "fullstack-angular",
       "applyUrl": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-full-stack-engineer-paris-387739",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20full%20stack%20engineer"
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Nabla%20Senior%20full%20stack%20engineer"
     },
     {
-      "id": "arb-embedded-software-engineer-cybersecurity-paris-115832",
+      "id": "gh-8981e963a8",
       "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Signal Processing Engineer (RF Processing & Analytics)",
-      "role": "Embedded Software Engineer - Cybersecurity",
-      "location": "Paris",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer- Go/Java",
+      "location": "Santa Clara, California, USA",
       "ctc": "Market",
       "stack": [
         "Java"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/embedded-software-engineer-cybersecurity-paris-115832",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Embedded%20Software%20Engineer%20-%20Cybersecurity"
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5256472007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer-%20Go/Java"
     },
     {
-      "id": "rem-2091138",
+      "id": "gh-44dc3e66c7",
       "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "Lemon.io",
-      "role": "Senior React Full-stack Developer",
-      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Senior Manager, Software Development Engineering (Backend - Java)",
+      "location": "Bangalore, IND",
       "ctc": "Market",
       "stack": [
-        "Java",
-        "Spring Boot"
+        "Java"
       ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Senior%20React%20Full-stack%20Developer"
-    },
-    {
-      "id": "rem-2091220",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "YNAB",
-      "role": "Relentlessly Curious Payments Operations Specialist",
-      "location": "USA",
-      "ctc": "$75k - $95k",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Relentlessly%20Curious%20Payments%20Operations%20Specialist"
-    },
-    {
-      "id": "rem-2069746",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "Mitre Media",
-      "role": "Tech Lead Full-Stack Rails Engineer",
-      "location": "USA, Canada, USA timezones",
-      "ctc": "$170k - $200k",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tech%20Lead%20Full-Stack%20Rails%20Engineer"
-    },
-    {
-      "id": "rem-1680495",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "Coalition Technologies ",
-      "role": "Remote Office Assistant",
-      "location": "Worldwide",
-      "ctc": "$35,3k- $52k",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Remote%20Office%20Assistant"
-    },
-    {
-      "id": "rem-2091171",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "ShyftOff",
-      "role": "Customer Service Representative",
-      "location": "USA",
-      "ctc": "$14 - $20/hour",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Customer%20Service%20Representative"
-    },
-    {
-      "id": "rem-2086540",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "Credit Wellness, LLC",
-      "role": "Inside Sales Contractor",
-      "location": "Worldwide",
-      "ctc": "OTE $25k - $35k",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Inside%20Sales%20Contractor"
-    },
-    {
-      "id": "rem-2091045",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "Unio Digital",
-      "role": "Tier III Service Desk Engineer",
-      "location": "Worldwide",
-      "ctc": "Market",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tier%20III%20Service%20Desk%20Engineer"
-    },
-    {
-      "id": "rem-2091168",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "VXI Global Solutions",
-      "role": "US Remote Patient Care Advocate (Customer Service)",
-      "location": "USA",
-      "ctc": "$25k - $35k",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=US%20Remote%20Patient%20Care%20Advocate%20%28Customer%20Service%29"
-    },
-    {
-      "id": "rem-1185979",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "IAPWE",
-      "role": "Freelance Writer",
-      "location": "Worldwide",
-      "ctc": "$50-$75 /hour",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Freelance%20Writer"
-    },
-    {
-      "id": "rem-1749306",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "Coalition Technologies ",
-      "role": "Freelance Copywriter",
-      "location": "Worldwide",
-      "ctc": "$20k -$35k",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Freelance%20Copywriter"
-    },
-    {
-      "id": "rem-2091165",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "Fluence International, Inc.",
-      "role": "Full-Stack Developer",
-      "location": "Worldwide",
-      "ctc": "$3.5k\u2013$5k/month",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Full-Stack%20Developer"
-    },
-    {
-      "id": "rem-2091179",
-      "type": "Product / GCC",
-      "source": "Remotive",
-      "company": "Steward Web Development",
-      "role": "WordPress Theme & Plugin Developer",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "ctc": "$57K - $67K",
-      "stack": [
-        "Java",
-        "Spring Boot"
-      ],
-      "preset": "backend-java",
-      "applyUrl": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=WordPress%20Theme%20%26%20Plugin%20Developer"
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5189381007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering%20%28Backend%20-%20Java%29"
     }
   ]
 }
