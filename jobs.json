@@ -1,50 +1,91 @@
 {
-  "version": "5.00",
-  "updatedAt": "2026-12-26T07:42:46.728678+00:00",
-  "count": 5,
-  "totalMatchedBeforeCap": 5,
+  "version": "5.01",
+  "updatedAt": "2026-12-26T07:57:52.997586+00:00",
+  "count": 4,
+  "totalMatchedBeforeCap": 4,
   "feedStatus": {
     "Arbeitnow": {
       "status": "ok",
-      "ms": 85,
+      "ms": 133,
       "attempts": 1,
-      "matched": 2
+      "matched": 1
     },
     "Remotive-java": {
       "status": "ok",
-      "ms": 31,
+      "ms": 88,
       "attempts": 1
     },
     "Remotive-full%20stack": {
       "status": "ok",
-      "ms": 30,
+      "ms": 40,
       "attempts": 1
     },
     "Greenhouse-Zscaler": {
       "status": "ok",
-      "ms": 53,
+      "ms": 100,
       "attempts": 1,
-      "matched": 2
+      "matched": 1
     },
     "Greenhouse-Razorpay": {
       "status": "ok",
-      "ms": 30,
+      "ms": 76,
       "attempts": 1
     },
     "Greenhouse-InMobi": {
       "status": "ok",
-      "ms": 36,
+      "ms": 55,
       "attempts": 1
     },
     "Greenhouse-Zenoti": {
       "status": "ok",
-      "ms": 55,
+      "ms": 51,
       "attempts": 1,
       "matched": 1
     },
     "Greenhouse-Tide": {
       "status": "ok",
-      "ms": 36,
+      "ms": 57,
+      "attempts": 1
+    },
+    "Greenhouse-Atlassian": {
+      "status": "http_404",
+      "ms": 57,
+      "attempts": 1
+    },
+    "Greenhouse-Cloudflare": {
+      "status": "ok",
+      "ms": 93,
+      "attempts": 1
+    },
+    "Greenhouse-GitLab": {
+      "status": "ok",
+      "ms": 64,
+      "attempts": 1,
+      "matched": 1
+    },
+    "Greenhouse-Stripe": {
+      "status": "ok",
+      "ms": 69,
+      "attempts": 1
+    },
+    "Greenhouse-Databricks": {
+      "status": "ok",
+      "ms": 75,
+      "attempts": 1
+    },
+    "Ashby-Linear": {
+      "status": "ok",
+      "ms": 46,
+      "attempts": 1
+    },
+    "Ashby-Ramp": {
+      "status": "ok",
+      "ms": 63,
+      "attempts": 1
+    },
+    "Ashby-Supabase": {
+      "status": "ok",
+      "ms": 58,
       "attempts": 1
     },
     "EmailAlerts": {
@@ -70,53 +111,6 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Engineer%20-%20Full%20Stack%20%28AI%29"
     },
     {
-      "id": "arb-a72089a48f",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Airwallex",
-      "role": "Senior Fullstack Engineer, Scale",
-      "location": "UK - London",
-      "ctc": "Market",
-      "stack": [
-        "Java",
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-fullstack-engineer-scale-london-125077",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Airwallex%20Senior%20Fullstack%20Engineer%2C%20Scale"
-    },
-    {
-      "id": "arb-5e75b6bb61",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Nabla",
-      "role": "Senior full stack engineer",
-      "location": "Paris office",
-      "ctc": "Market",
-      "stack": [
-        "Java",
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/nabla/senior-full-stack-engineer-paris-387739",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Nabla%20Senior%20full%20stack%20engineer"
-    },
-    {
-      "id": "gh-8981e963a8",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Zscaler)",
-      "company": "Zscaler",
-      "role": "Principal Software Development Engineer- Go/Java",
-      "location": "Santa Clara, California, USA",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5256472007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer-%20Go/Java"
-    },
-    {
       "id": "gh-44dc3e66c7",
       "type": "Product / GCC",
       "source": "Greenhouse (Zscaler)",
@@ -130,6 +124,38 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5189381007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering%20%28Backend%20-%20Java%29"
+    },
+    {
+      "id": "arb-8d16cdd115",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "epilot GmbH",
+      "role": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+      "location": "Remote job",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=epilot%20GmbH%20Senior/Staff%20Product%20Engineer%20%28Full%20Stack%29%20%28m/f/d%29"
+    },
+    {
+      "id": "gh-19c79d370e",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Fullstack Engineer (Typescript), AI Engineering: Duo Client SDK",
+      "location": "Remote, Canada",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8698330002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Fullstack%20Engineer%20%28Typescript%29%2C%20AI%20Engineering%3A%20Duo%20Client%20SDK"
     }
   ]
 }
