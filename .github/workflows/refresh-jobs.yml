@@ -26,12 +26,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch and merge feeds (v5.04)
+      - name: Fetch and merge feeds (v5.05)
         run: |
           python - <<'EOF'
           import datetime, hashlib, json, os, re, time, urllib.parse, urllib.request
 
-          VERSION = "5.04"
+          VERSION = "5.05"
           MAX_JOBS = 100
           NOW = datetime.datetime.now(datetime.timezone.utc).isoformat()
 
@@ -40,9 +40,29 @@ jobs:
               r"your application was sent|thanks for applying|thank you for applying|application received|follow-up on your application|i want to connect|top companies are hiring|ai skills are reshaping|explore roles that elevate",
               re.I,
           )
+          INDIA_RE = re.compile(r"\b(india|hyderabad|bangalore|bengaluru|pune|gurugram|gurgaon|noida|chennai|mumbai|ncr)\b", re.I)
+          REMOTE_RE = re.compile(r"\bremote\b", re.I)
+          NON_INDIA_LOCK_RE = re.compile(
+              r"\b(united states|usa|us-remote|california|new york|chicago|seattle|san francisco|canada|united kingdom|uk|poland|israel|germany|berlin|zurich|zürich|france|australia|emea|latam)\b",
+              re.I,
+          )
+
+          def is_allowed_location(loc: str, is_remote_flag: bool = False) -> bool:
+              text = (loc or "").strip()
+              if INDIA_RE.search(text):
+                  return True
+              if REMOTE_RE.search(text) or is_remote_flag:
+                  # Keep remote roles unless explicitly locked to a non-India region
+                  if NON_INDIA_LOCK_RE.search(text) and not INDIA_RE.search(text):
+                      return False
+                  return True
+              return False
+
+          def clean_role(title: str) -> str:
+              return re.sub(r"\s+", " ", (title or "")).strip()
 
           def http_json(url, timeout=15):
-              req = urllib.request.Request(url, headers={"User-Agent": "Garima-Job-Hub/5.04"})
+              req = urllib.request.Request(url, headers={"User-Agent": "Garima-Job-Hub/5.05"})
               t0 = time.time()
               with urllib.request.urlopen(req, timeout=timeout) as resp:
                   data = json.loads(resp.read().decode("utf-8", "ignore"))
@@ -77,9 +97,10 @@ jobs:
                       ea = json.load(f)
                   ea_jobs = ea.get("jobs", ea) if isinstance(ea, dict) else ea
                   for j in ea_jobs:
-                      role = str(j.get("role", ""))
-                      if SKIP_SUBJECT_RE.search(role):
+                      role = clean_role(str(j.get("role", "")))
+                      if not role or SKIP_SUBJECT_RE.search(role):
                           continue
+                      j["role"] = role
                       if not j.get("linkedinUrl"):
                           j["linkedinUrl"] = linkedin_search(j.get("company", ""), role)
                       jobs.append(j)
@@ -113,11 +134,11 @@ jobs:
                   data, ms = http_json(url)
                   matched = 0
                   for item in data.get("jobs", []):
-                      title = item.get("title", "")
+                      title = clean_role(item.get("title", ""))
                       loc = (item.get("location") or {}).get("name", "")
                       if not ROLE_RE.search(title):
                           continue
-                      if not re.search(r"(india|hyderabad|bangalore|bengaluru|pune|remote|gurugram|noida|chennai|mumbai)", loc, re.I):
+                      if not is_allowed_location(loc, False):
                           continue
                       apply_url = item.get("absolute_url") or linkedin_search(name, title)
                       jobs.append({
@@ -140,7 +161,7 @@ jobs:
                   print(f"Greenhouse-{name} skipped: {e}")
                   feed_status[f"Greenhouse-{name}"] = {"status": "error", "matched": 0}
 
-          # 3. Lever Boards (dead slugs Netflix & Coinbase removed in v5.04)
+          # 3. Lever Boards (dead slugs Netflix & Coinbase removed)
           lever_boards = [
               ("Palantir", "https://api.lever.co/v0/postings/palantir?mode=json"),
           ]
@@ -149,11 +170,11 @@ jobs:
                   data, ms = http_json(url)
                   matched = 0
                   for item in data if isinstance(data, list) else []:
-                      title = item.get("text", "")
+                      title = clean_role(item.get("text", ""))
                       loc = (item.get("categories") or {}).get("location", "")
                       if not ROLE_RE.search(title):
                           continue
-                      if not re.search(r"(india|hyderabad|bangalore|bengaluru|pune|remote)", loc, re.I):
+                      if not is_allowed_location(loc, False):
                           continue
                       apply_url = item.get("hostedUrl") or linkedin_search(name, title)
                       jobs.append({
@@ -181,12 +202,12 @@ jobs:
               data, ms = http_json("https://www.arbeitnow.com/api/job-board-api")
               matched = 0
               for item in data.get("data", []):
-                  title = item.get("title", "")
+                  title = clean_role(item.get("title", ""))
                   company = item.get("company_name", "")
                   loc = item.get("location", "Remote")
                   if not ROLE_RE.search(title):
                       continue
-                  if not (item.get("remote") or re.search(r"remote", loc, re.I)):
+                  if not is_allowed_location(loc, bool(item.get("remote"))):
                       continue
                   apply_url = item.get("url") or linkedin_search(company, title)
                   jobs.append({
@@ -252,7 +273,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to jobs.json"
           else
-            git commit -m "chore: refresh jobs.json (v5.04)"
+            git commit -m "chore: refresh jobs.json (v5.05)"
             git pull --rebase origin main || git rebase --abort
             git push origin main
           fi
