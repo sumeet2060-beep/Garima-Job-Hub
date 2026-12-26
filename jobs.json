@@ -1,6 +1,6 @@
 {
-  "version": "5.05",
-  "updatedAt": "2026-12-26T09:10:29.070634+00:00",
+  "version": "5.06",
+  "updatedAt": "2026-12-26T09:13:50.230427+00:00",
   "count": 54,
   "totalMatchedBeforeCap": 54,
   "feedStatus": {
@@ -10,55 +10,55 @@
     },
     "Greenhouse-Zscaler": {
       "status": "ok",
-      "ms": 195,
+      "ms": 177,
       "attempts": 1,
       "matched": 12
     },
     "Greenhouse-Razorpay": {
       "status": "ok",
-      "ms": 58,
+      "ms": 69,
       "attempts": 1,
       "matched": 0
     },
     "Greenhouse-InMobi": {
       "status": "ok",
-      "ms": 65,
+      "ms": 62,
       "attempts": 1,
       "matched": 2
     },
     "Greenhouse-Zenoti": {
       "status": "ok",
-      "ms": 59,
+      "ms": 60,
       "attempts": 1,
       "matched": 3
     },
     "Greenhouse-Tide": {
       "status": "ok",
-      "ms": 67,
+      "ms": 65,
       "attempts": 1,
       "matched": 2
     },
     "Greenhouse-Cloudflare": {
       "status": "ok",
-      "ms": 105,
+      "ms": 77,
       "attempts": 1,
       "matched": 0
     },
     "Greenhouse-GitLab": {
       "status": "ok",
-      "ms": 72,
+      "ms": 67,
       "attempts": 1,
       "matched": 6
     },
     "Greenhouse-Stripe": {
       "status": "ok",
-      "ms": 107,
+      "ms": 85,
       "attempts": 1,
       "matched": 6
     },
     "Greenhouse-Databricks": {
       "status": "ok",
-      "ms": 111,
+      "ms": 74,
       "attempts": 1,
       "matched": 10
     },
@@ -68,42 +68,58 @@
     },
     "Greenhouse-Payoneer": {
       "status": "ok",
-      "ms": 67,
+      "ms": 65,
       "attempts": 1,
       "matched": 4
     },
     "Greenhouse-Cognite": {
       "status": "ok",
-      "ms": 78,
+      "ms": 62,
       "attempts": 1,
       "matched": 3
     },
     "Greenhouse-Couchbase": {
       "status": "ok",
-      "ms": 65,
+      "ms": 69,
       "attempts": 1,
       "matched": 2
     },
     "Greenhouse-Jumio": {
       "status": "ok",
-      "ms": 59,
+      "ms": 70,
       "attempts": 1,
       "matched": 0
     },
     "Lever-Palantir": {
       "status": "ok",
-      "ms": 219,
+      "ms": 353,
       "attempts": 1,
       "matched": 0
     },
     "Arbeitnow": {
       "status": "ok",
-      "ms": 124,
+      "ms": 98,
       "attempts": 1,
       "matched": 2
     }
   },
   "jobs": [
+    {
+      "id": "gh-2b56c1d69d",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Staff Software Development Engineer - Java/Go + Distributed Systems",
+      "location": "Bangalore, IND; Hyderabad, IND",
+      "ctc": "Market",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20-%20Java/Go%20%2B%20Distributed%20Systems",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
     {
       "id": "gh-ba170db2cb",
       "type": "Product / GCC",
@@ -118,7 +134,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Engineer%20-%20Full%20Stack%20%28AI%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     },
     {
       "id": "gh-15d4f837f5",
@@ -134,7 +150,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004504003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Software%20Engineer%20-%20.NET%20%2B%20AI",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     },
     {
       "id": "gh-bdf04830e6",
@@ -150,23 +166,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004516003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Software%20Engineer%20-%20Python%2C%20Data%20Engineering%2C%20AI",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-2b56c1d69d",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Zscaler)",
-      "company": "Zscaler",
-      "role": "Staff Software Development Engineer - Java/Go + Distributed Systems",
-      "location": "Bangalore, IND; Hyderabad, IND",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20-%20Java/Go%20%2B%20Distributed%20Systems",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     },
     {
       "id": "mail-WyqQpN-VrL",
@@ -238,598 +238,6 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=LinkedIn%20Details%20Required%20-%20Fircosoft%20-%20Mphasis"
     },
     {
-      "id": "gh-06743bba5c",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Cognite)",
-      "company": "Cognite",
-      "role": "Principal Engineer - Fullstack",
-      "location": "India (Bengaluru)",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5049010101",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Engineer%20-%20Fullstack",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-2e4045bb3b",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Cognite)",
-      "company": "Cognite",
-      "role": "Principal Software Engineer- Platform",
-      "location": "India (Bengaluru)",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5059714101",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Software%20Engineer-%20Platform",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-c7bbce26b0",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Cognite)",
-      "company": "Cognite",
-      "role": "Senior Software Engineer",
-      "location": "India (Bengaluru)",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5059712101",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Senior%20Software%20Engineer",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-b35a84249d",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Couchbase)",
-      "company": "Couchbase",
-      "role": "Full Stack Web Developer",
-      "location": "Bangalore, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4738379006",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Full%20Stack%20Web%20Developer",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-b68f4bc5f5",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Couchbase)",
-      "company": "Couchbase",
-      "role": "Sr Software Engineer",
-      "location": "Bangalore, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4729241006",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Sr%20Software%20Engineer",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-4e60062823",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Senior Engineering Manager - Backend",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Engineering%20Manager%20-%20Backend",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-41d0c19813",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Senior Staff Software Engineer - Backend",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20-%20Backend",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-5361d95a7c",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Senior Staff Software Engineer (Backend)",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20%28Backend%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-8aced56269",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Senior Staff Software Engineer- Networking",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer-%20Networking",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-ac66ead228",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Sr Software Engineer - Agentic Applications (Full Stack)",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr%20Software%20Engineer%20-%20Agentic%20Applications%20%28Full%20Stack%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-256d59bfca",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Sr.Staff Software Engineer- Network Platform",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr.Staff%20Software%20Engineer-%20Network%20Platform",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-7a27f8c113",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Staff Software Engineer- Databricks AI",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer-%20Databricks%20AI",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-411e826b4e",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Staff Software Engineer - Ingestion",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer%20-%20Ingestion",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-4c1744af7c",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Staff Software Engineer- Networking",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer-%20Networking",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-db927fbebc",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Databricks)",
-      "company": "Databricks",
-      "role": "Workday Integration Developer",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Workday%20Integration%20Developer",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "arb-533c3243b9",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "epilot GmbH",
-      "role": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-      "location": "Remote job",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=epilot%20GmbH%20Senior/Staff%20Product%20Engineer%20%28Full%20Stack%29%20%28m/f/d%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-d06505dae1",
-      "type": "Product / GCC",
-      "source": "Greenhouse (GitLab)",
-      "company": "GitLab",
-      "role": "Enterprise Applications Developer, Enterprise AI",
-      "location": "Bangalore, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Enterprise%20Applications%20Developer%2C%20Enterprise%20AI",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-e3365246ea",
-      "type": "Product / GCC",
-      "source": "Greenhouse (GitLab)",
-      "company": "GitLab",
-      "role": "Senior Software Engineer - AI Engineering: Agent Foundations",
-      "location": "Bangalore, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Senior%20Software%20Engineer%20-%20AI%20Engineering%3A%20Agent%20Foundations",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-e67c58365c",
-      "type": "Product / GCC",
-      "source": "Greenhouse (GitLab)",
-      "company": "GitLab",
-      "role": "Software Engineer, Delivery : Release",
-      "location": "Bangalore, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Software%20Engineer%2C%20Delivery%20%3A%20Release",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-e8a68a9818",
-      "type": "Product / GCC",
-      "source": "Greenhouse (GitLab)",
-      "company": "GitLab",
-      "role": "Staff Software Engineer, AI Engineering: Agent Foundations",
-      "location": "Bangalore, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20AI%20Engineering%3A%20Agent%20Foundations",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-10d958340e",
-      "type": "Product / GCC",
-      "source": "Greenhouse (GitLab)",
-      "company": "GitLab",
-      "role": "Staff Software Engineer, Security Foundations",
-      "location": "Bangalore, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20Security%20Foundations",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-a8242b9814",
-      "type": "Product / GCC",
-      "source": "Greenhouse (GitLab)",
-      "company": "GitLab",
-      "role": "Staff Software Engineer, Security Platform: Authentication",
-      "location": "Bangalore, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20Security%20Platform%3A%20Authentication",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-dab3fa414e",
-      "type": "Product / GCC",
-      "source": "Greenhouse (InMobi)",
-      "company": "InMobi",
-      "role": "Staff Engineer 1 – Salesforce AI",
-      "location": "Bangalore",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8019835",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%201%20%E2%80%93%20Salesforce%20AI",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-b265ef9a1a",
-      "type": "Product / GCC",
-      "source": "Greenhouse (InMobi)",
-      "company": "InMobi",
-      "role": "Staff Engineer I",
-      "location": "Bangalore",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/7493120",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%20I",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "arb-3bcc4b8a0c",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Makersite GmbH",
-      "role": "Senior Python Backend Engineer (m/f/x)",
-      "location": "Remote job",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Makersite%20GmbH%20Senior%20Python%20Backend%20Engineer%20%28m/f/x%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-9595f854aa",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Payoneer)",
-      "company": "Payoneer",
-      "role": "Principal Engineer",
-      "location": "Gurugram, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.payoneer.com/careers/position/8211155/?gh_jid=8211155",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Principal%20Engineer",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-81a3187673",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Payoneer)",
-      "company": "Payoneer",
-      "role": "Senior Backend Engineer",
-      "location": "Gurugram, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.payoneer.com/careers/position/7431091/?gh_jid=7431091",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Backend%20Engineer",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-f23e074368",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Payoneer)",
-      "company": "Payoneer",
-      "role": "Senior Software Engineer (C#/.Net)",
-      "location": "Gurugram, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.payoneer.com/careers/position/8472806/?gh_jid=8472806",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Software%20Engineer%20%28C%23/.Net%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-d2dbb716d1",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Stripe)",
-      "company": "Stripe",
-      "role": "Software Engineer, Financial Business Insights",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7543868",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Financial%20Business%20Insights",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-663601a922",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Stripe)",
-      "company": "Stripe",
-      "role": "Software Engineer, Payin",
-      "location": "Bengaluru",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8185012",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Payin",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-067ecf5c60",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Stripe)",
-      "company": "Stripe",
-      "role": "Software Engineer, Vulnerability Management",
-      "location": "US - Remote",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8089353",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Vulnerability%20Management",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-3ccea3a36d",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Stripe)",
-      "company": "Stripe",
-      "role": "Staff Engineer, Core Infrastructure",
-      "location": "Bengaluru, India",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8070949",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Core%20Infrastructure",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-0b4e5f3526",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Stripe)",
-      "company": "Stripe",
-      "role": "Staff Engineer, Revenue Experiences",
-      "location": "Bengaluru",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8222459",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Revenue%20Experiences",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-3194861cbc",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Stripe)",
-      "company": "Stripe",
-      "role": "Staff Engineer, Support Experiences",
-      "location": "Bengaluru",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8162185",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Support%20Experiences",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-a9a4560e20",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Tide)",
-      "company": "Tide",
-      "role": "Lead Engineer, Data Platform",
-      "location": "India, Delhi NCR",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8096229003",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Lead%20Engineer%2C%20Data%20Platform",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-d6c63608b2",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Tide)",
-      "company": "Tide",
-      "role": "Senior Engineering Manager, Developer Experience",
-      "location": "India, Delhi NCR",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7817071003",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Senior%20Engineering%20Manager%2C%20Developer%20Experience",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-7cc8d17ee6",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Zscaler)",
-      "company": "Zscaler",
-      "role": "Principal Software Development Engineer (Backend Dev - C/Linux)",
-      "location": "Bangalore, IND",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271579007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
       "id": "gh-aae83773aa",
       "type": "Product / GCC",
       "source": "Greenhouse (Zscaler)",
@@ -843,55 +251,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5189381007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering%20%28Backend%20-%20Java%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-0261c40cd6",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Zscaler)",
-      "company": "Zscaler",
-      "role": "Senior Principal Engineer – Agentic AI & Distributed Systems",
-      "location": "Bangalore, IND",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5290020007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Principal%20Engineer%20%E2%80%93%20Agentic%20AI%20%26%20Distributed%20Systems",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-c553ee3872",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Zscaler)",
-      "company": "Zscaler",
-      "role": "Senior Staff Software Engineer - C and IPSec",
-      "location": "Bangalore, IND",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/4959956007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Staff%20Software%20Engineer%20-%20C%20and%20IPSec",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
-    },
-    {
-      "id": "gh-dba0213e65",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Zscaler)",
-      "company": "Zscaler",
-      "role": "Sr. Software Development Engineer (Backend Dev - C)",
-      "location": "Bangalore, IND",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     },
     {
       "id": "gh-3cadefd155",
@@ -907,7 +267,647 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20-%20Java/%20Agentic%20AI/%20Big%20Data",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-06743bba5c",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Cognite)",
+      "company": "Cognite",
+      "role": "Principal Engineer - Fullstack",
+      "location": "India (Bengaluru)",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5049010101",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Engineer%20-%20Fullstack",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-2e4045bb3b",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Cognite)",
+      "company": "Cognite",
+      "role": "Principal Software Engineer- Platform",
+      "location": "India (Bengaluru)",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5059714101",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Software%20Engineer-%20Platform",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-c7bbce26b0",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Cognite)",
+      "company": "Cognite",
+      "role": "Senior Software Engineer",
+      "location": "India (Bengaluru)",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5059712101",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Senior%20Software%20Engineer",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-b35a84249d",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Couchbase)",
+      "company": "Couchbase",
+      "role": "Full Stack Web Developer",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4738379006",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Full%20Stack%20Web%20Developer",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-b68f4bc5f5",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Couchbase)",
+      "company": "Couchbase",
+      "role": "Sr Software Engineer",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4729241006",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Sr%20Software%20Engineer",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-4e60062823",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Senior Engineering Manager - Backend",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Engineering%20Manager%20-%20Backend",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-41d0c19813",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Senior Staff Software Engineer - Backend",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20-%20Backend",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-5361d95a7c",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Senior Staff Software Engineer (Backend)",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20%28Backend%29",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-8aced56269",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Senior Staff Software Engineer- Networking",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer-%20Networking",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-ac66ead228",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Sr Software Engineer - Agentic Applications (Full Stack)",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr%20Software%20Engineer%20-%20Agentic%20Applications%20%28Full%20Stack%29",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-256d59bfca",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Sr.Staff Software Engineer- Network Platform",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr.Staff%20Software%20Engineer-%20Network%20Platform",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-7a27f8c113",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Staff Software Engineer- Databricks AI",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer-%20Databricks%20AI",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-411e826b4e",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Staff Software Engineer - Ingestion",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer%20-%20Ingestion",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-4c1744af7c",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Staff Software Engineer- Networking",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer-%20Networking",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-db927fbebc",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Databricks)",
+      "company": "Databricks",
+      "role": "Workday Integration Developer",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Workday%20Integration%20Developer",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "arb-533c3243b9",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "epilot GmbH",
+      "role": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+      "location": "Remote job",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=epilot%20GmbH%20Senior/Staff%20Product%20Engineer%20%28Full%20Stack%29%20%28m/f/d%29",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-d06505dae1",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Enterprise Applications Developer, Enterprise AI",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Enterprise%20Applications%20Developer%2C%20Enterprise%20AI",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-e3365246ea",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Senior Software Engineer - AI Engineering: Agent Foundations",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Senior%20Software%20Engineer%20-%20AI%20Engineering%3A%20Agent%20Foundations",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-e67c58365c",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Software Engineer, Delivery : Release",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Software%20Engineer%2C%20Delivery%20%3A%20Release",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-e8a68a9818",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Software Engineer, AI Engineering: Agent Foundations",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20AI%20Engineering%3A%20Agent%20Foundations",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-10d958340e",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Software Engineer, Security Foundations",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20Security%20Foundations",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-a8242b9814",
+      "type": "Product / GCC",
+      "source": "Greenhouse (GitLab)",
+      "company": "GitLab",
+      "role": "Staff Software Engineer, Security Platform: Authentication",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20Security%20Platform%3A%20Authentication",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-dab3fa414e",
+      "type": "Product / GCC",
+      "source": "Greenhouse (InMobi)",
+      "company": "InMobi",
+      "role": "Staff Engineer 1 – Salesforce AI",
+      "location": "Bangalore",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8019835",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%201%20%E2%80%93%20Salesforce%20AI",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-b265ef9a1a",
+      "type": "Product / GCC",
+      "source": "Greenhouse (InMobi)",
+      "company": "InMobi",
+      "role": "Staff Engineer I",
+      "location": "Bangalore",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/7493120",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%20I",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "arb-3bcc4b8a0c",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "Makersite GmbH",
+      "role": "Senior Python Backend Engineer (m/f/x)",
+      "location": "Remote job",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Makersite%20GmbH%20Senior%20Python%20Backend%20Engineer%20%28m/f/x%29",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-9595f854aa",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Payoneer)",
+      "company": "Payoneer",
+      "role": "Principal Engineer",
+      "location": "Gurugram, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.payoneer.com/careers/position/8211155/?gh_jid=8211155",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Principal%20Engineer",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-81a3187673",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Payoneer)",
+      "company": "Payoneer",
+      "role": "Senior Backend Engineer",
+      "location": "Gurugram, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.payoneer.com/careers/position/7431091/?gh_jid=7431091",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Backend%20Engineer",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-f23e074368",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Payoneer)",
+      "company": "Payoneer",
+      "role": "Senior Software Engineer (C#/.Net)",
+      "location": "Gurugram, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.payoneer.com/careers/position/8472806/?gh_jid=8472806",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Software%20Engineer%20%28C%23/.Net%29",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-d2dbb716d1",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Stripe)",
+      "company": "Stripe",
+      "role": "Software Engineer, Financial Business Insights",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=7543868",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Financial%20Business%20Insights",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-663601a922",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Stripe)",
+      "company": "Stripe",
+      "role": "Software Engineer, Payin",
+      "location": "Bengaluru",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8185012",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Payin",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-067ecf5c60",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Stripe)",
+      "company": "Stripe",
+      "role": "Software Engineer, Vulnerability Management",
+      "location": "US - Remote",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8089353",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Vulnerability%20Management",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-3ccea3a36d",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Stripe)",
+      "company": "Stripe",
+      "role": "Staff Engineer, Core Infrastructure",
+      "location": "Bengaluru, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8070949",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Core%20Infrastructure",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-0b4e5f3526",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Stripe)",
+      "company": "Stripe",
+      "role": "Staff Engineer, Revenue Experiences",
+      "location": "Bengaluru",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8222459",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Revenue%20Experiences",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-3194861cbc",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Stripe)",
+      "company": "Stripe",
+      "role": "Staff Engineer, Support Experiences",
+      "location": "Bengaluru",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8162185",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Support%20Experiences",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-a9a4560e20",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Tide)",
+      "company": "Tide",
+      "role": "Lead Engineer, Data Platform",
+      "location": "India, Delhi NCR",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8096229003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Lead%20Engineer%2C%20Data%20Platform",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-d6c63608b2",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Tide)",
+      "company": "Tide",
+      "role": "Senior Engineering Manager, Developer Experience",
+      "location": "India, Delhi NCR",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7817071003",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Senior%20Engineering%20Manager%2C%20Developer%20Experience",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-7cc8d17ee6",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Principal Software Development Engineer (Backend Dev - C/Linux)",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271579007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-0261c40cd6",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Senior Principal Engineer – Agentic AI & Distributed Systems",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5290020007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Principal%20Engineer%20%E2%80%93%20Agentic%20AI%20%26%20Distributed%20Systems",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-c553ee3872",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Senior Staff Software Engineer - C and IPSec",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/4959956007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Staff%20Software%20Engineer%20-%20C%20and%20IPSec",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
+    },
+    {
+      "id": "gh-dba0213e65",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Zscaler)",
+      "company": "Zscaler",
+      "role": "Sr. Software Development Engineer (Backend Dev - C)",
+      "location": "Bangalore, IND",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C%29",
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     },
     {
       "id": "gh-11b7c33a3c",
@@ -923,7 +923,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5253921007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Staff%20Engineer%20-%20DevOps",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     },
     {
       "id": "gh-ea21ea26d6",
@@ -939,7 +939,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5287177007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Staff%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     },
     {
       "id": "gh-5376d63878",
@@ -955,7 +955,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5287171007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     },
     {
       "id": "gh-7a897cc8d4",
@@ -971,7 +971,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5184110007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Engineer%2C%20Windows%20Endpoint%20Agent%20%26%20Browser%20Integration",
-      "fetchedAt": "2026-12-26T09:10:29.070634+00:00"
+      "fetchedAt": "2026-12-26T09:13:50.230427+00:00"
     }
   ]
 }
