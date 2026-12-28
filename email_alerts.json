@@ -1,13 +1,13 @@
 {
-  "version": "5.04",
-  "updatedAt": "2026-12-26T08:54:00.000Z",
+  "version": "5.06",
+  "updatedAt": "2026-12-28T06:29:36.093Z",
   "jobs": [
     {
-      "id": "mail-3kGgq6yZro",
+      "id": "mail-XG7EQPyLEm",
       "type": "Email Alert",
-      "source": "Grid Dynamics Alert",
-      "company": "Grid Dynamics",
-      "role": "Your application for Java Developer at Grid Dynamics",
+      "source": "Garima Alert",
+      "company": "Garima",
+      "role": "Garima-Senior software developer",
       "location": "India / Remote",
       "ctc": "Market",
       "stack": [
@@ -16,23 +16,7 @@
       ],
       "preset": "fullstack-angular",
       "applyUrl": "https://www.linkedin.com/jobs/",
-      "fetchedAt": "2026-12-26T07:02:03.000Z"
-    },
-    {
-      "id": "mail-01IUKYGu3W",
-      "type": "Email Alert",
-      "source": "Infosys Alert",
-      "company": "Infosys",
-      "role": "Infosys Limited | Request for Details",
-      "location": "India / Remote",
-      "ctc": "Market",
-      "stack": [
-        "Java",
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://career.infosys.com/",
-      "fetchedAt": "2026-12-22T10:03:16.000Z"
+      "fetchedAt": "2026-12-24T16:02:09.000Z"
     },
     {
       "id": "mail-WyqQpN-VrL",
@@ -50,22 +34,6 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://www.linkedin.com/jobs/",
       "fetchedAt": "2026-12-15T06:56:03.000Z"
-    },
-    {
-      "id": "mail-xIdNUHPOrh",
-      "type": "Email Alert",
-      "source": "LinkedIn Alert",
-      "company": "LinkedIn",
-      "role": "Details Required - Fircosoft - Mphasis",
-      "location": "India / Remote",
-      "ctc": "Market",
-      "stack": [
-        "Java",
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.linkedin.com/jobs/",
-      "fetchedAt": "2026-12-15T08:29:54.000Z"
     }
   ]
 }
