@@ -1,7 +1,23 @@
 {
   "version": "5.06",
-  "updatedAt": "2026-12-29T06:36:11.203Z",
+  "updatedAt": "2026-12-29T14:36:11.419Z",
   "jobs": [
+    {
+      "id": "mail-6iekNWJ5Fi",
+      "type": "Email Alert",
+      "source": "Senior Software Engineer Alert",
+      "company": "Senior Software Engineer",
+      "role": "Senior Software Engineer: CGI and GHX are hiring",
+      "location": "India / Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/jobs/search/?keywords=Senior+Software+Engineer&geoId=102713980&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BSwUQMfxGQc%2BQUyvc9dPqRg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1_M4Q974rJpcA1&trk=eml-email_career_insights_01-main~module~text-0-view~job~openings~text&trkEmail=eml-email_career_insights_01-main~module~text-0-view~job~openings~text-null-dnv486~my8oohn0~5c-null-null&eid=dnv486-my8oohn0-5c&otpToken=NjI1MzUwNjZhZTRhNjU2ZGI0MjY0NjhkYzc0NmM4MmQwODQ4MjJhOGQwYWIwY2Q3MjE2MTdkOTVjYWNkZjk0NGNhMjg0MWUxMjIxZjU3OWQ5ZmQ1OGQ3NmRjOTk3N2Q1MGM1YzFkMzY4MDY5NjcwYTA4MDhiMzNmM2M3ZGExYTBhYjhlYzMxYmU4ZGFhZCwyLDE%3D",
+      "fetchedAt": "2026-12-29T12:29:54.000Z"
+    },
     {
       "id": "mail-tyVJJBHYer",
       "type": "Email Alert",
