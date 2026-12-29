@@ -1,7 +1,23 @@
 {
   "version": "5.06",
-  "updatedAt": "2026-12-28T06:29:36.093Z",
+  "updatedAt": "2026-12-29T06:36:11.203Z",
   "jobs": [
+    {
+      "id": "mail-tyVJJBHYer",
+      "type": "Email Alert",
+      "source": "LinkedIn Alert",
+      "company": "LinkedIn",
+      "role": "Apexon is hiring for Java Full Stack Developer (Angular)",
+      "location": "India / Remote",
+      "ctc": "Market",
+      "stack": [
+        "Java",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/help/linkedin/answer/4788?lang=en&lipi=urn%3Ali%3Apage%3Aemail_email_freemium_nba_recommendation_01%3B8ZEcS3pnR361mbvaJHYWXw%3D%3D&midToken=AQG67raFAo3mZg&midSig=2uzIh5mwfEoIA1&trk=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer&trkEmail=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer-null-dnv486~my86767e~z0-null-null&eid=dnv486-my86767e-z0",
+      "fetchedAt": "2026-12-29T03:52:33.000Z"
+    },
     {
       "id": "mail-XG7EQPyLEm",
       "type": "Email Alert",
