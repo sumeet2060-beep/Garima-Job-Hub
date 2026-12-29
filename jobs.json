@@ -1,8 +1,8 @@
 {
   "version": "5.06",
-  "updatedAt": "2026-12-28T06:29:48.174011+00:00",
-  "count": 50,
-  "totalMatchedBeforeCap": 50,
+  "updatedAt": "2026-12-29T04:53:38.789148+00:00",
+  "count": 51,
+  "totalMatchedBeforeCap": 51,
   "feedStatus": {
     "EmailAlerts": {
       "status": "ok",
@@ -10,55 +10,55 @@
     },
     "Greenhouse-Zscaler": {
       "status": "ok",
-      "ms": 263,
+      "ms": 126,
       "attempts": 1,
-      "matched": 12
+      "matched": 10
     },
     "Greenhouse-Razorpay": {
       "status": "ok",
-      "ms": 94,
+      "ms": 69,
       "attempts": 1,
       "matched": 0
     },
     "Greenhouse-InMobi": {
       "status": "ok",
-      "ms": 113,
+      "ms": 62,
       "attempts": 1,
       "matched": 2
     },
     "Greenhouse-Zenoti": {
       "status": "ok",
-      "ms": 100,
+      "ms": 68,
       "attempts": 1,
       "matched": 3
     },
     "Greenhouse-Tide": {
       "status": "ok",
-      "ms": 108,
+      "ms": 58,
       "attempts": 1,
       "matched": 2
     },
     "Greenhouse-Cloudflare": {
       "status": "ok",
-      "ms": 141,
+      "ms": 70,
       "attempts": 1,
       "matched": 0
     },
     "Greenhouse-GitLab": {
       "status": "ok",
-      "ms": 122,
+      "ms": 58,
       "attempts": 1,
       "matched": 5
     },
     "Greenhouse-Stripe": {
       "status": "ok",
-      "ms": 174,
+      "ms": 64,
       "attempts": 1,
-      "matched": 6
+      "matched": 5
     },
     "Greenhouse-Databricks": {
       "status": "ok",
-      "ms": 181,
+      "ms": 70,
       "attempts": 1,
       "matched": 10
     },
@@ -68,39 +68,39 @@
     },
     "Greenhouse-Payoneer": {
       "status": "ok",
-      "ms": 115,
+      "ms": 60,
       "attempts": 1,
       "matched": 4
     },
     "Greenhouse-Cognite": {
       "status": "ok",
-      "ms": 139,
+      "ms": 62,
       "attempts": 1,
       "matched": 3
     },
     "Greenhouse-Couchbase": {
       "status": "ok",
-      "ms": 143,
+      "ms": 54,
       "attempts": 1,
-      "matched": 2
+      "matched": 3
     },
     "Greenhouse-Jumio": {
       "status": "ok",
-      "ms": 100,
+      "ms": 60,
       "attempts": 1,
       "matched": 0
     },
     "Lever-Palantir": {
       "status": "ok",
-      "ms": 792,
+      "ms": 4983,
       "attempts": 1,
       "matched": 0
     },
     "Arbeitnow": {
       "status": "ok",
-      "ms": 219,
+      "ms": 129,
       "attempts": 1,
-      "matched": 1
+      "matched": 4
     }
   },
   "jobs": [
@@ -118,7 +118,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20-%20Java/Go%20%2B%20Distributed%20Systems",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-ba170db2cb",
@@ -134,7 +134,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Engineer%20-%20Full%20Stack%20%28AI%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-15d4f837f5",
@@ -150,7 +150,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004504003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Software%20Engineer%20-%20.NET%20%2B%20AI",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-bdf04830e6",
@@ -166,7 +166,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004516003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Software%20Engineer%20-%20Python%2C%20Data%20Engineering%2C%20AI",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "mail-WyqQpN-VrL",
@@ -204,22 +204,6 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Garima%20Garima-Senior%20software%20developer"
     },
     {
-      "id": "gh-aae83773aa",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Zscaler)",
-      "company": "Zscaler",
-      "role": "Senior Manager, Software Development Engineering (Backend - Java)",
-      "location": "Bangalore, IND",
-      "ctc": "Market",
-      "stack": [
-        "Java"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5189381007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Manager%2C%20Software%20Development%20Engineering%20%28Backend%20-%20Java%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
-    },
-    {
       "id": "gh-3cadefd155",
       "type": "Product / GCC",
       "source": "Greenhouse (Zscaler)",
@@ -233,23 +217,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20-%20Java/%20Agentic%20AI/%20Big%20Data",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
-    },
-    {
-      "id": "arb-b5a5df7a5c",
-      "type": "Product / GCC",
-      "source": "Arbeitnow",
-      "company": "Adapty.io",
-      "role": "Developer Advocate (France)",
-      "location": "Remote",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Adapty.io%20Developer%20Advocate%20%28France%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-06743bba5c",
@@ -265,7 +233,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5049010101",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Engineer%20-%20Fullstack",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-2e4045bb3b",
@@ -281,7 +249,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5059714101",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Software%20Engineer-%20Platform",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-c7bbce26b0",
@@ -297,7 +265,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5059712101",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Senior%20Software%20Engineer",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-b35a84249d",
@@ -313,7 +281,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4738379006",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Full%20Stack%20Web%20Developer",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-b68f4bc5f5",
@@ -329,7 +297,23 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4729241006",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Sr%20Software%20Engineer",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
+    },
+    {
+      "id": "gh-afe7f48167",
+      "type": "Product / GCC",
+      "source": "Greenhouse (Couchbase)",
+      "company": "Couchbase",
+      "role": "Sr Software Engineer II",
+      "location": "Bangalore, India",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4733833006",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Sr%20Software%20Engineer%20II",
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-4e60062823",
@@ -345,7 +329,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Engineering%20Manager%20-%20Backend",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-41d0c19813",
@@ -361,7 +345,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20-%20Backend",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-5361d95a7c",
@@ -377,7 +361,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20%28Backend%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-8aced56269",
@@ -393,7 +377,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer-%20Networking",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-ac66ead228",
@@ -409,7 +393,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr%20Software%20Engineer%20-%20Agentic%20Applications%20%28Full%20Stack%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-256d59bfca",
@@ -425,7 +409,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr.Staff%20Software%20Engineer-%20Network%20Platform",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-7a27f8c113",
@@ -441,7 +425,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer-%20Databricks%20AI",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-411e826b4e",
@@ -457,7 +441,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer%20-%20Ingestion",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-4c1744af7c",
@@ -473,7 +457,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer-%20Networking",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-db927fbebc",
@@ -489,7 +473,55 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Workday%20Integration%20Developer",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
+    },
+    {
+      "id": "arb-71e239f68c",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "ElevenLabs",
+      "role": "Full-Stack Engineer - ElevenCreative Enterprise",
+      "location": "Remote",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-elevencreative-enterprise-74494",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=ElevenLabs%20Full-Stack%20Engineer%20-%20ElevenCreative%20Enterprise",
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
+    },
+    {
+      "id": "arb-67bd5cc2e1",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "ElevenLabs",
+      "role": "Full-Stack Engineer - Ads Engine",
+      "location": "Remote",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=ElevenLabs%20Full-Stack%20Engineer%20-%20Ads%20Engine",
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
+    },
+    {
+      "id": "arb-0e83af5364",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "ElevenLabs",
+      "role": "Full-Stack Engineer - Creative Agents",
+      "location": "Remote",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-creative-agents-126813",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=ElevenLabs%20Full-Stack%20Engineer%20-%20Creative%20Agents",
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-d06505dae1",
@@ -505,7 +537,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Enterprise%20Applications%20Developer%2C%20Enterprise%20AI",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-e67c58365c",
@@ -521,7 +553,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Software%20Engineer%2C%20Delivery%20%3A%20Release",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-e8a68a9818",
@@ -537,7 +569,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20AI%20Engineering%3A%20Agent%20Foundations",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-10d958340e",
@@ -553,7 +585,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20Security%20Foundations",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-a8242b9814",
@@ -569,7 +601,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20Security%20Platform%3A%20Authentication",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-dab3fa414e",
@@ -585,7 +617,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8019835",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%201%20%E2%80%93%20Salesforce%20AI",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-b265ef9a1a",
@@ -601,7 +633,23 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/7493120",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%20I",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
+    },
+    {
+      "id": "arb-b85c6f0253",
+      "type": "Product / GCC",
+      "source": "Arbeitnow",
+      "company": "LangChain",
+      "role": "Senior Software Engineer, Database Query Performance (SmithDB)",
+      "location": "Remote",
+      "ctc": "Market",
+      "stack": [
+        "Full Stack"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
+      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=LangChain%20Senior%20Software%20Engineer%2C%20Database%20Query%20Performance%20%28SmithDB%29",
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-9595f854aa",
@@ -617,7 +665,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://www.payoneer.com/careers/position/8211155/?gh_jid=8211155",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Principal%20Engineer",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-81a3187673",
@@ -633,7 +681,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://www.payoneer.com/careers/position/7431091/?gh_jid=7431091",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Backend%20Engineer",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-f23e074368",
@@ -649,7 +697,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://www.payoneer.com/careers/position/8472806/?gh_jid=8472806",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Software%20Engineer%20%28C%23/.Net%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-d2dbb716d1",
@@ -665,7 +713,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=7543868",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Financial%20Business%20Insights",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-663601a922",
@@ -681,23 +729,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8185012",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Payin",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
-    },
-    {
-      "id": "gh-067ecf5c60",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Stripe)",
-      "company": "Stripe",
-      "role": "Software Engineer, Vulnerability Management",
-      "location": "US - Remote",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8089353",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Vulnerability%20Management",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-3ccea3a36d",
@@ -713,7 +745,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8070949",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Core%20Infrastructure",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-0b4e5f3526",
@@ -729,7 +761,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8222459",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Revenue%20Experiences",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-3194861cbc",
@@ -745,7 +777,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8162185",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Support%20Experiences",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-a9a4560e20",
@@ -761,7 +793,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8096229003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Lead%20Engineer%2C%20Data%20Platform",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-d6c63608b2",
@@ -777,7 +809,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7817071003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Senior%20Engineering%20Manager%2C%20Developer%20Experience",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-7cc8d17ee6",
@@ -793,7 +825,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271579007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-0261c40cd6",
@@ -809,7 +841,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5290020007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Principal%20Engineer%20%E2%80%93%20Agentic%20AI%20%26%20Distributed%20Systems",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-c553ee3872",
@@ -825,7 +857,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/4959956007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Staff%20Software%20Engineer%20-%20C%20and%20IPSec",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-dba0213e65",
@@ -841,23 +873,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
-    },
-    {
-      "id": "gh-11b7c33a3c",
-      "type": "Product / GCC",
-      "source": "Greenhouse (Zscaler)",
-      "company": "Zscaler",
-      "role": "Sr. Staff Engineer - DevOps",
-      "location": "Bangalore, IND",
-      "ctc": "Market",
-      "stack": [
-        "Full Stack"
-      ],
-      "preset": "fullstack-angular",
-      "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5253921007",
-      "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Staff%20Engineer%20-%20DevOps",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-ea21ea26d6",
@@ -873,7 +889,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5287177007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Staff%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-5376d63878",
@@ -889,7 +905,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5287171007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     },
     {
       "id": "gh-7a897cc8d4",
@@ -905,7 +921,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5184110007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Engineer%2C%20Windows%20Endpoint%20Agent%20%26%20Browser%20Integration",
-      "fetchedAt": "2026-12-28T06:29:48.174011+00:00"
+      "fetchedAt": "2026-12-29T04:53:38.789148+00:00"
     }
   ]
 }
