@@ -98,7 +98,72 @@ function PrepHub({ prep, setPrep }: { prep: Record<string, PrepItem>; setPrep: (
 
 export default function Home() {
   const [active, setActive] = useState<Tab>("dashboard"); const [mobileNav, setMobileNav] = useState(false); const [theme, setTheme] = useState<"light" | "dark">(() => readStorage(STORAGE.theme, "light")); const [jobs, setJobs] = useState<Job[]>(() => readStorage(STORAGE.jobs, defaultJobs)); const [applications, setApplications] = useState<Application[]>(() => readStorage(STORAGE.applications, [])); const [resume, setResume] = useState<ResumeData>(() => readStorage(STORAGE.resume, starterResume)); const [prep, setPrep] = useState<Record<string, PrepItem>>(() => readStorage(STORAGE.prep, {})); const [emailOpen, setEmailOpen] = useState(false); const [emailText, setEmailText] = useState(""); const importRef = useRef<HTMLInputElement>(null);
-  useEffect(() => { document.documentElement.classList.toggle("dark", theme === "dark"); localStorage.setItem(STORAGE.theme, JSON.stringify(theme)); }, [theme]); useEffect(() => { localStorage.setItem(STORAGE.jobs, JSON.stringify(jobs)); }, [jobs]); useEffect(() => { localStorage.setItem(STORAGE.applications, JSON.stringify(applications)); }, [applications]); useEffect(() => { localStorage.setItem(STORAGE.resume, JSON.stringify(resume)); }, [resume]); useEffect(() => { localStorage.setItem(STORAGE.prep, JSON.stringify(prep)); }, [prep]); useEffect(() => { fetch("./jobs.json").then((response) => response.ok ? response.json() as Promise<Job[]> : Promise.reject(new Error("jobs unavailable"))).then((remoteJobs) => { if (Array.isArray(remoteJobs) && remoteJobs.length) setJobs((local) => mergeJobs(local, remoteJobs)); }).catch(() => undefined); }, []);
+  useEffect(() => { document.documentElement.classList.toggle("dark", theme === "dark"); localStorage.setItem(STORAGE.theme, JSON.stringify(theme)); }, [theme]); useEffect(() => { localStorage.setItem(STORAGE.jobs, JSON.stringify(jobs)); }, [jobs]); useEffect(() => { localStorage.setItem(STORAGE.applications, JSON.stringify(applications)); }, [applications]); useEffect(() => { localStorage.setItem(STORAGE.resume, JSON.stringify(resume)); }, [resume]); useEffect(() => { localStorage.setItem(STORAGE.prep, JSON.stringify(prep)); }, [prep]);
+  useEffect(() => {
+    fetch("./jobs.json")
+      .then((response) => (response.ok ? response.json() : Promise.reject(new Error("jobs unavailable"))))
+      .then((payload: unknown) => {
+        const rawJobs = Array.isArray(payload)
+          ? payload
+          : payload && typeof payload === "object" && Array.isArray((payload as { jobs?: unknown[] }).jobs)
+            ? (payload as { jobs: Record<string, unknown>[] }).jobs
+            : [];
+
+        if (!rawJobs.length) return;
+
+        const normalized: Job[] = rawJobs.map((item, idx) => {
+          const j = item as Record<string, unknown>;
+          const title = String(j.title ?? j.role ?? "Software Engineer");
+          const stackArr = Array.isArray(j.tech)
+            ? j.tech.map(String)
+            : Array.isArray(j.stack)
+              ? j.stack.map(String)
+              : ["Java", "Spring Boot"];
+          const lowerStack = stackArr.join(" ").toLowerCase();
+          const rawSource = String(j.source ?? "Job Board");
+          const rawLoc = String(j.location ?? "India / Remote");
+
+          return {
+            id: String(j.id ?? `feed-${idx + 1}`),
+            title,
+            company: String(j.company ?? "Unknown Company"),
+            location: /remote/i.test(rawLoc)
+              ? "Remote"
+              : /hybrid/i.test(rawLoc)
+                ? "Hybrid"
+                : /hyderabad/i.test(rawLoc)
+                  ? "Hyderabad"
+                  : rawLoc,
+            role:
+              typeof j.role === "string" && roleFilters.includes(j.role)
+                ? j.role
+                : lowerStack.includes("angular")
+                  ? "Java Full-Stack + Angular"
+                  : lowerStack.includes("react")
+                    ? "Java Full-Stack + React"
+                    : "Backend Spring Boot",
+            source: /email/i.test(rawSource)
+              ? "Email Alert"
+              : /referral/i.test(rawSource)
+                ? "Referral"
+                : "Job Board",
+            status: (["Saved", "Applied", "In Progress", "Not Applied"].includes(String(j.status))
+              ? String(j.status)
+              : "Not Applied") as JobStatus,
+            matchScore: typeof j.matchScore === "number" ? j.matchScore : 85,
+            tech: stackArr,
+            datePosted: String(j.datePosted ?? (j.fetchedAt ? String(j.fetchedAt).slice(0, 10) : isoToday())),
+            experience: String(j.experience ?? "5+ years"),
+            salary: String(j.salary ?? j.ctc ?? "Market"),
+            link: String(j.link ?? j.applyUrl ?? j.linkedinUrl ?? "#"),
+            description: String(j.description ?? `${String(j.company ?? "")} — ${title}`.trim()),
+          };
+        });
+
+        setJobs((local) => mergeJobs(local, normalized));
+      })
+      .catch(() => undefined);
+  }, []);
   const exportBackup = () => { const payload = { version: 1, exportedAt: new Date().toISOString(), jobs, applications, resume, prep, theme }; const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" }); const url = URL.createObjectURL(blob); const anchor = document.createElement("a"); anchor.href = url; anchor.download = "garima-career-command-center-backup.json"; anchor.click(); URL.revokeObjectURL(url); toast.success("Backup exported"); };
   const importBackup = (event: ChangeEvent<HTMLInputElement>) => { const file = event.target.files?.[0]; if (!file) return; const reader = new FileReader(); reader.onload = () => { try { const payload = JSON.parse(String(reader.result)) as Partial<{ jobs: Job[]; applications: Application[]; resume: ResumeData; prep: Record<string, PrepItem>; theme: "light" | "dark" }>; if (payload.jobs) setJobs(payload.jobs); if (payload.applications) setApplications(payload.applications); if (payload.resume) setResume(payload.resume); if (payload.prep) setPrep(payload.prep); if (payload.theme) setTheme(payload.theme); toast.success("Backup restored"); } catch { toast.error("That backup file could not be read"); } }; reader.readAsText(file); event.target.value = ""; };
   const importEmail = () => { const text = emailText.trim(); if (!text) return toast.error("Paste an alert first"); const lines = text.split(/\n+/).map((line) => line.trim()).filter(Boolean); const title = lines.find((line) => /developer|engineer|architect|java|backend|full.?stack/i.test(line)) || "Java Full-Stack Developer"; const company = lines.find((line) => line !== title && /\b(pvt|ltd|systems|technologies|solutions|labs|corp|inc|company)\b/i.test(line)) || "Imported opportunity"; const location = lines.find((line) => /hyderabad|remote|hybrid|bangalore|bengaluru|pune|chennai|delhi/i.test(line)) || "Hybrid"; const tech = ["Java", "Spring Boot", ...(text.toLowerCase().includes("react") ? ["React"] : []), ...(text.toLowerCase().includes("angular") ? ["Angular"] : []), ...(text.toLowerCase().includes("kafka") ? ["Kafka"] : [])]; const newJob: Job = { id: `email-${Date.now()}`, title, company, location: /remote/i.test(location) ? "Remote" : /hybrid/i.test(location) ? "Hybrid" : location, role: text.toLowerCase().includes("angular") ? "Java Full-Stack + Angular" : text.toLowerCase().includes("backend") ? "Backend Spring Boot" : "Java Full-Stack + React", source: "Email Alert", status: "Not Applied", matchScore: 82, tech: [...new Set(tech)], datePosted: isoToday(), experience: "5+ years", salary: "To discuss", link: "", description: text.slice(0, 220) }; setJobs([newJob, ...jobs]); setEmailText(""); setEmailOpen(false); toast.success("Alert converted into a new opportunity"); };
