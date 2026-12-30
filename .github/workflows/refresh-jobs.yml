@@ -219,4 +219,107 @@ jobs:
                           "stack": extract_stack(title),
                           "preset": "fullstack-angular",
                           "applyUrl": apply_url,
-                          "linkedinUrl
+                          "linkedinUrl": linkedin_search(name, title),
+                          "fetchedAt": NOW,
+                      })
+                      matched += 1
+                  feed_status[f"Lever-{name}"] = {"status": "ok", "ms": ms, "attempts": attempts, "matched": matched}
+              except Exception as e:
+                  print(f"Lever-{name} skipped: {e}")
+                  feed_status[f"Lever-{name}"] = {"status": "error", "matched": 0}
+
+          # 4. Arbeitnow Remote Feed
+          try:
+              data, ms, attempts = http_json("https://www.arbeitnow.com/api/job-board-api")
+              matched = 0
+              for item in data.get("data", []):
+                  title = clean_role(item.get("title", ""))
+                  company = item.get("company_name", "")
+                  loc = item.get("location", "Remote")
+                  if not ROLE_RE.search(title):
+                      continue
+                  if not is_allowed_location(loc, bool(item.get("remote"))):
+                      continue
+                  apply_url = item.get("url") or linkedin_search(company, title)
+                  jobs.append({
+                      "id": make_id("arb", f"{company}|{title}|{apply_url}"),
+                      "type": "Product / GCC",
+                      "source": "Arbeitnow",
+                      "company": company,
+                      "role": title,
+                      "location": loc or "Remote",
+                      "ctc": "Market",
+                      "stack": extract_stack(title),
+                      "preset": "fullstack-angular",
+                      "applyUrl": apply_url,
+                      "linkedinUrl": linkedin_search(company, title),
+                      "fetchedAt": NOW,
+                  })
+                  matched += 1
+              feed_status["Arbeitnow"] = {"status": "ok", "ms": ms, "attempts": attempts, "matched": matched}
+          except Exception as e:
+              print(f"Arbeitnow skipped: {e}")
+              feed_status["Arbeitnow"] = {"status": "error", "matched": 0}
+
+          # Deduplicate & sort (Hyderabad + Email Alerts + stack priority)
+          seen = set()
+          unique = []
+          for j in jobs:
+              key = (str(j.get("company", "")).lower(), str(j.get("role", "")).lower())
+              if key in seen:
+                  continue
+              seen.add(key)
+              unique.append(j)
+
+          def stack_rank(j):
+              st = " ".join(j.get("stack") or []).lower()
+              role = str(j.get("role", "")).lower()
+              if "java" in st or "spring" in st or "java" in role:
+                  return 0
+              if "angular" in st or "full stack" in st or "full-stack" in role:
+                  return 1
+              return 2
+
+          def sort_key(j):
+              is_hyd = 0 if "hyderabad" in str(j.get("location", "")).lower() else 1
+              is_mail = 0 if j.get("type") == "Email Alert" else 1
+              return (is_hyd, is_mail, stack_rank(j), str(j.get("company", "")).lower())
+
+          unique.sort(key=sort_key)
+          total_before_cap = len(unique)
+          capped = unique[:MAX_JOBS]
+
+          out = {
+              "version": VERSION,
+              "updatedAt": NOW,
+              "count": len(capped),
+              "totalMatchedBeforeCap": total_before_cap,
+              "feedStatus": feed_status,
+              "jobs": capped,
+          }
+
+          os.makedirs("frontend/public", exist_ok=True)
+          with open("frontend/public/jobs.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, indent=2, ensure_ascii=False)
+              f.write("\n")
+
+          errors = [k for k, v in feed_status.items() if str(v.get("status", "")).startswith("error")]
+          print(f"Wrote frontend/public/jobs.json v{VERSION} with {len(capped)} items (matched: {total_before_cap})")
+          if errors:
+              print("WARNING - Failed feeds:", ", ".join(errors))
+          else:
+              print("All feeds healthy.")
+          EOF
+
+      - name: Commit updated jobs.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add frontend/public/jobs.json
+          if git diff --cached --quiet; then
+            echo "No changes to frontend/public/jobs.json"
+          else
+            git commit -m "chore: refresh jobs.json (v5.06)"
+            git pull --rebase --autostash origin main
+            git push origin main
+          fi
