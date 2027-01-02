@@ -1,7 +1,324 @@
 {
   "version": "5.06",
-  "updatedAt": "2026-12-29T14:36:11.419Z",
+  "updatedAt": "2027-01-02T05:53:51.845Z",
+  "count": 22,
   "jobs": [
+    {
+      "id": "email-00a582d964f5",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "TIMSCDR Jobs Board",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2027-01-02T02:44:25.000Z"
+    },
+    {
+      "id": "email-7b169e795b2c",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Summary of failures for Google Apps Script: Garima Job Hub Alert Sync",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2027-01-02T02:36:12.000Z"
+    },
+    {
+      "id": "email-83acc4f7b721",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, top price drops in Bangalore, selected for you!",
+      "location": "Bengaluru",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.agoda.com/account/profile.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2027-01-01T22:15:14.000Z"
+    },
+    {
+      "id": "email-77ee3fb9c868",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "You have 2 new invitations",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/mynetwork/?lipi=urn%3Ali%3Apage%3Aemail_email_notification_digest_01%3BN%2B8ftIhXRJOb%2F25Qa0v1Xg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1sCD6N2IImtIA1&trk=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null&trkEmail=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null-null-dnv486~myd1lxbd~vd-null-null&eid=dnv486-myd1lxbd-vd&otpToken=NTE5Njk2Y2ZjMDE0NDNlNWYwMmNlZmE5OWZkZTRmYWIwZmRjMjVkNmNhMzMxZjNiZDI5YmJhNjM4ZGU2NDliZGU2OTE1ODVjOGEyYTY4Y2JlZjdhNDRmYzJhYmI2YTEzNjNjMDc1ZTA0ODdlYmYxZTQzMTI0ODY3MDg0NDhjODU2YzM4N2NhMjEwZDUzYSwyLDE%3D",
+      "linkedinUrl": "https://www.linkedin.com/comm/mynetwork/?lipi=urn%3Ali%3Apage%3Aemail_email_notification_digest_01%3BN%2B8ftIhXRJOb%2F25Qa0v1Xg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1sCD6N2IImtIA1&trk=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null&trkEmail=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null-null-dnv486~myd1lxbd~vd-null-null&eid=dnv486-myd1lxbd-vd&otpToken=NTE5Njk2Y2ZjMDE0NDNlNWYwMmNlZmE5OWZkZTRmYWIwZmRjMjVkNmNhMzMxZjNiZDI5YmJhNjM4ZGU2NDliZGU2OTE1ODVjOGEyYTY4Y2JlZjdhNDRmYzJhYmI2YTEzNjNjMDc1ZTA0ODdlYmYxZTQzMTI0ODY3MDg0NDhjODU2YzM4N2NhMjEwZDUzYSwyLDE%3D",
+      "receivedAt": "2027-01-01T13:42:56.000Z"
+    },
+    {
+      "id": "email-8763984bd0e2",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "THAT'S A WRAP!",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://c.webengage.com/lw/g1.jpg?p=eyJsYyI6In4xMzQxMDVhNjAiLCJsIjoiYjAwZjAxZmI5MTcyNWFlZjE3NjlmZTY3OTk5Y2FmZTJmZjAyNzYyNSIsImMiOiJnYXJpbWFzaW5naDY1MEBnbWFpbC5jb20iLCJlbSI6ImdhcmltYXNpbmdoNjUwQGdtYWlsLmNvbSIsImUiOiIxNmtsN3FoIiwidiI6IjIxbm44bjQiLCJzIjoiMTVhMzk3MzVhMWQwZ2ViXzBhMjgzNjc3LTJkMTYtNGFkZi1hYTMwLTFjMjRhYjg4OWU0MjoxNzk4NzMxODg5MTQyIiwiZXZlbnQiOiJlbWFpbF9jbGljayIsImN0YSI6IjI0YmJhOWVhIiwidG9VUkwiOiJodHRwczovL3d3dy5zY2FsZXIuY29tLz91dG1fbWVkaXVtPWVtYWlsJnV0bV9zb3VyY2U9bWlkZnVubmVsJnV0bV9jYW1wYWlnbj1zY2FsZXJfYWNhZGVteV8xNmtsN3FoX2RlYy0yNi1iMi13NF9pbmRpYV9hY3RpdmVfeCZ1dG1fY29udGVudD0mdW5pZmllZF9hdXRoPXYzIn0%3D",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-31T15:49:14.000Z"
+    },
+    {
+      "id": "email-45e1b4ae5cbf",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Pooja Gaud and Priya Bhuyan are hiring",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "AWS",
+        "Kafka"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/search/results/people/?origin=FACETED_SEARCH&network=%5B%22F%22%5D&activelyHiringForJobTitles=%5B%22-100%22%5D&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BZAbqU1SdTcq%2FC3gm46IYbA%3D%3D&midToken=AQG67raFAo3mZg&midSig=05YVK-ifgJscA1&trk=eml-email_career_insights_01-open~to~hiring~trend~in~your~network-0-hero~link&trkEmail=eml-email_career_insights_01-open~to~hiring~trend~in~your~network-0-hero~link-null-dnv486~mybjk6pk~5w-null-null&eid=dnv486-mybjk6pk-5w&otpToken=NjA3YTY1MmI3NDc2YTYwOTNiZDUyMzEzYjg0Y2U3YmE0NzBkZDNiNDk5MzM5Y2U0YWNjNzE5Njk1YTk4NWMwNTJlNjM4YmUyNjZhNzcyNWNiZTFjZWQxYTg4MmU1NzE4OGMzNTY5Y2Y2MWI4YmFjMmExMGRmMGZmNTczMDk3MmY1OWFjNzgzOTQ5OTc4NCwyLDE%3D",
+      "linkedinUrl": "https://www.linkedin.com/comm/search/results/people/?origin=FACETED_SEARCH&network=%5B%22F%22%5D&activelyHiringForJobTitles=%5B%22-100%22%5D&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BZAbqU1SdTcq%2FC3gm46IYbA%3D%3D&midToken=AQG67raFAo3mZg&midSig=05YVK-ifgJscA1&trk=eml-email_career_insights_01-open~to~hiring~trend~in~your~network-0-hero~link&trkEmail=eml-email_career_insights_01-open~to~hiring~trend~in~your~network-0-hero~link-null-dnv486~mybjk6pk~5w-null-null&eid=dnv486-mybjk6pk-5w&otpToken=NjA3YTY1MmI3NDc2YTYwOTNiZDUyMzEzYjg0Y2U3YmE0NzBkZDNiNDk5MzM5Y2U0YWNjNzE5Njk1YTk4NWMwNTJlNjM4YmUyNjZhNzcyNWNiZTFjZWQxYTg4MmU1NzE4OGMzNTY5Y2Y2MWI4YmFjMmExMGRmMGZmNTczMDk3MmY1OWFjNzgzOTQ5OTc4NCwyLDE%3D",
+      "receivedAt": "2026-12-31T12:29:53.000Z"
+    },
+    {
+      "id": "email-23163fecff15",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "Dodge Construction Network",
+      "role": "Senior Full-Stack Software Engineer -",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-31T05:31:29.000Z"
+    },
+    {
+      "id": "email-49918730472c",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Apexon is hiring for Java Full Stack Developer (Angular)",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/help/linkedin/answer/4788?lang=en&lipi=urn%3Ali%3Apage%3Aemail_email_freemium_nba_recommendation_01%3B4bY5UMnjSU6f12f1UrntKg%3D%3D&midToken=AQG67raFAo3mZg&midSig=02iq7JPwAErIA1&trk=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer&trkEmail=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer-null-dnv486~myb12wnx~z7-null-null&eid=dnv486-myb12wnx-z7",
+      "linkedinUrl": "https://www.linkedin.com/help/linkedin/answer/4788?lang=en&lipi=urn%3Ali%3Apage%3Aemail_email_freemium_nba_recommendation_01%3B4bY5UMnjSU6f12f1UrntKg%3D%3D&midToken=AQG67raFAo3mZg&midSig=02iq7JPwAErIA1&trk=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer&trkEmail=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer-null-dnv486~myb12wnx~z7-null-null&eid=dnv486-myb12wnx-z7",
+      "receivedAt": "2026-12-31T03:52:33.000Z"
+    },
+    {
+      "id": "email-7c748a869559",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, top price drops in Nha Trang, selected for you!",
+      "location": "Bengaluru",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.agoda.com/account/profile.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-31T03:09:00.000Z"
+    },
+    {
+      "id": "email-7edfbf5be3ac",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, price has dropped",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.agoda.com/account/profile.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-30T14:51:21.000Z"
+    },
+    {
+      "id": "email-c5ccdda6de5c",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Your Dedicated Banking Support Is Just a Call Away",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-30T10:50:55.000Z"
+    },
+    {
+      "id": "email-29ec037dfe6b",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "Goseeko you may know",
+      "role": "? Someone at",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "SQL"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/mynetwork/send-invite/nyshalewis/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BevQx%2Fxq%2FTQaBDBPWZZIM4Q%3D%3D&midSig=2fcbDuNWklqIA1&midToken=AQG67raFAo3mZg&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A53639295-null-dnv486%7Emy9zu0kf%7Ex4-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A53639295&_sig=0WH6UkIr4lqIA1",
+      "linkedinUrl": "https://www.linkedin.com/comm/mynetwork/send-invite/nyshalewis/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BevQx%2Fxq%2FTQaBDBPWZZIM4Q%3D%3D&midSig=2fcbDuNWklqIA1&midToken=AQG67raFAo3mZg&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A53639295-null-dnv486%7Emy9zu0kf%7Ex4-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A53639295&_sig=0WH6UkIr4lqIA1",
+      "receivedAt": "2026-12-30T10:29:53.000Z"
+    },
+    {
+      "id": "email-cc9a712b4f61",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Java Full-Stack Opportunity",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-30T05:55:38.000Z"
+    },
+    {
+      "id": "email-00fa182ac00b",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "I want to connect",
+      "location": "Hyderabad",
+      "ctc": "Alert",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/search/results/people/?facetNetwork=%5B%22F%22%5D&facetConnectionOf=%5B%22ADoAAE3WEjkB8NnyDRUD_qQlUyyp2VhhDRfcHSQ%22%5D&origin=SHARED_CONNECTIONS_CANNED_SEARCH&lipi=urn%3Ali%3Apage%3Aemail_email_m2m_invite_single_01%3BXTY%2By3cFTCuAX6ljD2ziIw%3D%3D&midToken=AQG67raFAo3mZg&midSig=28Cdjv12yJqcA1&trk=eml-email_m2m_invite_single_01-connections~in~common~text-0-view~connections&trkEmail=eml-email_m2m_invite_single_01-connections~in~common~text-0-view~connections-null-dnv486~my9mz23y~rh-null-null&eid=dnv486-my9mz23y-rh&otpToken=OWUxNTM5NGZhYWVhYzg1MWQyZjBkNzQ4ODNlMzVlOWEwMjNhZmQ4NjllZmNmMzRiMjFhNmI2NzkwZWI1ZTQ4NmJmZjI2MzVjNzZmMmUyNWFhYzBlMWMwNmU4M2QxZDVhYjRmZWZjZThmMmNiMTY3OTg4N2UyNjcxMjk0NDZjZTljMzA3ZTZhMGI0NGU4MSwyLDE%3D",
+      "linkedinUrl": "https://www.linkedin.com/comm/search/results/people/?facetNetwork=%5B%22F%22%5D&facetConnectionOf=%5B%22ADoAAE3WEjkB8NnyDRUD_qQlUyyp2VhhDRfcHSQ%22%5D&origin=SHARED_CONNECTIONS_CANNED_SEARCH&lipi=urn%3Ali%3Apage%3Aemail_email_m2m_invite_single_01%3BXTY%2By3cFTCuAX6ljD2ziIw%3D%3D&midToken=AQG67raFAo3mZg&midSig=28Cdjv12yJqcA1&trk=eml-email_m2m_invite_single_01-connections~in~common~text-0-view~connections&trkEmail=eml-email_m2m_invite_single_01-connections~in~common~text-0-view~connections-null-dnv486~my9mz23y~rh-null-null&eid=dnv486-my9mz23y-rh&otpToken=OWUxNTM5NGZhYWVhYzg1MWQyZjBkNzQ4ODNlMzVlOWEwMjNhZmQ4NjllZmNmMzRiMjFhNmI2NzkwZWI1ZTQ4NmJmZjI2MzVjNzZmMmUyNWFhYzBlMWMwNmU4M2QxZDVhYjRmZWZjZThmMmNiMTY3OTg4N2UyNjcxMjk0NDZjZTljMzA3ZTZhMGI0NGU4MSwyLDE%3D",
+      "receivedAt": "2026-12-30T04:29:55.000Z"
+    },
+    {
+      "id": "email-be2cf6caadff",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, your profile is getting hits",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://t1.em.linkedin.com/r/?id=h9ab05e17-ae9f-4452-b09b-1251a37e0010,cf2c2e,1244b4e&e=bWNpZD03MjQwMTEyNzMzMTk3NTk0NjI2JnRyaz1lbWwtbWt0Zy1wcmVtLWFjcS13aW5iYWNrLWNhcmVlci13dm1wJnNyYz1lLWVtbA&s=99dK3BLKGnSIXdHCNYrbZ-I2op9SdlyWp_S7GLZlKcY",
+      "linkedinUrl": "https://t1.em.linkedin.com/r/?id=h9ab05e17-ae9f-4452-b09b-1251a37e0010,cf2c2e,1244b4e&e=bWNpZD03MjQwMTEyNzMzMTk3NTk0NjI2JnRyaz1lbWwtbWt0Zy1wcmVtLWFjcS13aW5iYWNrLWNhcmVlci13dm1wJnNyYz1lLWVtbA&s=99dK3BLKGnSIXdHCNYrbZ-I2op9SdlyWp_S7GLZlKcY",
+      "receivedAt": "2026-12-30T01:06:47.000Z"
+    },
+    {
+      "id": "email-936f40d72340",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Funds / Securities Balance",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/company/bseindia",
+      "linkedinUrl": "https://www.linkedin.com/company/bseindia",
+      "receivedAt": "2026-12-29T19:44:14.000Z"
+    },
+    {
+      "id": "email-58f3fbbcaea6",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Senior Software Engineer: CGI and GHX are hiring",
+      "location": "Hyderabad",
+      "ctc": "Alert",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/jobs/search/?keywords=Senior+Software+Engineer&geoId=102713980&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BSwUQMfxGQc%2BQUyvc9dPqRg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1_M4Q974rJpcA1&trk=eml-email_career_insights_01-main~module~text-0-view~job~openings~text&trkEmail=eml-email_career_insights_01-main~module~text-0-view~job~openings~text-null-dnv486~my8oohn0~5c-null-null&eid=dnv486-my8oohn0-5c&otpToken=NjI1MzUwNjZhZTRhNjU2ZGI0MjY0NjhkYzc0NmM4MmQwODQ4MjJhOGQwYWIwY2Q3MjE2MTdkOTVjYWNkZjk0NGNhMjg0MWUxMjIxZjU3OWQ5ZmQ1OGQ3NmRjOTk3N2Q1MGM1YzFkMzY4MDY5NjcwYTA4MDhiMzNmM2M3ZGExYTBhYjhlYzMxYmU4ZGFhZCwyLDE%3D",
+      "linkedinUrl": "https://www.linkedin.com/comm/jobs/search/?keywords=Senior+Software+Engineer&geoId=102713980&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BSwUQMfxGQc%2BQUyvc9dPqRg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1_M4Q974rJpcA1&trk=eml-email_career_insights_01-main~module~text-0-view~job~openings~text&trkEmail=eml-email_career_insights_01-main~module~text-0-view~job~openings~text-null-dnv486~my8oohn0~5c-null-null&eid=dnv486-my8oohn0-5c&otpToken=NjI1MzUwNjZhZTRhNjU2ZGI0MjY0NjhkYzc0NmM4MmQwODQ4MjJhOGQwYWIwY2Q3MjE2MTdkOTVjYWNkZjk0NGNhMjg0MWUxMjIxZjU3OWQ5ZmQ1OGQ3NmRjOTk3N2Q1MGM1YzFkMzY4MDY5NjcwYTA4MDhiMzNmM2M3ZGExYTBhYjhlYzMxYmU4ZGFhZCwyLDE%3D",
+      "receivedAt": "2026-12-29T12:29:54.000Z"
+    },
+    {
+      "id": "email-d07d309ae073",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, top price drops in Goa, selected for you!",
+      "location": "Bengaluru",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.agoda.com/account/profile.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-29T05:43:22.000Z"
+    },
     {
       "id": "mail-6iekNWJ5Fi",
       "type": "Email Alert",
