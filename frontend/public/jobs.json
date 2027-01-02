@@ -1,64 +1,64 @@
 {
   "version": "5.06",
-  "updatedAt": "2027-01-02T03:31:45.345152+00:00",
-  "count": 49,
-  "totalMatchedBeforeCap": 49,
+  "updatedAt": "2027-01-02T05:54:00.833876+00:00",
+  "count": 66,
+  "totalMatchedBeforeCap": 66,
   "feedStatus": {
     "EmailAlerts": {
       "status": "ok",
-      "matched": 4
+      "matched": 21
     },
     "Greenhouse-Zscaler": {
       "status": "ok",
-      "ms": 148,
+      "ms": 214,
       "attempts": 1,
       "matched": 10
     },
     "Greenhouse-Razorpay": {
       "status": "ok",
-      "ms": 77,
+      "ms": 119,
       "attempts": 1,
       "matched": 0
     },
     "Greenhouse-InMobi": {
       "status": "ok",
-      "ms": 83,
+      "ms": 147,
       "attempts": 1,
       "matched": 2
     },
     "Greenhouse-Zenoti": {
       "status": "ok",
-      "ms": 73,
+      "ms": 80,
       "attempts": 1,
       "matched": 3
     },
     "Greenhouse-Tide": {
       "status": "ok",
-      "ms": 76,
+      "ms": 106,
       "attempts": 1,
       "matched": 2
     },
     "Greenhouse-Cloudflare": {
       "status": "ok",
-      "ms": 85,
+      "ms": 147,
       "attempts": 1,
       "matched": 0
     },
     "Greenhouse-GitLab": {
       "status": "ok",
-      "ms": 81,
+      "ms": 118,
       "attempts": 1,
       "matched": 5
     },
     "Greenhouse-Stripe": {
       "status": "ok",
-      "ms": 95,
+      "ms": 131,
       "attempts": 1,
       "matched": 5
     },
     "Greenhouse-Databricks": {
       "status": "ok",
-      "ms": 96,
+      "ms": 153,
       "attempts": 1,
       "matched": 10
     },
@@ -68,42 +68,58 @@
     },
     "Greenhouse-Payoneer": {
       "status": "ok",
-      "ms": 94,
+      "ms": 138,
       "attempts": 1,
       "matched": 4
     },
     "Greenhouse-Cognite": {
       "status": "ok",
-      "ms": 79,
+      "ms": 99,
       "attempts": 1,
       "matched": 3
     },
     "Greenhouse-Couchbase": {
       "status": "ok",
-      "ms": 79,
+      "ms": 81,
       "attempts": 1,
       "matched": 3
     },
     "Greenhouse-Jumio": {
       "status": "ok",
-      "ms": 78,
+      "ms": 180,
       "attempts": 1,
       "matched": 0
     },
     "Lever-Palantir": {
       "status": "ok",
-      "ms": 3720,
+      "ms": 759,
       "attempts": 1,
       "matched": 0
     },
     "Arbeitnow": {
       "status": "ok",
-      "ms": 177,
+      "ms": 275,
       "attempts": 1,
       "matched": 0
     }
   },
   "jobs": [
+    {
+      "id": "email-58f3fbbcaea6",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Senior Software Engineer: CGI and GHX are hiring",
+      "location": "Hyderabad",
+      "ctc": "Alert",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/jobs/search/?keywords=Senior+Software+Engineer&geoId=102713980&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BSwUQMfxGQc%2BQUyvc9dPqRg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1_M4Q974rJpcA1&trk=eml-email_career_insights_01-main~module~text-0-view~job~openings~text&trkEmail=eml-email_career_insights_01-main~module~text-0-view~job~openings~text-null-dnv486~my8oohn0~5c-null-null&eid=dnv486-my8oohn0-5c&otpToken=NjI1MzUwNjZhZTRhNjU2ZGI0MjY0NjhkYzc0NmM4MmQwODQ4MjJhOGQwYWIwY2Q3MjE2MTdkOTVjYWNkZjk0NGNhMjg0MWUxMjIxZjU3OWQ5ZmQ1OGQ3NmRjOTk3N2Q1MGM1YzFkMzY4MDY5NjcwYTA4MDhiMzNmM2M3ZGExYTBhYjhlYzMxYmU4ZGFhZCwyLDE%3D",
+      "linkedinUrl": "https://www.linkedin.com/comm/jobs/search/?keywords=Senior+Software+Engineer&geoId=102713980&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BSwUQMfxGQc%2BQUyvc9dPqRg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1_M4Q974rJpcA1&trk=eml-email_career_insights_01-main~module~text-0-view~job~openings~text&trkEmail=eml-email_career_insights_01-main~module~text-0-view~job~openings~text-null-dnv486~my8oohn0~5c-null-null&eid=dnv486-my8oohn0-5c&otpToken=NjI1MzUwNjZhZTRhNjU2ZGI0MjY0NjhkYzc0NmM4MmQwODQ4MjJhOGQwYWIwY2Q3MjE2MTdkOTVjYWNkZjk0NGNhMjg0MWUxMjIxZjU3OWQ5ZmQ1OGQ3NmRjOTk3N2Q1MGM1YzFkMzY4MDY5NjcwYTA4MDhiMzNmM2M3ZGExYTBhYjhlYzMxYmU4ZGFhZCwyLDE%3D",
+      "receivedAt": "2026-12-29T12:29:54.000Z"
+    },
     {
       "id": "gh-2b56c1d69d",
       "type": "Product / GCC",
@@ -118,7 +134,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20-%20Java/Go%20%2B%20Distributed%20Systems",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-ba170db2cb",
@@ -134,7 +150,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/7825552003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Lead%20Engineer%20-%20Full%20Stack%20%28AI%29",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-15d4f837f5",
@@ -150,7 +166,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004504003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Software%20Engineer%20-%20.NET%20%2B%20AI",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-bdf04830e6",
@@ -166,7 +182,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zenoti/jobs/8004516003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zenoti%20Senior%20Software%20Engineer%20-%20Python%2C%20Data%20Engineering%2C%20AI",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "mail-WyqQpN-VrL",
@@ -187,6 +203,24 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognizant%20Pratik%20invites%20you%20to%20complete%3A%20Cognizant%20-%20Java%20Full%20Stack%20Developer%20and%20Angular%20-%20Interview%20for%20Pune%20%26%20Chennai%20Location"
     },
     {
+      "id": "email-23163fecff15",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "Dodge Construction Network",
+      "role": "Senior Full-Stack Software Engineer -",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-31T05:31:29.000Z"
+    },
+    {
       "id": "mail-XG7EQPyLEm",
       "type": "Email Alert",
       "source": "Garima Alert",
@@ -204,6 +238,23 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Garima%20Garima-Senior%20software%20developer"
     },
     {
+      "id": "email-29ec037dfe6b",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "Goseeko you may know",
+      "role": "? Someone at",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "SQL"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/mynetwork/send-invite/nyshalewis/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BevQx%2Fxq%2FTQaBDBPWZZIM4Q%3D%3D&midSig=2fcbDuNWklqIA1&midToken=AQG67raFAo3mZg&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A53639295-null-dnv486%7Emy9zu0kf%7Ex4-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A53639295&_sig=0WH6UkIr4lqIA1",
+      "linkedinUrl": "https://www.linkedin.com/comm/mynetwork/send-invite/nyshalewis/?lipi=urn%3Ali%3Apage%3Aemail_email_pymk_02%3BevQx%2Fxq%2FTQaBDBPWZZIM4Q%3D%3D&midSig=2fcbDuNWklqIA1&midToken=AQG67raFAo3mZg&trkEmail=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A53639295-null-dnv486%7Emy9zu0kf%7Ex4-null-null&trk=eml-email_pymk_02-pymkCard-0-pymk_cta%3A+urn%3Ali%3Amember%3A53639295&_sig=0WH6UkIr4lqIA1",
+      "receivedAt": "2026-12-30T10:29:53.000Z"
+    },
+    {
       "id": "mail-tyVJJBHYer",
       "type": "Email Alert",
       "source": "LinkedIn Alert",
@@ -219,6 +270,255 @@
       "applyUrl": "https://www.linkedin.com/help/linkedin/answer/4788?lang=en&lipi=urn%3Ali%3Apage%3Aemail_email_freemium_nba_recommendation_01%3B8ZEcS3pnR361mbvaJHYWXw%3D%3D&midToken=AQG67raFAo3mZg&midSig=2uzIh5mwfEoIA1&trk=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer&trkEmail=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer-null-dnv486~my86767e~z0-null-null&eid=dnv486-my86767e-z0",
       "fetchedAt": "2026-12-29T03:52:33.000Z",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=LinkedIn%20Apexon%20is%20hiring%20for%20Java%20Full%20Stack%20Developer%20%28Angular%29"
+    },
+    {
+      "id": "email-00a582d964f5",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "TIMSCDR Jobs Board",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2027-01-02T02:44:25.000Z"
+    },
+    {
+      "id": "email-7b169e795b2c",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Summary of failures for Google Apps Script: Garima Job Hub Alert Sync",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2027-01-02T02:36:12.000Z"
+    },
+    {
+      "id": "email-83acc4f7b721",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, top price drops in Bangalore, selected for you!",
+      "location": "Bengaluru",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.agoda.com/account/profile.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2027-01-01T22:15:14.000Z"
+    },
+    {
+      "id": "email-77ee3fb9c868",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "You have 2 new invitations",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/mynetwork/?lipi=urn%3Ali%3Apage%3Aemail_email_notification_digest_01%3BN%2B8ftIhXRJOb%2F25Qa0v1Xg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1sCD6N2IImtIA1&trk=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null&trkEmail=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null-null-dnv486~myd1lxbd~vd-null-null&eid=dnv486-myd1lxbd-vd&otpToken=NTE5Njk2Y2ZjMDE0NDNlNWYwMmNlZmE5OWZkZTRmYWIwZmRjMjVkNmNhMzMxZjNiZDI5YmJhNjM4ZGU2NDliZGU2OTE1ODVjOGEyYTY4Y2JlZjdhNDRmYzJhYmI2YTEzNjNjMDc1ZTA0ODdlYmYxZTQzMTI0ODY3MDg0NDhjODU2YzM4N2NhMjEwZDUzYSwyLDE%3D",
+      "linkedinUrl": "https://www.linkedin.com/comm/mynetwork/?lipi=urn%3Ali%3Apage%3Aemail_email_notification_digest_01%3BN%2B8ftIhXRJOb%2F25Qa0v1Xg%3D%3D&midToken=AQG67raFAo3mZg&midSig=1sCD6N2IImtIA1&trk=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null&trkEmail=eml-email_notification_digest_01-notification_card_MY_NETWORK-0-null-null-dnv486~myd1lxbd~vd-null-null&eid=dnv486-myd1lxbd-vd&otpToken=NTE5Njk2Y2ZjMDE0NDNlNWYwMmNlZmE5OWZkZTRmYWIwZmRjMjVkNmNhMzMxZjNiZDI5YmJhNjM4ZGU2NDliZGU2OTE1ODVjOGEyYTY4Y2JlZjdhNDRmYzJhYmI2YTEzNjNjMDc1ZTA0ODdlYmYxZTQzMTI0ODY3MDg0NDhjODU2YzM4N2NhMjEwZDUzYSwyLDE%3D",
+      "receivedAt": "2027-01-01T13:42:56.000Z"
+    },
+    {
+      "id": "email-8763984bd0e2",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "THAT'S A WRAP!",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://c.webengage.com/lw/g1.jpg?p=eyJsYyI6In4xMzQxMDVhNjAiLCJsIjoiYjAwZjAxZmI5MTcyNWFlZjE3NjlmZTY3OTk5Y2FmZTJmZjAyNzYyNSIsImMiOiJnYXJpbWFzaW5naDY1MEBnbWFpbC5jb20iLCJlbSI6ImdhcmltYXNpbmdoNjUwQGdtYWlsLmNvbSIsImUiOiIxNmtsN3FoIiwidiI6IjIxbm44bjQiLCJzIjoiMTVhMzk3MzVhMWQwZ2ViXzBhMjgzNjc3LTJkMTYtNGFkZi1hYTMwLTFjMjRhYjg4OWU0MjoxNzk4NzMxODg5MTQyIiwiZXZlbnQiOiJlbWFpbF9jbGljayIsImN0YSI6IjI0YmJhOWVhIiwidG9VUkwiOiJodHRwczovL3d3dy5zY2FsZXIuY29tLz91dG1fbWVkaXVtPWVtYWlsJnV0bV9zb3VyY2U9bWlkZnVubmVsJnV0bV9jYW1wYWlnbj1zY2FsZXJfYWNhZGVteV8xNmtsN3FoX2RlYy0yNi1iMi13NF9pbmRpYV9hY3RpdmVfeCZ1dG1fY29udGVudD0mdW5pZmllZF9hdXRoPXYzIn0%3D",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-31T15:49:14.000Z"
+    },
+    {
+      "id": "email-45e1b4ae5cbf",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Pooja Gaud and Priya Bhuyan are hiring",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "AWS",
+        "Kafka"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/comm/search/results/people/?origin=FACETED_SEARCH&network=%5B%22F%22%5D&activelyHiringForJobTitles=%5B%22-100%22%5D&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BZAbqU1SdTcq%2FC3gm46IYbA%3D%3D&midToken=AQG67raFAo3mZg&midSig=05YVK-ifgJscA1&trk=eml-email_career_insights_01-open~to~hiring~trend~in~your~network-0-hero~link&trkEmail=eml-email_career_insights_01-open~to~hiring~trend~in~your~network-0-hero~link-null-dnv486~mybjk6pk~5w-null-null&eid=dnv486-mybjk6pk-5w&otpToken=NjA3YTY1MmI3NDc2YTYwOTNiZDUyMzEzYjg0Y2U3YmE0NzBkZDNiNDk5MzM5Y2U0YWNjNzE5Njk1YTk4NWMwNTJlNjM4YmUyNjZhNzcyNWNiZTFjZWQxYTg4MmU1NzE4OGMzNTY5Y2Y2MWI4YmFjMmExMGRmMGZmNTczMDk3MmY1OWFjNzgzOTQ5OTc4NCwyLDE%3D",
+      "linkedinUrl": "https://www.linkedin.com/comm/search/results/people/?origin=FACETED_SEARCH&network=%5B%22F%22%5D&activelyHiringForJobTitles=%5B%22-100%22%5D&lipi=urn%3Ali%3Apage%3Aemail_email_career_insights_01%3BZAbqU1SdTcq%2FC3gm46IYbA%3D%3D&midToken=AQG67raFAo3mZg&midSig=05YVK-ifgJscA1&trk=eml-email_career_insights_01-open~to~hiring~trend~in~your~network-0-hero~link&trkEmail=eml-email_career_insights_01-open~to~hiring~trend~in~your~network-0-hero~link-null-dnv486~mybjk6pk~5w-null-null&eid=dnv486-mybjk6pk-5w&otpToken=NjA3YTY1MmI3NDc2YTYwOTNiZDUyMzEzYjg0Y2U3YmE0NzBkZDNiNDk5MzM5Y2U0YWNjNzE5Njk1YTk4NWMwNTJlNjM4YmUyNjZhNzcyNWNiZTFjZWQxYTg4MmU1NzE4OGMzNTY5Y2Y2MWI4YmFjMmExMGRmMGZmNTczMDk3MmY1OWFjNzgzOTQ5OTc4NCwyLDE%3D",
+      "receivedAt": "2026-12-31T12:29:53.000Z"
+    },
+    {
+      "id": "email-49918730472c",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Apexon is hiring for Java Full Stack Developer (Angular)",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/help/linkedin/answer/4788?lang=en&lipi=urn%3Ali%3Apage%3Aemail_email_freemium_nba_recommendation_01%3B4bY5UMnjSU6f12f1UrntKg%3D%3D&midToken=AQG67raFAo3mZg&midSig=02iq7JPwAErIA1&trk=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer&trkEmail=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer-null-dnv486~myb12wnx~z7-null-null&eid=dnv486-myb12wnx-z7",
+      "linkedinUrl": "https://www.linkedin.com/help/linkedin/answer/4788?lang=en&lipi=urn%3Ali%3Apage%3Aemail_email_freemium_nba_recommendation_01%3B4bY5UMnjSU6f12f1UrntKg%3D%3D&midToken=AQG67raFAo3mZg&midSig=02iq7JPwAErIA1&trk=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer&trkEmail=eml-email_freemium_nba_recommendation_01-SecurityHelp-0-textfooterglimmer-null-dnv486~myb12wnx~z7-null-null&eid=dnv486-myb12wnx-z7",
+      "receivedAt": "2026-12-31T03:52:33.000Z"
+    },
+    {
+      "id": "email-7c748a869559",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, top price drops in Nha Trang, selected for you!",
+      "location": "Bengaluru",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.agoda.com/account/profile.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-31T03:09:00.000Z"
+    },
+    {
+      "id": "email-7edfbf5be3ac",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, price has dropped",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.agoda.com/account/profile.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-30T14:51:21.000Z"
+    },
+    {
+      "id": "email-c5ccdda6de5c",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Your Dedicated Banking Support Is Just a Call Away",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-30T10:50:55.000Z"
+    },
+    {
+      "id": "email-cc9a712b4f61",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Java Full-Stack Opportunity",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/jobs/",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-30T05:55:38.000Z"
+    },
+    {
+      "id": "email-be2cf6caadff",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, your profile is getting hits",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://t1.em.linkedin.com/r/?id=h9ab05e17-ae9f-4452-b09b-1251a37e0010,cf2c2e,1244b4e&e=bWNpZD03MjQwMTEyNzMzMTk3NTk0NjI2JnRyaz1lbWwtbWt0Zy1wcmVtLWFjcS13aW5iYWNrLWNhcmVlci13dm1wJnNyYz1lLWVtbA&s=99dK3BLKGnSIXdHCNYrbZ-I2op9SdlyWp_S7GLZlKcY",
+      "linkedinUrl": "https://t1.em.linkedin.com/r/?id=h9ab05e17-ae9f-4452-b09b-1251a37e0010,cf2c2e,1244b4e&e=bWNpZD03MjQwMTEyNzMzMTk3NTk0NjI2JnRyaz1lbWwtbWt0Zy1wcmVtLWFjcS13aW5iYWNrLWNhcmVlci13dm1wJnNyYz1lLWVtbA&s=99dK3BLKGnSIXdHCNYrbZ-I2op9SdlyWp_S7GLZlKcY",
+      "receivedAt": "2026-12-30T01:06:47.000Z"
+    },
+    {
+      "id": "email-936f40d72340",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Funds / Securities Balance",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.linkedin.com/company/bseindia",
+      "linkedinUrl": "https://www.linkedin.com/company/bseindia",
+      "receivedAt": "2026-12-29T19:44:14.000Z"
+    },
+    {
+      "id": "email-d07d309ae073",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "LinkedIn Alert",
+      "role": "Garima, top price drops in Goa, selected for you!",
+      "location": "Bengaluru",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.agoda.com/account/profile.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2026-12-29T05:43:22.000Z"
     },
     {
       "id": "mail-6iekNWJ5Fi",
@@ -251,7 +551,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20-%20Java/%20Agentic%20AI/%20Big%20Data",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-06743bba5c",
@@ -267,7 +567,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5049010101",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Engineer%20-%20Fullstack",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-2e4045bb3b",
@@ -283,7 +583,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5059714101",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Principal%20Software%20Engineer-%20Platform",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-c7bbce26b0",
@@ -299,7 +599,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.eu.greenhouse.io/cognite/jobs/5059712101",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Cognite%20Senior%20Software%20Engineer",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-b35a84249d",
@@ -315,7 +615,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4738379006",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Full%20Stack%20Web%20Developer",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-b68f4bc5f5",
@@ -331,7 +631,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4729241006",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Sr%20Software%20Engineer",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-afe7f48167",
@@ -347,7 +647,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4733833006",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Couchbase%20Sr%20Software%20Engineer%20II",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-4e60062823",
@@ -363,7 +663,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Engineering%20Manager%20-%20Backend",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-41d0c19813",
@@ -379,7 +679,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20-%20Backend",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-5361d95a7c",
@@ -395,7 +695,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer%20%28Backend%29",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-8aced56269",
@@ -411,7 +711,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Senior%20Staff%20Software%20Engineer-%20Networking",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-ac66ead228",
@@ -427,7 +727,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr%20Software%20Engineer%20-%20Agentic%20Applications%20%28Full%20Stack%29",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-256d59bfca",
@@ -443,7 +743,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Sr.Staff%20Software%20Engineer-%20Network%20Platform",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-7a27f8c113",
@@ -459,7 +759,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer-%20Databricks%20AI",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-411e826b4e",
@@ -475,7 +775,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer%20-%20Ingestion",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-4c1744af7c",
@@ -491,7 +791,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Staff%20Software%20Engineer-%20Networking",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-db927fbebc",
@@ -507,7 +807,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Databricks%20Workday%20Integration%20Developer",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-d06505dae1",
@@ -523,7 +823,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Enterprise%20Applications%20Developer%2C%20Enterprise%20AI",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-e67c58365c",
@@ -539,7 +839,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8916232002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Software%20Engineer%2C%20Delivery%20%3A%20Release",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-e8a68a9818",
@@ -555,7 +855,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20AI%20Engineering%3A%20Agent%20Foundations",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-10d958340e",
@@ -571,7 +871,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20Security%20Foundations",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-a8242b9814",
@@ -587,7 +887,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=GitLab%20Staff%20Software%20Engineer%2C%20Security%20Platform%3A%20Authentication",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-dab3fa414e",
@@ -603,7 +903,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/8019835",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%201%20%E2%80%93%20Salesforce%20AI",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-b265ef9a1a",
@@ -619,7 +919,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/inmobi/jobs/7493120",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=InMobi%20Staff%20Engineer%20I",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-9595f854aa",
@@ -635,10 +935,10 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://www.payoneer.com/careers/position/8211155/?gh_jid=8211155",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Principal%20Engineer",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
-      "id": "gh-81a3187673",
+      "id": "gh-ef14c4847d",
       "type": "Product / GCC",
       "source": "Greenhouse (Payoneer)",
       "company": "Payoneer",
@@ -649,9 +949,9 @@
         "Full Stack"
       ],
       "preset": "fullstack-angular",
-      "applyUrl": "https://www.payoneer.com/careers/position/7431091/?gh_jid=7431091",
+      "applyUrl": "https://www.payoneer.com/careers/position/7431120/?gh_jid=7431120",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Backend%20Engineer",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-f23e074368",
@@ -667,7 +967,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://www.payoneer.com/careers/position/8472806/?gh_jid=8472806",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Payoneer%20Senior%20Software%20Engineer%20%28C%23/.Net%29",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-d2dbb716d1",
@@ -683,7 +983,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=7543868",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Financial%20Business%20Insights",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-663601a922",
@@ -699,7 +999,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8185012",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Software%20Engineer%2C%20Payin",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-3ccea3a36d",
@@ -715,7 +1015,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8070949",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Core%20Infrastructure",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-0b4e5f3526",
@@ -731,7 +1031,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8222459",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Revenue%20Experiences",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-3194861cbc",
@@ -747,7 +1047,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8162185",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Stripe%20Staff%20Engineer%2C%20Support%20Experiences",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-a9a4560e20",
@@ -763,7 +1063,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/8096229003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Lead%20Engineer%2C%20Data%20Platform",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-d6c63608b2",
@@ -779,7 +1079,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/tide/jobs/7817071003",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Tide%20Senior%20Engineering%20Manager%2C%20Developer%20Experience",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-7cc8d17ee6",
@@ -795,7 +1095,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271579007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Principal%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-0261c40cd6",
@@ -811,7 +1111,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5290020007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Principal%20Engineer%20%E2%80%93%20Agentic%20AI%20%26%20Distributed%20Systems",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-c553ee3872",
@@ -827,7 +1127,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/4959956007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Senior%20Staff%20Software%20Engineer%20-%20C%20and%20IPSec",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-dba0213e65",
@@ -843,7 +1143,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5271582007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C%29",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-ea21ea26d6",
@@ -859,7 +1159,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5287177007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Sr.%20Staff%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-5376d63878",
@@ -875,7 +1175,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5287171007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Development%20Engineer%20%28Backend%20Dev%20-%20C/Linux%29",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     },
     {
       "id": "gh-7a897cc8d4",
@@ -891,7 +1191,7 @@
       "preset": "fullstack-angular",
       "applyUrl": "https://job-boards.greenhouse.io/zscaler/jobs/5184110007",
       "linkedinUrl": "https://www.linkedin.com/jobs/search/?keywords=Zscaler%20Staff%20Software%20Engineer%2C%20Windows%20Endpoint%20Agent%20%26%20Browser%20Integration",
-      "fetchedAt": "2027-01-02T03:31:45.345152+00:00"
+      "fetchedAt": "2027-01-02T05:54:00.833876+00:00"
     }
   ]
 }
