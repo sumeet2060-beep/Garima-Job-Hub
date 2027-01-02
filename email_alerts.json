@@ -1,8 +1,26 @@
 {
   "version": "5.06",
-  "updatedAt": "2027-01-02T05:53:51.845Z",
-  "count": 22,
+  "updatedAt": "2027-01-02T10:36:17.389Z",
+  "count": 23,
   "jobs": [
+    {
+      "id": "email-65cae0762090",
+      "type": "Email Alert",
+      "source": "Gmail Alert",
+      "company": "Email Alert",
+      "role": "Transaction alert for your ICICI Bank Credit Card",
+      "location": "India",
+      "ctc": "Alert",
+      "stack": [
+        "Java",
+        "Spring Boot",
+        "Angular"
+      ],
+      "preset": "fullstack-angular",
+      "applyUrl": "https://www.icicibank.com/campaigns/mailers/june-2020/transaction-alert/click.html",
+      "linkedinUrl": "https://www.linkedin.com/jobs/",
+      "receivedAt": "2027-01-02T07:46:06.000Z"
+    },
     {
       "id": "email-00a582d964f5",
       "type": "Email Alert",
